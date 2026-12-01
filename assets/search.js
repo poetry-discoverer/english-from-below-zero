@@ -4,7 +4,7 @@ var root=base.replace(/assets\/$/,'');
 function norm(s){s=String(s||'').toLowerCase().replace(/[\u064b-\u0652\u0670\u0640]/g,'');return s.replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')}
 var NAMES={sounds:'رحلة الأصوات',basics:'الأساسيات'};
 var DATA=null,loading=false;
-function prep(d){d.L.forEach(function(l){l.nt=norm(l.t);l.nh=norm(l.h.join(' '));l.nb=norm(l.b)});d.G.forEach(function(g){g.n=norm(g.t+' '+g.a+' '+g.d)});return d}
+function prep(d){d.L.forEach(function(l){if(l.c&&!l.b)l.b=l.c.join(' ');l.nc=(l.c||[]).map(norm);l.nt=norm(l.t);l.nh=norm(l.h.join(' '));l.nb=norm(l.b)});d.G.forEach(function(g){g.n=norm(g.t+' '+g.a+' '+g.d)});return d}
 function fail(){loading=false;box.innerHTML='<p class="sr-empty">البحث محتاج إنترنت أول مرة.</p>'}
 function add(src,ok,no){var s=document.createElement('script');s.src=base+src;s.onload=ok;s.onerror=no;document.head.appendChild(s)}
 function load(cb){if(DATA)return cb();if(loading)return;loading=true;
@@ -21,14 +21,15 @@ DATA.L.forEach(function(l){if(SK&&l.k!==SK)return;var sc=0,hit=0;ts.forEach(func
 out.sort(function(a,b){return b.s-a.s});
 var gl=DATA.G.filter(function(g){if(SK){var gl0=titleOf(g.l);if(!gl0||gl0.k!==SK)return false}return ts.every(function(t){return g.n.indexOf(t)>-1})}).slice(0,4);
 return {ts:ts,res:out.slice(0,40),gl:gl}}
-window.__sr={find:find,setData:function(d){DATA=d;DATA.L.forEach(function(l){l.nt=norm(l.t);l.nh=norm(l.h.join(" "));l.nb=norm(l.b)});DATA.G.forEach(function(g){g.n=norm(g.t+" "+g.a+" "+g.d)})}};
+window.__sr={find:find,setData:function(d){DATA=d;DATA.L.forEach(function(l){if(l.c&&!l.b)l.b=l.c.join(' ');l.nc=(l.c||[]).map(norm);l.nt=norm(l.t);l.nh=norm(l.h.join(" "));l.nb=norm(l.b)});DATA.G.forEach(function(g){g.n=norm(g.t+" "+g.a+" "+g.d)})}};
 var box,inp,wrap;
 function lessonUrl(id){return root+'lessons/'+id+'.html'}
+function cardUrl(l,ts,q){var u=lessonUrl(l.id);if(!l.nc||!ts.length)return u;var best=-1,bs=0;l.nc.forEach(function(c,i){if(!c)return;var h=0;ts.forEach(function(t){if(c.indexOf(t)>-1)h++});if(h>bs){bs=h;best=i}});if(best<0)return u;return u+'#s='+best+'&q='+encodeURIComponent(q)}
 function titleOf(id){var l=DATA.L.filter(function(x){return x.id===id})[0];return l}
 function draw(){var q=inp.value.trim();if(!q){box.innerHTML='';box.style.display='none';return}box.style.display='block';if(!DATA){box.innerHTML='<p class="sr-empty">لحظة…</p>';load(draw);return}
 var r=find(q);if(!r||(!r.res.length&&!r.gl.length)){box.innerHTML='<p class="sr-empty">مفيش نتيجة. جرّب كلمة تانية، بالعربي أو بالإنجليزي.</p>';return}
 var h='';if(r.gl.length){h+='<div class="sr-h">مصطلحات</div>';r.gl.forEach(function(g){var l=titleOf(g.l);h+='<a class="sr-it sr-term" href="'+lessonUrl(g.l)+'"><b>'+esc(g.t)+'</b> <span>'+esc(g.a)+'</span><small>'+esc(g.d)+'</small></a>'});}
-if(r.res.length){var gs=[],gm={};r.res.forEach(function(x,ix){var k=x.l.k;if(!gm[k]){gm[k]={k:k,a:[]};gs.push(gm[k])}gm[k].a.push([x,ix])});var TOP=5,vis=r.res.slice(0,TOP);gs.forEach(function(g){var f=g.a[0][1]>=TOP;h+='<div class="sr-h'+(f?' sr-hid':'')+'">'+(gs.length>1||r.res.length>TOP?(NAMES[g.k]||'دروس'):'دروس')+'</div>';g.a.forEach(function(p){var l=p[0].l,hid=p[1]>=TOP;h+='<a class="sr-it'+(hid?' sr-hid':'')+'" href="'+lessonUrl(l.id)+'"><b>'+bdi(l.t)+'</b><span class="sr-k">'+(NAMES[l.k]||'')+'</span><small class="sr-m">'+esc(l.m||'')+'</small><small>'+snip(l,r.ts)+'</small></a>'})});if(r.res.length>TOP)h+='<button type="button" class="sr-more" onclick="event.stopPropagation();this.parentNode.classList.add(\'sr-all\');this.style.display=\'none\'">عرض المزيد ('+(r.res.length-TOP)+')</button>'
+if(r.res.length){var gs=[],gm={};r.res.forEach(function(x,ix){var k=x.l.k;if(!gm[k]){gm[k]={k:k,a:[]};gs.push(gm[k])}gm[k].a.push([x,ix])});var TOP=5,vis=r.res.slice(0,TOP);gs.forEach(function(g){var f=g.a[0][1]>=TOP;h+='<div class="sr-h'+(f?' sr-hid':'')+'">'+(gs.length>1||r.res.length>TOP?(NAMES[g.k]||'دروس'):'دروس')+'</div>';g.a.forEach(function(p){var l=p[0].l,hid=p[1]>=TOP;h+='<a class="sr-it'+(hid?' sr-hid':'')+'" href="'+cardUrl(l,r.ts,q)+'"><b>'+bdi(l.t)+'</b><span class="sr-k">'+(NAMES[l.k]||'')+'</span><small class="sr-m">'+esc(l.m||'')+'</small><small>'+snip(l,r.ts)+'</small></a>'})});if(r.res.length>TOP)h+='<button type="button" class="sr-more" onclick="event.stopPropagation();this.parentNode.classList.add(\'sr-all\');this.style.display=\'none\'">عرض المزيد ('+(r.res.length-TOP)+')</button>'
 var seen={};r.res.slice(0,5).forEach(function(x){seen[x.l.id]=1});var rel=[];var SK2=scopeK();r.res[0].l.r.forEach(function(id){var tl=titleOf(id);if(!seen[id]&&rel.length<3&&(!SK2||(tl&&tl.k===SK2)))rel.push(id)});
 if(rel.length){h+='<div class="sr-h">دروس مرتبطة بيها</div>';rel.forEach(function(id){var l=titleOf(id);if(l)h+='<a class="sr-it sr-rel" href="'+lessonUrl(id)+'"><b>'+esc(l.t)+'</b><span class="sr-k">'+(NAMES[l.k]||'')+'</span></a>'})}}
 box.innerHTML=h}
