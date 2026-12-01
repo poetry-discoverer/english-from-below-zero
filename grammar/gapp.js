@@ -32,12 +32,7 @@ function playTone(ok){try{const C=window.AudioContext||window.webkitAudioContext
 const shuf=(a,seed)=>{a=a.slice();let s=seed||1;for(let i=a.length-1;i>0;i--){s=(s*9301+49297)%233280;const j=Math.floor(s/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 
 /* ---------- map ---------- */
-function unlocked(n){
-  if(/all=1/.test(location.search))return true;
-  const ls=[...D.lessons].sort((a,b)=>a.n-b.n);
-  for(const l of ls){if(l.n===n)break;if(!S.done[l.id])return false}
-  return true;
-}
+function unlocked(n){return true} /* all lessons open; progress still tracked (Omar, Dec 1) */
 function renderMap(){
   stopAudio();G=null;
   let h=topbar('قواعد من تحت الصفر')+`<div class="stage"><div class="wmap-head"><div class="big-pen">🗣️</div><h1>قواعد من تحت الصفر</h1><p>القواعد بالمصري، خطوة خطوة. نسخة تجريبية: أول ٣ دروس.</p></div>`;

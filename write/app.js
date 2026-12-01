@@ -202,7 +202,7 @@ function Trace(host,spec){
 let G=null,TR=null,AUTO=false;
 const lessonById=id=>D.lessons.find(l=>l.id===id);
 function lessonDone(n){return !!S.done[D.lessons[n-1].id]}
-function unlocked(n){return n===1||lessonDone(n-1)||/all=1/.test(location.search)}
+function unlocked(n){return true} /* all lessons open; progress still tracked (Omar, Dec 1) */
 function guide(text,clip,pose,en){
   return `<div class="guide"><img src="img/mascot-${pose||'wave'}-t.png" alt="">
   <div class="bubble" ${clip?`data-a="play" data-clip="${clip}"`:''}>${esc(text)}${en?`<div class="tinyen" dir="ltr" lang="en">${esc(en)}</div>`:''}
