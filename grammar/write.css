@@ -1,0 +1,105 @@
+/* الكتابة من تحت الصفر — writing-course styles, layered on base.css */
+
+/* ---------- map ---------- */
+.wmap-head{padding:18px 16px 8px;text-align:center}
+.wmap-head .big-pen{font-size:46px;line-height:1;animation:bob 3s ease-in-out infinite}
+.wmap-head h1{font-size:25px;margin-top:6px}
+.wmap-head p{color:#9A7B5F;font-size:15px;margin-top:4px}
+.wlevel{margin:18px 0 6px}
+.wlv-head{display:flex;align-items:center;gap:12px;padding:10px 4px}
+.wlv-n{width:44px;height:44px;flex:none;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,#1CB0F6,#4AC9FF);color:#fff;font-size:21px;font-weight:800;box-shadow:0 3px 0 #1290D0}
+.wlevel:nth-child(odd) .wlv-n{background:linear-gradient(135deg,#FF7A1A,#FFB347);box-shadow:0 3px 0 #E06A10}
+.wlv-t{font-size:18px;font-weight:800}
+.wlv-s{font-size:13px;color:#9A7B5F;margin-top:2px}
+.wnodes{display:flex;flex-wrap:wrap;gap:10px;padding:4px 6px}
+.wnode{width:58px;height:58px;border-radius:16px;border:3px solid #F1E3D0;background:#fff;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;gap:1px;cursor:pointer;font-family:inherit}
+.wnode b{font-size:18px;color:#3B2E23}
+.wnode small{font-size:11px;color:#B8A88F}
+.wnode.done{border-color:#58CC02;background:#F0F9E8}
+.wnode.done b{color:#46A302}
+.wnode.locked{opacity:.55;cursor:not-allowed;background:#F6EDDF}
+.wnode:not(.locked):active{transform:scale(.94)}
+.wnote{margin:22px 8px 10px;text-align:center;color:#B8A88F;font-size:13px}
+
+/* ---------- step chrome ---------- */
+.wtag{display:inline-block;background:#FFF0DF;color:#E06A10;border-radius:999px;padding:4px 14px;font-size:13px;font-weight:700;margin-bottom:10px}
+.wtag.rv{background:#E8F4FF;color:#1290D0}
+.wcard{overflow:hidden}
+.wlab{font-size:26px;font-weight:800;text-align:center;color:#FF7A1A;margin:4px 0 8px;letter-spacing:1px}
+.wlab2{font-size:14px;font-weight:700;color:#9A7B5F;margin-bottom:6px}
+
+/* ---------- canvas (trace / free) ---------- */
+.wcv{position:relative;margin:0 auto;max-width:100%;touch-action:none;user-select:none;-webkit-user-select:none}
+.wcv canvas{display:block;width:100%;height:100%}
+.wbtns{display:flex;gap:10px;margin-top:10px}
+.wb{flex:1;background:#F6EDDF;border-radius:14px;padding:12px;font-size:16px;font-weight:800;color:#8A7A66;
+  box-shadow:0 3px 0 #E0CFB8;cursor:pointer;font-family:inherit}
+.wb:active{transform:translateY(2px);box-shadow:0 1px 0 #E0CFB8}
+.wfb{min-height:26px;text-align:center;font-size:17px;font-weight:800;margin-top:8px}
+.wfb.ok{color:#46A302}
+.wfb.try{color:#E06A10}
+.wskip{margin-top:10px}
+
+/* ---------- pair card ---------- */
+.wpair{display:flex;gap:14px;justify-content:center;direction:ltr;margin:8px 0}
+.wp{flex:1;max-width:150px;background:#FFFBF4;border:2px solid #F1E3D0;border-radius:18px;padding:10px;text-align:center}
+.wp small{display:block;color:#9A7B5F;font-size:13px;margin-top:4px}
+
+/* ---------- learn / model / bank ---------- */
+.wpts{display:flex;flex-direction:column;gap:8px;padding:16px}
+.wpt{display:flex;align-items:baseline;gap:10px;background:#FFFBF4;border-radius:12px;padding:9px 12px}
+.wpt b{color:#1CB0F6;font-size:16px;font-weight:800;flex:none}
+.wpt span{color:#3B2E23;font-size:15px}
+.wmodelc{padding:14px}
+.wmt p{font-size:19px;line-height:1.9;color:#3B2E23}
+.wmt mark{background:linear-gradient(transparent 60%,#FFE28A 60%);color:inherit;border-radius:3px;padding:0 1px}
+.wmar{font-size:15px!important;color:#9A7B5F!important;line-height:1.6!important;margin:-6px 0 10px}
+
+/* ---------- pick ---------- */
+.wshow{margin:6px auto}
+.wbig{font-size:44px;font-weight:800;color:#3B2E23}
+.wopts{margin-top:12px}
+.wopt .w{font-size:22px;font-weight:800}
+.wopt.right{border-color:#58CC02;background:#F0F9E8}
+.wopt.wrong{border-color:#FF5A5A;background:#FFF0F0;opacity:.6}
+
+/* ---------- free / model line ---------- */
+.wmodel{direction:ltr;font-size:26px;font-weight:800;color:#C9B79E;letter-spacing:3px;text-align:center;
+  border-bottom:3px solid #F1E3D0;padding-bottom:8px;margin-bottom:8px;line-height:1.4}
+.wimg{width:110px;height:110px;display:block;margin:0 auto 6px;animation:bob 3s ease-in-out infinite}
+
+/* ---------- tiles ---------- */
+.wtarget{min-height:52px;background:#FFFBF4;border:2px dashed #E0CFB8;border-radius:14px;padding:10px;
+  font-size:20px;font-weight:800;text-align:center;line-height:1.6}
+.wph{color:#C4B49C;font-size:15px;font-weight:400}
+.wtiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+.wtile{background:#fff;border:2px solid #F1E3D0;border-radius:12px;padding:9px 14px;font-size:18px;font-weight:800;
+  color:#3B2E23;box-shadow:0 3px 0 #E0CFB8;cursor:pointer;font-family:inherit}
+.wtile:active{transform:translateY(2px);box-shadow:0 1px 0 #E0CFB8}
+.wtile.on{background:#E8F4FF;border-color:#1CB0F6;box-shadow:none}
+.wtile.used{opacity:.35;box-shadow:none}
+
+/* ---------- type ---------- */
+.wprompt{background:#FFFBF4;font-size:16px;line-height:1.7;color:#7A6A58;padding:14px;margin-bottom:10px}
+.wta{width:100%;border:3px solid #F1E3D0;border-radius:16px;padding:14px;font-size:19px;line-height:1.8;
+  font-family:inherit;color:#3B2E23;background:#FFFBF4;resize:vertical;min-height:96px;box-sizing:border-box}
+.wta:focus{outline:none;border-color:#1CB0F6}
+.wcount{text-align:left;font-size:13px;color:#9A7B5F;margin-top:6px;direction:rtl}
+.wchk{margin-top:10px;display:flex;flex-direction:column;gap:7px}
+.wrule{display:flex;align-items:center;gap:10px;background:#FFFBF4;border-radius:12px;padding:9px 12px;
+  font-size:15px;cursor:pointer}
+.wrule input{width:20px;height:20px;accent-color:#58CC02;flex:none;cursor:pointer}
+.wrule span{flex:1}
+.wres{font-style:normal;font-weight:800;font-size:16px;flex:none}
+.wres.ok{color:#46A302}
+.wres.no{color:#FF5A5A}
+.wsamp{margin:12px 0;padding:14px;background:#F0F9E8;border-radius:16px}
+.wsamp div[dir=ltr]{font-size:18px;line-height:1.9;color:#3B2E23}
+
+/* ---------- win stars ---------- */
+.wstars{font-size:34px;letter-spacing:6px;margin-top:8px}
+
+/* ---------- tiny english prompt ---------- */
+.tinyen{font-size:13px;color:#B8A88F;margin-top:6px}
