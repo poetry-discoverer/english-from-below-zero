@@ -195,7 +195,18 @@ function curGuide(L,c){
  if(c.type==='word')return guideId('g-word','wave');
  return guideId('g-listen','think');
 }
-function renderStep(){
+function vcApp(){
+ if(!window.VoiceCompare||!G||!G.steps)return;
+ const st=G.steps[G.idx];const c=st&&st.t==='teach'&&st.c;
+ if(!c||!c.clip||!(c.type==='word'||c.clip_lang==='en'))return;
+ if(!/^[A-Za-z][A-Za-z ,.'!?-]*$/.test(c.en||'')||(c.en||'').trim().split(/\s+/).length>4)return;
+ const card=app.querySelector('.card');if(!card)return;
+ const holder=document.createElement('div');card.after(holder);
+ window.VoiceCompare.mount(holder,{original:()=>'audio/'+c.clip+'.mp3',rate:S.rate,stopOthers:stopAudio,
+  onSkip:()=>{const b=app.querySelector('[data-a="next"]');if(b)b.click()}});
+}
+function renderStep(){ renderStep0.apply(this,arguments); try{vcApp()}catch(e){} }
+function renderStep0(){
  stopAudio();
  const st=G.steps[G.idx];
  const L=G.item;
