@@ -69,7 +69,17 @@ function examHome(){ const s=S(); const sets=SITE.sets;
     h+='<div class="plan-card" style="margin-bottom:14px"><h2 style="margin:0 0 6px">'+NAMES[k]+'</h2><p style="color:#666;margin:0 0 12px">'+n+' سؤال'+(r?' · آخر نتيجة '+r.last+'% · أفضل '+r.best+'%':'')+'</p><div style="display:flex;gap:10px;flex-wrap:wrap"><button class="pl-next" style="flex:1;min-width:140px" data-m="p" data-k="'+k+'">تدريب</button><button class="pl-next" style="flex:1;min-width:140px;background:#d98357;box-shadow:0 6px 0 #bb6c43" data-m="e" data-k="'+k+'">امتحان تجريبي · '+en+' سؤال · '+Math.round(en*45/60)+' دقيقة</button></div></div>'; });
   
   if(EXAMS.length) h='<a class="pl-next" href="exams.html" style="display:block;text-align:center;text-decoration:none;margin-bottom:16px;background:#f3ad88;box-shadow:0 6px 0 #d4865d">🧪 امتحانات الدروس والوحدات والكورسات</a>'+h;
-  el(h); root.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(b.dataset.m==='p') session(practiceList(k),'practice',r=>end(r,k)); else exam(k,pool(k)); }); }
+  // per-unit exams
+  const UN={}; BANK.forEach(b=>{ const m=(b.l||'').match(/^(c\d+-u\d+)/); if(m){ const u=m[1]; UN[u]=UN[u]||{n:0,t:(window.TITLES&&window.TITLES[u+'-l1'])||''}; UN[u].n++; } });
+  const ukeys=Object.keys(UN).sort();
+  if(ukeys.length){ h+='<h2 style="margin:22px 0 10px">امتحانات الوحدات</h2>';
+    ['c1','c2'].forEach(cc=>{ const us=ukeys.filter(u=>u.indexOf(cc+'-')===0); if(!us.length) return;
+      h+='<h3 style="margin:14px 0 8px;color:#666">'+(NAMES[cc==='c1'?'sounds':'basics']||cc)+'</h3><div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px">';
+      us.forEach(u=>{ const r=s.exams['unit:'+u]; const un=+u.split('-u')[1];
+        h+='<button class="stch" data-u="'+u+'" style="font:inherit;font-weight:800;padding:10px 14px;border-radius:14px;border:2px solid '+(r&&r.best>=70?'#35a672':'#e4e0f2')+';background:'+(r&&r.best>=70?'#e8f8d8':'#fff')+';color:#333;cursor:pointer">الوحدة '+un+' · '+Math.min(20,UN[u].n)+' سؤال'+(r?' · أفضل '+r.best+'%':'')+(r&&r.best>=70?' 🏅':'')+'</button>'; });
+      h+='</div>'; }); }
+  el(h); root.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{ const k=b.dataset.k; if(b.dataset.m==='p') session(practiceList(k),'practice',r=>end(r,k)); else exam(k,pool(k)); });
+  root.querySelectorAll('[data-u]').forEach(b=>b.onclick=()=>{ const u=b.dataset.u; exam('unit:'+u,BANK.filter(x=>(x.l||'').indexOf(u+'-')===0)); }); }
 function end(r,k){ el('<div class="plan-card" style="text-align:center"><div style="font-size:56px">🎯</div><h2>خلصت التدريب: '+r.right+' من '+r.total+'</h2><p style="color:#666">الأسئلة اللي غلطت فيها بتتحط في «المراجعة» فوراً، وتقدر تراجعها دلوقتي.</p></div><a class="pl-next" href="exam.html" style="text-align:center;text-decoration:none">رجوع</a>'); }
 
 // ---- fixed exams: several models per lesson / unit / course

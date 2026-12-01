@@ -26,7 +26,8 @@ const BADGES=[
 ];
 window.__toasts=window.__toasts||[];
 function dailyAdd(s,d){ const t=dayKey(); if(!s.daily||s.daily.d!==t) s.daily={d:t,xp:0,hit:false}; s.daily.xp+=d; if(!s.daily.hit&&s.daily.xp>=(s.goal||200)){ s.daily.hit=true; s.goalHit=true; window.__toasts.push('🎯 خلصت هدف النهارده!'); } }
-function awardBadges(s){ s.badges=s.badges||{}; BADGES.forEach(b=>{ if(!s.badges[b.id]&&b.f(s)){ s.badges[b.id]=Date.now(); window.__toasts.push(b.e+' وسام جديد: '+b.t); } }); }
+function awardBadges(s){ s.badges=s.badges||{}; BADGES.forEach(b=>{ if(!s.badges[b.id]&&b.f(s)){ s.badges[b.id]=Date.now(); window.__toasts.push(b.e+' وسام جديد: '+b.t); } });
+ Object.keys(s.exams||{}).forEach(k=>{ const m=k.match(/^unit:(c\d+)-u(\d+)$/); if(m&&(s.exams[k].best||0)>=70){ const id='ub-'+m[1]+'-'+m[2]; if(!s.badges[id]){ s.badges[id]=Date.now(); window.__toasts.push('🏅 وسام جديد: امتحان الوحدة '+m[2]+' '+(m[1]==='c1'?'(الأصوات)':'(الأساسيات)')); } } }); }
 function flushToasts(){ const q=window.__toasts.splice(0); if(!q.length) return; let box=document.getElementById('toasts'); if(!box){ box=document.createElement('div'); box.id='toasts'; box.setAttribute('role','status'); box.setAttribute('aria-live','polite'); document.body.appendChild(box); }
   q.forEach((m,i)=>setTimeout(()=>{ const d=document.createElement('div'); d.className='toast'; d.textContent=m; box.appendChild(d); setTimeout(()=>d.remove(),3800); },i*900)); }
 function renderBadges(){ const el=document.getElementById('badges-list'); if(!el) return; const got=state().badges||{};
