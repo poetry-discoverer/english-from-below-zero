@@ -27,7 +27,7 @@ function micInit(key){ const bar=document.getElementById('plmicbar'); if(!bar) r
     const mr=_mr; mr.onstop=()=>{ const b=new Blob(chunks,{type:mr.mimeType||'audio/webm'}); if(b.size){ _saveRec(key,b); _showAudio(b); _st('اتحفظ التسجيل على جهازك.'); } };
     mr.start(); rec.textContent='⏹ وقّف التسجيل'; rec.classList.add('on'); _st('بيسجّل…'); }; }
 const root=document.getElementById('player'); if(!root||!window.STEPS) return;
-const S=window.STEPS.filter(s=>!s.hide), LID=window.LESSON_ID, M=window.AUDIO_MANIFEST||{audio:{},pdf:{}};
+const S=window.STEPS.filter(s=>!s.hide&&!(st().kidsU6===true&&(s.t==='spell'||s.t==='say'))), LID=window.LESSON_ID, M=window.AUDIO_MANIFEST||{audio:{},pdf:{}};
 function st(){ const s=state(); s.steps=s.steps||{}; s.sx=s.sx||{}; s.combo=s.combo||0; return s; }
 function sv(s){ save(s); refreshHeader(); }
 let idx=Math.min((st().steps[LID]||0),S.length-1); if(idx>=S.length-1) idx=0; // finished lessons restart
