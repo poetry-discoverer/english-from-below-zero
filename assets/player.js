@@ -1,7 +1,7 @@
 window.lsk=window.lsk||function(k){return 'efbz_'+k};
 (function(){
 
-const MICBAR='<div class="pl-mic" id="plmicbar"><button type="button" class="pl-micb" id="plmic">🎤 اكتب بصوتك</button><button type="button" class="pl-micb" id="pllang">عربي</button><button type="button" class="pl-micb" id="plrec">⏺ سجّل صوتك</button><span class="pl-micst" id="plmst"></span><div id="plaudio"></div></div>';
+const MICBAR='<div class="pl-mic" id="plmicbar"><button type="button" class="pl-micb" id="plrec">⏺ سجّل صوتك</button><span class="pl-micst" id="plmst"></span><div id="plaudio"></div></div>';
 let _sr=null,_mr=null,_stream=null,_lang='ar-EG',_act=false;
 function _st(t){ const e=document.getElementById('plmst'); if(e) e.textContent=t||''; }
 function _db(cb){ try{ const r=indexedDB.open('tp-rec',1); r.onupgradeneeded=()=>r.result.createObjectStore('r'); r.onsuccess=()=>cb(r.result); r.onerror=()=>cb(null); }catch(e){ cb(null); } }
@@ -10,17 +10,9 @@ function _loadRec(key,cb){ _db(d=>{ if(!d) return cb(null); try{ const q=d.trans
 function _showAudio(blob){ const box=document.getElementById('plaudio'); if(!box) return; box.innerHTML=''; const a=document.createElement('audio'); a.controls=true; a.src=URL.createObjectURL(blob); a.style.cssText='width:100%;margin-top:8px'; box.appendChild(a); }
 function micStop(){ _act=false; try{ _sr&&_sr.stop(); }catch(e){} _sr=null; try{ if(_mr&&_mr.state!=='inactive') _mr.stop(); }catch(e){} _mr=null; if(_stream){ _stream.getTracks().forEach(t=>t.stop()); _stream=null; } const m=document.getElementById('plmic'), r=document.getElementById('plrec'); if(m){ m.textContent='🎤 اكتب بصوتك'; m.classList.remove('on'); } if(r){ r.textContent='⏺ سجّل صوتك'; r.classList.remove('on'); } }
 function micInit(key){ const bar=document.getElementById('plmicbar'); if(!bar) return; const ta=document.getElementById('plw');
-  const SR=window.SpeechRecognition||window.webkitSpeechRecognition; const mic=document.getElementById('plmic'), lang=document.getElementById('pllang'), rec=document.getElementById('plrec');
-  if(!SR) { mic.style.display='none'; lang.style.display='none'; }
+  const rec=document.getElementById('plrec');
   if(!(navigator.mediaDevices&&window.MediaRecorder)) rec.style.display='none';
   _loadRec(key,b=>{ if(b) _showAudio(b); });
-  lang.onclick=()=>{ _lang=_lang==='ar-EG'?'en-US':'ar-EG'; lang.textContent=_lang==='ar-EG'?'عربي':'English'; if(_act){ micStop(); } };
-  mic.onclick=()=>{ if(_act){ micStop(); _st(''); return; } micStop(); if(ta.readOnly) return; _act=true; mic.textContent='⏹ وقّف'; mic.classList.add('on'); _st('بيسمعك… اتكلم'); let base=ta.value;
-    const go=()=>{ if(!_act) return; const r=new SR(); _sr=r; r.lang=_lang; r.interimResults=true; r.continuous=false; let fin='';
-      r.onresult=e=>{ let t=''; for(let i=e.resultIndex;i<e.results.length;i++){ t+=e.results[i][0].transcript; if(e.results[i].isFinal){ fin+=e.results[i][0].transcript+' '; } } ta.value=(base+(base&&!/\s$/.test(base)?' ':'')+(fin||t)).trim(); };
-      r.onend=()=>{ base=ta.value; if(_act) setTimeout(go,150); };
-      r.onerror=e=>{ if(e.error==='not-allowed'||e.error==='service-not-allowed'){ _st('الميكروفون مش مسموح. فعّله من إعدادات المتصفح.'); micStop(); } else if(e.error==='network'){ _st('الكتابة بالصوت محتاجة إنترنت.'); micStop(); } };
-      try{ r.start(); }catch(e){} }; go(); };
   rec.onclick=async()=>{ if(_mr&&_mr.state==='recording'){ micStop(); return; } micStop(); if(ta.readOnly&&false) return;
     try{ _stream=await navigator.mediaDevices.getUserMedia({audio:true}); }catch(e){ _st('الميكروفون مش مسموح.'); return; }
     const chunks=[]; _mr=new MediaRecorder(_stream); _mr.ondataavailable=e=>{ if(e.data&&e.data.size) chunks.push(e.data); };
@@ -275,7 +267,7 @@ function render0(){
   else if(s.t==='spell'){ h+='<div class="pl-q" style="text-align:center">✍️ رتّب الحروف واكتب كلمة «<b>'+s.ar+'</b>»</div><div style="text-align:center;margin:6px 0 2px"><button type="button" class="pl-btn2" id="plsph" style="display:inline-block;width:auto;min-height:44px;padding:8px 18px">▶ اسمع الكلمة</button></div><div id="plspa" dir="ltr" lang="en" style="min-height:58px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px 0;font-size:1.8em;font-weight:900;color:#833107"></div><div id="plspl" dir="ltr" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0"></div><div id="plfb" aria-live="polite"></div>'; }
   else if(s.t==='say'){ h+='<div class="pl-q" style="text-align:center"><div style="font-size:1.05em;font-weight:800;color:#666;margin-bottom:8px">🗣️ اسمع الكلمة وقولها بصوت عالي</div><span class="en" dir="ltr" lang="en" style="font-size:2.4em;font-weight:900;line-height:1.3">'+s.word+'</span><div style="font-size:1.25em;font-weight:800">'+s.ar+'</div></div><div style="text-align:center;margin:8px 0"><button type="button" class="pl-btn2" id="plsayp" style="display:inline-block;width:auto;min-height:44px;padding:8px 18px">▶ اسمعها تاني</button></div><div style="display:flex;gap:10px;margin-top:8px"><button class="pl-next" id="plsayok" style="flex:1;margin:0">قدرت أقولها ✅</button><button class="pl-btn2" id="plsayno" style="flex:1;margin:0">لسه بتمرّن 🔁</button></div>'; }
   else if(s.t==='recall'){ h+='<div class="pl-q">'+s.q+'</div><div class="pl-hint" style="color:#666;margin-bottom:10px">اكتب إجابتك بإيدك الأول، وبعدين اضغط.</div><textarea class="pl-write" id="plrw" placeholder="اكتب إجابتك هنا… بتتحفظ عندك"></textarea><button class="pl-next" id="plshow" style="background:#ab410a;box-shadow:0 6px 0 #833107">اعرض الإجابة النموذجية</button><div id="plfb" aria-live="polite"></div>'; }
-  else if(s.t==='write'){ h+='<div class="pl-q">'+s.q+'</div>'+(s.a?'<div id="plmodel"></div>':'')+'<textarea class="pl-write" id="plw" placeholder="اكتب إجابتك هنا، أو اتكلم بالميكروفون… بتتحفظ عندك"></textarea>'+MICBAR+(s.a?'<button class="pl-next" id="plsub" style="background:#ab410a;box-shadow:0 6px 0 #833107">سلّم إجابتي وقارنها</button><button class="pl-btn2" id="plshowm" style="margin-top:8px">اعرض الإجابة النموذجية</button>':'')+'<div class="pl-nav"'+(s.a?' style="display:none" id="plnavw"':'')+'>'+(idx>0?'<button class="pl-back" aria-label="رجوع">→</button>':'')+'<button class="pl-next" id="plnext">التالي</button></div>'; }
+  else if(s.t==='write'){ h+='<div class="pl-q">'+s.q+'</div>'+(s.a?'<div id="plmodel"></div>':'')+'<textarea class="pl-write" id="plw" placeholder="اكتب إجابتك هنا… بتتحفظ عندك"></textarea>'+MICBAR+(s.a?'<button class="pl-next" id="plsub" style="background:#ab410a;box-shadow:0 6px 0 #833107">سلّم إجابتي وقارنها</button><button class="pl-btn2" id="plshowm" style="margin-top:8px">اعرض الإجابة النموذجية</button>':'')+'<div class="pl-nav"'+(s.a?' style="display:none" id="plnavw"':'')+'>'+(idx>0?'<button class="pl-back" aria-label="رجوع">→</button>':'')+'<button class="pl-next" id="plnext">التالي</button></div>'; }
   else if(s.t==='end'){
     const pdf=M.pdf&&M.pdf[LID];
     const _tot=S.filter(x=>x.t==='mc'||x.t==='tf'||x.t==='pic'||x.t==='listen').length, _bad=missed.filter(x=>x.t==='mc'||x.t==='tf'||x.t==='pic'||x.t==='listen').length, _ok=Math.max(0,_tot-_bad);
