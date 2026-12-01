@@ -10,28 +10,32 @@ const pick=(a,n)=>shuf(a).slice(0,n);
 const say=(id)=>{if(window.playClip&&id)window.playClip(id,true)};
 const gs=()=>({stars:+(localStorage.getItem('zy-gstars')||0),best:JSON.parse(localStorage.getItem('zy-gbest')||'{}')});
 function addStars(n,game,score){const s=gs();localStorage.setItem('zy-gstars',s.stars+n);if(score!=null&&score>(s.best[game]||0)){s.best[game]=score;localStorage.setItem('zy-gbest',JSON.stringify(s.best))}}
-function top(t){const s=gs();return `<div class="topbar"><div class="chip xp">★ <span class="n">${s.stars}</span></div><div class="unit">${E(t)}</div><button class="chip streak" data-g="hub">الألعاب</button></div>`}
+function top(t){const s=gs();return `<div class="topbar"><div class="chip xp">★ <span class="n">${s.stars}</span></div><div class="unit">${E(t)}</div><button class="gx-back" data-g="hub">⬅ رجوع</button></div>`}
 function cat(pose,txt,clip){return `<div class="guide"><img src="img/mascot-${pose}-t.png" alt=""><div class="bubble" ${clip?`data-a="play" data-clip="${clip}"`:''}>${E(txt)}</div></div>`}
-function praise(ok){const t=D().teacher;const c=pick(ok?t.ok:t.no,1)[0];setTimeout(()=>say(c),200);}
+function praise(ok){const t=D().teacher;const c=pick(ok?t.ok:t.no,1)[0];aTimer(()=>say(c),200);}
 function sfx(ok){try{window.sfx&&window.sfx(ok?'ok':'no')}catch(e){}}
 const GAMES=[
- {id:'speed',ic:'⚡',t:'سرعة السمع',d:'اسمع الكلمة واختار صورتها قبل ما الوقت يخلص'},
+ {id:'speed',ic:'👂',t:'اسمع واختار',d:'اسمع الكلمة واختار صورتها'},
  {id:'memory',ic:'🃏',t:'لعبة الذاكرة',d:'اقلب الكروت وطابق الصورة بالكلمة'},
  {id:'hunt',ic:'🎯',t:'صيد الأصوات',d:'اسمع صوت الحرف واختار الحرف الصح'},
  {id:'pop',ic:'🎈',t:'فرقع البالونة',d:'اسمع وفرقع البالونة الصح'},
  {id:'build',ic:'🔤',t:'ركّب الكلمة',d:'رتّب الحروف وكوّن الكلمة'},
  {id:'board',ic:'🎲',t:'لوحة المفاجآت',d:'جاوب واختار مربع: نقط، سرقة، تبديل، قنبلة'}
 ];
+const INS={hub:'اختار لعبة. كل لعبة بتراجع معاك اللي اتعلمته. مفيش استعجال.',speed:'اسمع الكلمة، وبعدين دوس على صورتها. خد وقتك، مفيش استعجال.',memory:'اقلب كارتين. لو الصورة والكلمة زي بعض، هيفضلوا مفتوحين.',hunt:'اسمع الصوت، وبعدين دوس على الحرف اللي بيطلع منه.',pop:'اسمع الكلمة، وفرقع البالونة اللي عليها صورتها.',build:'اسمع الكلمة، ورتّب حروفها واحد واحد. لو غلطت، جرّب تاني.','board-mode':'اختار تلعب ضد القط، ولا انت وصاحبك على نفس الموبايل. وجاوب صح، واختار مربع: فيه نقط، وسرقة، وتبديل، وقنبلة.'};
+function ins(k,pose){const id='g-ins-'+k;aTimer(()=>{if(!SHOTM)say(id)},350);return cat(pose||'wave',INS[k],id)}
+const dsay=(c,first)=>aTimer(()=>say(c),first&&!SHOTM?5200:0);
 const Games={};
 /* ---------- hub ---------- */
-Games.hub=function(){
- const s=gs();
- let h=top('ألعاب')+`<div class="stage">`+cat('wave','اختار لعبة. كل لعبة بتراجع معاك اللي اتعلمته. مفيش استعجال.','g-greet');
- h+=`<div class="gx-sec">ألعاب جاهزة برّه الموقع</div><div class="gx-ext">`+
-  (D().external||[]).map(x=>`<a class="gx-ext-c" href="${x.url}" target="_blank" rel="noopener"><b>${E(x.name)}</b><span>${E(x.ar)}</span><i>فتح ↗</i></a>`).join('')+`</div>`;
- h+=`<div class="gx-sec">ألعابنا</div><div class="gx-grid">`+GAMES.map(g=>`<button class="gx-card" data-g="play" data-game="${g.id}"><div class="ic">${g.ic}</div><div class="t">${g.t}</div><div class="d">${g.d}</div>${s.best[g.id]?`<div class="b">أحسن نتيجة ${s.best[g.id]}</div>`:''}</button>`).join('')+`</div>
+Games.hub=function(){stopAudio();
+ const s=gs(),kid=GAMES.filter(g=>g.id!=='board'),bd=GAMES.find(g=>g.id==='board');
+ const card=g=>`<button class="gx-card" data-g="play" data-game="${g.id}"><div class="ic">${g.ic}</div><div class="t">${g.t}</div><div class="d">${g.d}</div>${s.best[g.id]?`<div class="b">أحسن نتيجة ${s.best[g.id]}</div>`:''}</button>`;
+ A.innerHTML=top('ألعاب')+`<div class="stage">`+ins('hub')+`<div class="gx-grid">`+kid.map(card).join('')+`</div>
+ <details class="gx-adults"><summary>🔒 قسم الكبار</summary>
+  <div class="gx-sec">لعبة تحدي</div><div class="gx-grid">${card(bd)}</div>
+  <div class="gx-sec">ألعاب جاهزة برّه الموقع</div><div class="gx-ext">`+
+  (D().external||[]).map(x=>`<a class="gx-ext-c" href="${x.url}" target="_blank" rel="noopener"><b>${E(x.name)}</b><span>${E(x.ar)}</span><i>فتح ↗</i></a>`).join('')+`</div></details>
  <button class="btn ghost" data-g="map">⬅ رجوع للخريطة</button></div>`;
- A.innerHTML=h;
 };
 /* ---------- shared finish ---------- */
 function finish(game,score,max,extra){
@@ -49,28 +53,22 @@ function pool(){const c=Games.ctx||{};const d=D();if(c.lesson&&d.lessons&&d.less
 function wordOpts(target,n,P){const others=pick(P.filter(w=>w.en!==target.en),n-1);return shuf([target,...others])}
 /* ---------- speed listen (Kahoot style) ---------- */
 function speed(){
- const P=pool(),N=Math.min(8,P.length),qs=pick(P,N);let i=0,score=0,streak=0,right=0,t0,timer;
- const T=SHOTM?99:9000;
+ const P=pool(),N=Math.min(8,P.length),qs=pick(P,N);let i=0,score=0,streak=0,right=0;
  function q(){
-  clearInterval(timer);
-  if(i>=N){return finish('speed',score,N*1000,`${right} من ${N} صح · ${score} نقطة`)}
+  if(i>=N){return finish('speed',score,N*600,`${right} من ${N} صح · ${score} نقطة`)}
   const w=qs[i],opts=wordOpts(w,4,P);
-  A.innerHTML=top('سرعة السمع')+`<div class="stage"><div class="gx-hud"><span>سؤال ${i+1}/${N}</span><span>🔥 ${streak}</span><span>${score} نقطة</span></div>
-  <div class="gx-time"><i id="tbar"></i></div>
+  A.innerHTML=top('اسمع واختار')+`<div class="stage">${i===0?ins('speed','think'):''}<div class="gx-hud"><span>سؤال ${i+1}/${N}</span><span>🔥 ${streak}</span><span>${score} نقطة</span></div>
   <button class="hear big" data-g="hear" data-clip="${w.clip}">🔊 اسمع الكلمة</button>
   <div class="pics">${opts.map(o=>`<button class="pic" data-g="ans" data-en="${E(o.en)}"><img src="${o.img}"><div class="w">${E(o.en)}</div></button>`).join('')}</div></div>`;
   Games._h=(act,el)=>{
    if(act==='hear'){say(el.dataset.clip);return}
    if(act!=='ans'||el.parentNode.dataset.done)return;
    done(el.dataset.en===w.en,el)};
-  t0=Date.now();say(w.clip);
-  const bar=$('#tbar');if(bar&&!SHOTM){bar.style.transition=`width ${T}ms linear`;requestAnimationFrame(()=>requestAnimationFrame(()=>bar.style.width='0%'));timer=setTimeout(()=>done(false,null),T)}
-  if(SHOTM&&bar)bar.style.width='62%';
-  function done(ok,el){clearTimeout(timer);const box=$('.pics');if(box)box.dataset.done=1;
-   const left=Math.max(0,T-(Date.now()-t0));
-   if(ok){streak++;right++;const gain=500+Math.round(500*left/T)+Math.min(streak-1,5)*50;score+=gain;toast2(`+${gain}`+(streak>2?` · 🔥 ${streak} ورا بعض`:''))}else{streak=0}
+  if(i>0)say(w.clip);else aTimer(()=>say(w.clip),SHOTM?0:4800);
+  function done(ok,el){const box=$('.pics');if(box)box.dataset.done=1;
+   if(ok){streak++;right++;const gain=500+Math.min(streak-1,5)*20;score+=gain;toast2(`+${gain}`+(streak>2?` · 🔥 ${streak} ورا بعض`:''))}else{streak=0}
    document.querySelectorAll('.pic').forEach(p=>{if(p.dataset.en===w.en)p.classList.add('right');else if(p===el)p.classList.add('wrong');else p.classList.add('dim')});
-   sfx(ok);praise(ok);i++;setTimeout(q,1700)}
+   sfx(ok);praise(ok);i++;setTimeout(q,1900)}
  }
  q();
 }
@@ -81,7 +79,7 @@ function memory(){
  const cards=shuf(ws.flatMap(w=>[{k:w.en,t:'p',w},{k:w.en,t:'w',w}]));
  let open=[],matched=0,moves=0,lock=false;
  function draw(){
-  A.innerHTML=top('لعبة الذاكرة')+`<div class="stage">${cat('think','اقلب كارتين. لو هم زي بعض، هيفضلوا مفتوحين.')}
+  A.innerHTML=top('لعبة الذاكرة')+`<div class="stage">${ins('memory','think')}
   <div class="gx-hud"><span>حركات ${moves}</span><span>${matched}/${n}</span></div>
   <div class="mem">${cards.map((c,i)=>`<button class="mc ${c.on?'on':''} ${c.m?'ok':''}" data-g="flip" data-i="${i}"><span class="f">${c.on||c.m?(c.t==='p'?`<img src="${c.w.img}">`:`<b>${E(c.w.en)}</b>`):'؟'}</span></button>`).join('')}</div></div>`;
  }
@@ -101,7 +99,7 @@ function hunt(){
  function q(){
   if(i>=N)return finish('hunt',sc,N,`${sc} من ${N} صح`);
   const l=qs[i],opts=shuf([l,...pick(L.filter(x=>x.ch!==l.ch),3)]);
-  A.innerHTML=top('صيد الأصوات')+`<div class="stage">${cat('think','اسمع الصوت وبعدين دوس على الحرف اللي بيطلع منه.')}
+  A.innerHTML=top('صيد الأصوات')+`<div class="stage">${ins('hunt','think')}
   <div class="gx-hud"><span>${i+1}/${N}</span><span>${sc} صح</span></div>
   <button class="hear big" data-g="hear" data-clip="${l.soundClip}">🔊 اسمع الصوت</button>
   <div class="gx-letters">${opts.map(o=>`<button class="lt" data-g="ans" data-ch="${o.ch}"><b>${o.ch}</b><small>${o.small}</small></button>`).join('')}</div></div>`;
@@ -110,8 +108,8 @@ function hunt(){
    if(act!=='ans'||$('.gx-letters').dataset.done)return;$('.gx-letters').dataset.done=1;
    const ok=el.dataset.ch===l.ch;if(ok)sc++;
    document.querySelectorAll('.lt').forEach(b=>{if(b.dataset.ch===l.ch)b.classList.add('right');else if(b===el)b.classList.add('wrong');else b.classList.add('dim')});
-   sfx(ok);praise(ok);if(!ok)setTimeout(()=>say(l.nameClip),1100);i++;setTimeout(q,ok?1400:2600)};
-  say(l.soundClip);
+   sfx(ok);praise(ok);if(!ok)aTimer(()=>say(l.nameClip),2400);i++;setTimeout(q,ok?1400:3800)};
+  dsay(l.soundClip,i===0);
  }
  q();
 }
@@ -121,17 +119,17 @@ function pop(){
  function q(){
   if(i>=N)return finish('pop',sc,N,`${sc} من ${N} من أول محاولة`);
   const w=qs[i],opts=wordOpts(w,5,P),cols=['#FF7A1A','#58CC02','#1CB0F6','#FFC800','#A560FF'];
-  A.innerHTML=top('فرقع البالونة')+`<div class="stage">${cat('wave','اسمع الكلمة وفرقع البالونة بتاعتها. البالونات بتطلع براحة.')}
+  A.innerHTML=top('فرقع البالونة')+`<div class="stage">${i===0?ins('pop'):''}
   <div class="gx-hud"><span>${i+1}/${N}</span><span>${sc} صح</span></div>
   <button class="hear big" data-g="hear" data-clip="${w.clip}">🔊 اسمع الكلمة</button>
-  <div class="sky">${opts.map((o,k)=>`<button class="bal" data-g="ans" data-en="${E(o.en)}" style="background:${cols[k]};right:${2+k*17}%;animation-duration:${(SHOTM?0:9+k*1.3)}s;animation-delay:${-k*1.7}s;${SHOTM?`bottom:${30+(k%3)*22}%`:''}"><span>${E(o.en)}</span></button>`).join('')}</div></div>`;
+  <div class="sky">${opts.map((o,k)=>`<button class="bal" data-g="ans" data-en="${E(o.en)}" style="background:${cols[k]};right:${2+k*17}%;animation-duration:${(SHOTM?0:9+k*1.3)}s;animation-delay:${-k*1.7}s;${SHOTM?`bottom:${30+(k%3)*22}%`:''}"><img src="${o.img}"><span>${E(o.en)}</span></button>`).join('')}</div></div>`;
   let tried=0;
   Games._h=(act,el)=>{
    if(act==='hear'){say(w.clip);return}
    if(act!=='ans')return;
    if(el.dataset.en===w.en){el.classList.add('popped');sfx(1);praise(1);if(!tried)sc++;i++;setTimeout(q,1100)}
    else{tried=1;el.classList.add('popped');sfx(0);say(w.clip)}};
-  say(w.clip);
+  dsay(w.clip,i===0);
  }
  q();
 }
@@ -141,7 +139,7 @@ function build(){
  function q(){
   if(i>=N)return finish('build',sc,N,`${sc} من ${N} من غير غلط`);
   const w=qs[i],ch=w.en.split(''),tiles=shuf(ch.map((c,k)=>({c,k})));let got=[],err=0;
-  const draw=()=>{A.innerHTML=top('ركّب الكلمة')+`<div class="stage">${cat('think','اسمع الكلمة ورتّب حروفها. لو غلطت، جرّب تاني.')}
+  const draw=()=>{A.innerHTML=top('ركّب الكلمة')+`<div class="stage">${i===0?ins('build','think'):''}
   <div class="gx-hud"><span>${i+1}/${N}</span><span>${sc} صح</span></div>
   <div class="card" style="text-align:center"><img class="word" src="${w.img}" style="width:110px;height:110px"><button class="hear" data-g="hear" data-clip="${w.clip}">🔊 اسمع</button></div>
   <div class="slots" dir="ltr">${ch.map((c,k)=>`<span class="slot ${got[k]!=null?'full':''}">${got[k]!=null?tiles.find(t=>t.k===got[k]).c:''}</span>`).join('')}</div>
@@ -153,9 +151,9 @@ function build(){
    if(act!=='tile')return;const k=+el.dataset.k;if(got.includes(k))return;
    const t=tiles.find(x=>x.k===k);
    if(t.c===ch[got.length]||(ch.filter((c,x)=>c===t.c).length>1&&ch[got.length]===t.c)){got.push(k);draw();
-    if(got.length===ch.length){sfx(1);praise(1);say(w.clip);if(!err)sc++;i++;setTimeout(q,1400)}}
+    if(got.length===ch.length){sfx(1);say(w.clip);if(!err)sc++;i++;setTimeout(q,1400)}}
    else{err++;sfx(0);el.classList.add('err');setTimeout(()=>el.classList.remove('err'),400)}};
-  draw();say(w.clip);
+  draw();dsay(w.clip,i===0);
   if(SHOTM){got=[tiles.find(t=>t.c===ch[0]).k];draw()}
  }
  q();
@@ -163,7 +161,7 @@ function build(){
 /* ---------- surprise board (Bamboozle style) ---------- */
 function board(mode){
  if(!mode){
-  A.innerHTML=top('لوحة المفاجآت')+`<div class="stage">${cat('wave','جاوب صح واختار مربع. فيه نقط، وفيه سرقة، وتبديل، وقنبلة! العب ضد القط أو ضد صاحبك.')}
+  A.innerHTML=top('لوحة المفاجآت')+`<div class="stage">${ins('board-mode')}
   <button class="btn green" data-g="mode" data-m="cat">العب ضد القط 🐱</button>
   <button class="btn brand" data-g="mode" data-m="two">لاعبين على نفس الموبايل 👥</button>
   <button class="btn ghost" data-g="hub">⬅ كل الألعاب</button></div>`;
@@ -216,7 +214,7 @@ function board(mode){
  ask();
 }
 const RUN={speed,memory,hunt,pop,build,board:()=>board(SHOTM?'cat':undefined)};
-Games.play=function(id,ctx){Games.ctx=ctx||Games.ctx;Games.cur=id;Games._h=null;RUN[id]();window.scrollTo(0,0)};
+Games.play=function(id,ctx){stopAudio();Games.ctx=ctx||Games.ctx;Games.cur=id;Games._h=null;RUN[id]();window.scrollTo(0,0)};
 Games.render=function(){
  const m=location.hash.match(/^#\/game\/([a-z]+)(?:\/(.+))?$/);
  if(m)Games.play(m[1],{lesson:m[2]||null});else{Games.ctx=null;Games.hub()}

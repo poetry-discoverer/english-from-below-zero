@@ -26,15 +26,21 @@ function sfx(kind){ /* placeholder feedback sound until Achird feedback clips ar
  }catch(e){}
 }
 function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),1600)}
+let CUR=null;const ATM=new Set();
+function stopAudio(){ATM.forEach(t=>clearTimeout(t));ATM.clear();if(CUR){try{CUR.pause();CUR.currentTime=0}catch(e){}CUR=null}document.querySelectorAll('.playing').forEach(e=>e.classList.remove('playing'))}
+function aTimer(fn,ms){const t=setTimeout(()=>{ATM.delete(t);fn()},ms);ATM.add(t);return t}
+window.stopAudio=stopAudio;window.aTimer=aTimer;
 function playClip(id,quiet){
  if(!id)return;
- const a=new Audio('../audio/'+id+'.mp3');a.playbackRate=S.rate;
+ stopAudio();
+ const a=new Audio('../audio/'+id+'.mp3');a.playbackRate=S.rate;CUR=a;
  const els=[...document.querySelectorAll('[data-clip="'+id+'"],[data-pclip="'+id+'"]')];
- const off=()=>els.forEach(e=>e.classList.remove('playing'));
+ const off=()=>{els.forEach(e=>e.classList.remove('playing'));if(CUR===a)CUR=null};
  els.forEach(e=>e.classList.add('playing'));
  a.addEventListener('ended',off);a.addEventListener('error',off);a.addEventListener('pause',off);
  a.play().catch(()=>{off();if(!quiet)toast('مقطع الصوت بيتركب في النسخة النهائية')});
 }
+window.playClip=playClip;
 function esc(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')}
 
 /* ---------- shared chrome ---------- */
@@ -176,6 +182,7 @@ function curGuide(L,c){
  return guideId('g-listen','think');
 }
 function renderStep(){
+ stopAudio();
  const st=G.steps[G.idx];
  const L=G.item;
  let h=topbar(L.title_ar)+`<div class="stage">`+prog(G.steps,G.idx);
@@ -282,7 +289,7 @@ function renderStep(){
   const E=st.E,pass=E.pass_count||Math.ceil(E.quiz.length*.7);
   const ok=G.score>=pass;
   h+=`<div class="win"><img class="mascot" src="img/mascot-${ok?'win':'think'}-t.png">
-   <div class="cup" style="font-size:60px">${ok?'🏆':'💪'}</div>
+   ${ok?'<div class="medal">★</div>':'<div class="medal" style="background:radial-gradient(circle at 35% 30%,#CFE9FF,#1CB0F6);border-color:#1089C4;box-shadow:0 6px 0 #0B6FA0;text-shadow:none">↻</div>'}
    <h2>${ok?'عديت الامتحان!':'قريب منها!'}</h2>
    <div class="score-line">`+G.marks.map(m=>`<i class="${m?'ok':'bad'}"></i>`).join('')+`</div>
    <p style="color:#9A7B5F">${G.score} من ${E.quiz.length} صح — المطلوب ${pass}</p>
@@ -294,7 +301,7 @@ function renderStep(){
  }
  app.innerHTML=h+`</div>`;
  window.scrollTo(0,0);
- if(G._gclip&&!SHOT){const c=G._gclip;G._gclip=null;setTimeout(()=>playClip(c,true),350);}
+ if(G._gclip&&!SHOT){const c=G._gclip;G._gclip=null;aTimer(()=>playClip(c,true),350);}
 }
 function banner(ok,txt,nextLabel){
  const b=document.createElement('div');
@@ -314,7 +321,7 @@ function answered(ok,explain,forceNext){
  G.answered++;G.marks=G.marks||[];G.marks.push(ok);
  addXP(ok?(G.tries?5:10):0);
  banner(ok,explain||'',G.idx===G.steps.length-2?'شوف نتيجتك ★':undefined);
- if(!SHOT){const fc=ok?'fx-ok'+(1+(G.answered%3)):'fx-no'+(1+(G.answered%2));setTimeout(()=>playClip(fc,true),250);}
+ if(!SHOT){const fc=ok?'fx-ok'+(1+(G.answered%3)):'fx-no'+(1+(G.answered%2));aTimer(()=>playClip(fc,true),250);}
  if(!ok&&forceNext){/* exams always advance after showing correct */}
 }
 function lockOpts(correctI,pickedI){
@@ -328,6 +335,7 @@ function lockOpts(correctI,pickedI){
 
 /* ---------- router ---------- */
 function route(){
+ stopAudio();
  closeSheet();clearBanner();
  const h=location.hash;
  const m=h.match(/^#\/(lesson|exam)\/(.+)$/);

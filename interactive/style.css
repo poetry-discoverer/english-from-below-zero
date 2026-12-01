@@ -260,3 +260,13 @@ body.shot .stage>*,body.shot .guide img,body.shot .banner img,body.shot .big-let
 .pics{grid-template-columns:1fr 1fr!important}
 .bal{width:80px;height:92px;font-size:13px;line-height:1.1}
 .mascot-float{background:none}
+
+.gx-back{background:#FF7A1A;color:#fff;font-weight:900;font-size:17px;min-height:46px;padding:0 18px;border-radius:23px;border-bottom:4px solid #D95F00;white-space:nowrap}
+.gx-adults{margin-top:18px;background:#fff;border:2px solid #F1E3D0;border-radius:16px;padding:10px 12px}
+.gx-adults summary{font-weight:900;font-size:16px;color:#7A6650;padding:6px 0;cursor:pointer}
+.bal{width:96px;height:112px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px}
+.bal img{width:46px;height:46px;pointer-events:none}
+.tile{width:62px!important;height:68px!important;font-size:34px!important;border-radius:16px!important}
+.slot{width:52px!important;height:60px!important;font-size:32px!important}
+.medal{width:96px;height:96px;margin:6px auto;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FFE680,#FFC800 60%,#E0A800);border:6px solid #FFB000;color:#fff;font-size:52px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 0 #C98900;text-shadow:0 2px 0 #C98900}
+.bal img{background:#fff;border-radius:50%;padding:4px;width:52px;height:52px}
