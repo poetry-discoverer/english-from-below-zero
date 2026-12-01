@@ -1,7 +1,7 @@
 /* Zayed grammar pilot engine: map + card/learn/pick/tiles runner. Offline, localStorage only. */
 'use strict';
 const $=s=>document.querySelector(s);
-const D=window.GD;
+const D={levels:window.GD.levels.concat(window.GD2?window.GD2.levels:[]),lessons:window.GD.lessons.concat(window.GD2?window.GD2.lessons:[])};
 const app=$('#app');
 const S=Object.assign({xp:0,done:{},skip:0,rate:0.8},JSON.parse(localStorage.getItem('zg1')||'null')||{});
 function save(){try{localStorage.setItem('zg1',JSON.stringify(S))}catch(e){}}
@@ -35,7 +35,7 @@ const shuf=(a,seed)=>{a=a.slice();let s=seed||1;for(let i=a.length-1;i>0;i--){s=
 function unlocked(n){return true} /* all lessons open; progress still tracked (Omar, Dec 1) */
 function renderMap(){
   stopAudio();G=null;
-  let h=topbar('قواعد من تحت الصفر')+`<div class="stage"><div class="wmap-head"><div class="big-pen">🗣️</div><h1>قواعد من تحت الصفر</h1><p>القواعد بالمصري، خطوة خطوة. نسخة تجريبية: أول ٣ دروس.</p></div>`;
+  let h=topbar('قواعد من تحت الصفر')+`<div class="stage"><div class="wmap-head"><div class="big-pen">🗣️</div><h1>قواعد من تحت الصفر</h1><p>القواعد بالمصري، خطوة خطوة.</p></div>`;
   D.levels.forEach(lv=>{
     const ls=D.lessons.filter(l=>l.level===lv.n);const done=ls.filter(l=>S.done[l.id]).length;
     h+=`<div class="wlevel"><div class="wlv-head"><div class="wlv-n">${lv.n}</div><div><div class="wlv-t">${esc(lv.title)}</div><div class="wlv-s">${esc(lv.sub)} · ${done}/${ls.length}</div></div></div><div class="wnodes">`;
