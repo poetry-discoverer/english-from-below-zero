@@ -1,0 +1,6 @@
+Image credits - Zayed beginner English site (english-from-below-zero)
+
+Emoji: Noto Emoji, Google, Apache 2.0
+Source: github.com/googlefonts/noto-emoji (2D/png/128). The repo README licenses tools and most image resources under Apache 2.0; the 2D/svg directory carries an Apache-2.0 LICENSE file. 2D/png has no separate LICENSE file, so the PNG licence rests on that README line.
+
+Illustrations without a Noto emoji (38 files: family members, body parts, household objects, etc.) were generated for this project and need no third-party credit.

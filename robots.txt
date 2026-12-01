@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://poetry-discoverer.github.io/english-from-below-zero/sitemap.xml
