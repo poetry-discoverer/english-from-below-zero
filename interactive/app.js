@@ -5,14 +5,27 @@ const app=$('#app');
 const SHOT=new URLSearchParams(location.search).get('shot');
 if(SHOT&&!new URLSearchParams(location.search).get('live'))document.body.classList.add('shot');
 
-/* ---------- state ---------- */
+/* ---------- state (shared with the main site: efbz_state) ---------- */
+const LSKEY='efbz_state';
+function dayKey(d){const x=d||new Date();return x.getFullYear()+'-'+(x.getMonth()+1)+'-'+x.getDate()}
+function loadMain(){let st={};try{st=JSON.parse(localStorage.getItem(LSKEY))||{}}catch(e){}
+ /* one-time merge from the old interactive-only keys */
+ try{const ox=+(localStorage.getItem('zy-xp')||0),od=JSON.parse(localStorage.getItem('zy-done')||'[]'),os=+(localStorage.getItem('zy-streak')||0);
+  if(ox||od.length||os){st.xp=Math.max(st.xp||0,ox);st.done=st.done||{};od.forEach(i=>st.done[i]=st.done[i]||1);const k=st.streak||(st.streak={n:0,last:'',best:0});k.n=Math.max(k.n||0,os);k.best=Math.max(k.best||0,k.n);
+   localStorage.removeItem('zy-xp');localStorage.removeItem('zy-streak');localStorage.removeItem('zy-done');
+   try{localStorage.setItem(LSKEY,JSON.stringify(st))}catch(e){}}}catch(e){}
+ return st}
+const MST=loadMain();
 const S={
- xp:SHOT?230:+(localStorage.getItem('zy-xp')||0),
- streak:SHOT?4:+(localStorage.getItem('zy-streak')||1),
+ xp:SHOT?230:(MST.xp||0),
+ streak:SHOT?4:((MST.streak&&MST.streak.n)||0),
  rate:+(localStorage.getItem('zy-rate')||0.8),
- done:new Set(SHOT?['c1-u1-l1','c1-u1-l2','c1-u1-l3']:JSON.parse(localStorage.getItem('zy-done')||'[]')),
+ done:new Set(SHOT?['c1-u1-l1','c1-u1-l2','c1-u1-l3']:Object.keys(MST.done||{})),
 };
-function save(){if(SHOT)return;localStorage.setItem('zy-xp',S.xp);localStorage.setItem('zy-streak',S.streak);localStorage.setItem('zy-done',JSON.stringify([...S.done]))}
+function save(){if(SHOT)return;try{const st=JSON.parse(localStorage.getItem(LSKEY))||{};st.xp=S.xp;st.done=st.done||{};S.done.forEach(i=>st.done[i]=st.done[i]||1);
+ const k=st.streak||(st.streak={n:0,last:'',best:0}),t=dayKey(),y=dayKey(new Date(Date.now()-864e5));
+ if(k.last!==t){k.n=(k.last===y)?(k.n||0)+1:1;k.last=t}k.best=Math.max(k.best||0,k.n);st.streak=k;S.streak=k.n;
+ localStorage.setItem(LSKEY,JSON.stringify(st))}catch(e){}}
 
 /* ---------- audio ---------- */
 let AC=null;
