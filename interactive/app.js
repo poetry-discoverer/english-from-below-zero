@@ -49,6 +49,7 @@ function topbar(unit){
   <div class="chip xp">★ <span class="n" id="xpN">${S.xp}</span></div>
   <div class="unit">${esc(unit||'إنجليزي من تحت الصفر')}</div>
   <div class="chip streak">☀ ${S.streak} ${S.streak>2?'أيام':'يوم'}</div>
+  <a class="chip" href="../index.html" style="text-decoration:none;color:inherit" aria-label="الموقع الرئيسي">🏠</a>
  </div>`;
 }
 function addXP(n){
