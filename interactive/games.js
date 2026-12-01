@@ -247,6 +247,3 @@ document.addEventListener('click',e=>{
 window.Games=Games;
 })();
 
-.gx-chal{background:#FFF3DC;border:2px solid #F2D49B;border-radius:18px;padding:12px 14px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px}
-.gx-chal b{color:#8a5a00}.gx-chal span{font-size:13px;color:#9A7B5F}
-.gx-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
