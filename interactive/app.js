@@ -66,7 +66,7 @@ function confetti(){
 function guide(text,clipId,pose){
  if(clipId)G._gclip=clipId;
  return `<div class="guide">
-  <img src="img/mascot-${pose||'wave'}.png" alt="">
+  <img src="img/mascot-${pose||'wave'}-t.png" alt="">
   <div class="bubble" ${clipId?`data-a="play" data-clip="${clipId}"`:''}>${esc(text)}
    ${clipId?`<button class="say" data-a="play" data-clip="${clipId}">🔊 اسمع المعلّم</button>`:''}
   </div></div>`;
@@ -92,6 +92,7 @@ function firstNotDone(){
 function renderMap(){
  const cur=firstNotDone();
  let h=topbar('خريطة التعلّم')+`
+ <button class="gx-banner" data-g="hub"><img src="img/mascot-win-t.png"><div><b>الألعاب</b><span>العب وراجع اللي اتعلمته</span></div><i>⬅</i></button>
  <div class="map-head">
   <h1>إنجليزي من تحت الصفر</h1>
   <p>خطوة خطوة، من غير ما تحس بأي صعوبة</p>
@@ -104,7 +105,7 @@ function renderMap(){
    const off=offs[i%offs.length];
    const label=l.title_ar.split('،')[0].split(':')[0];
    h+=`<div class="node-row"><div class="node ${st}" style="transform:translateX(${off}px)">
-    ${l.id===cur?'<img class="mascot-float" src="img/mascot-wave.png">':''}
+    ${l.id===cur?'<img class="mascot-float" src="img/mascot-wave-t.png">':''}
     <button class="circle" data-a="${st==='locked'?'locked':'open'}" data-id="${l.id}" data-kind="lesson">${st==='done'?'✓':(i+1)}</button>
     <div class="nm">${esc(label)}</div>
    </div></div>`;
@@ -258,7 +259,7 @@ function renderStep(){
    <div class="tf-btns"><button class="tf yes" data-a="tf" data-v="1">صح ✓</button><button class="tf no" data-a="tf" data-v="0">غلط ✗</button></div>`;
  }
  else if(st.t==='break'){
-  h+=`<div class="win"><img class="mascot" src="img/mascot-think.png">
+  h+=`<div class="win"><img class="mascot" src="img/mascot-think-t.png">
    <h2>شوية راحة</h2>
    <p style="color:#9A7B5F;font-size:17px;line-height:1.7">انت ماشي كويس اوي. خد نفس،<br>ودوس كمل لما تكون جاهز. <button class="say" data-a="play" data-clip="g-break">🔊</button></p>
    <button class="btn green" data-a="next">كمل ⬅</button></div>`;
@@ -267,19 +268,20 @@ function renderStep(){
  else if(st.t==='win'){
   const total=G.answered,sc=G.score;
   const stars=sc>=total?3:sc>=Math.ceil(total*.7)?2:1;
-  h+=`<div class="win"><img class="mascot" src="img/mascot-win.png">
+  h+=`<div class="win"><img class="mascot" src="img/mascot-win-t.png">
    <h2>خلصت الدرس!</h2>
    <div class="stars">${[1,2,3].map(i=>`<span class="${i<=stars?'on':'off'}">★</span>`).join('')}</div>
    <p style="color:#9A7B5F">جاوبت ${sc} من ${total} صح</p>
    <div class="xp-box"><div class="xp-pill">+${S.xp-G.xp0} XP ★</div></div>
    <button class="btn green" data-a="finish">كمل للخريطة ⬅</button>
+   ${window.Games&&G.kind==='lesson'?window.Games.reward(G.id):''}
    <button class="btn ghost" data-a="replay">راجع الدرس تاني</button></div>`;
   confetti();sfx('ok');G._gclip='fx-win';
  }
  else if(st.t==='examend'){
   const E=st.E,pass=E.pass_count||Math.ceil(E.quiz.length*.7);
   const ok=G.score>=pass;
-  h+=`<div class="win"><img class="mascot" src="img/mascot-${ok?'win':'think'}.png">
+  h+=`<div class="win"><img class="mascot" src="img/mascot-${ok?'win':'think'}-t.png">
    <div class="cup" style="font-size:60px">${ok?'🏆':'💪'}</div>
    <h2>${ok?'عديت الامتحان!':'قريب منها!'}</h2>
    <div class="score-line">`+G.marks.map(m=>`<i class="${m?'ok':'bad'}"></i>`).join('')+`</div>
@@ -297,7 +299,7 @@ function renderStep(){
 function banner(ok,txt,nextLabel){
  const b=document.createElement('div');
  b.className='banner '+(ok?'ok':'no');
- b.innerHTML=`<div class="row"><img src="img/mascot-${ok?'win':'think'}.png">
+ b.innerHTML=`<div class="row"><img src="img/mascot-${ok?'win':'think'}-t.png">
   <div><div class="t">${ok?'برافو! صح':'لأ، مش دي'}</div><div class="x">${esc(txt)}</div></div></div>
   <button class="btn ${ok?'green':'brand'}" data-a="${ok?'next':'retry'}">${ok?(nextLabel||'كمل ⬅'):'اسمع تاني وحاول من جديد'}</button>`;
  document.body.appendChild(b);
@@ -330,6 +332,7 @@ function route(){
  const h=location.hash;
  const m=h.match(/^#\/(lesson|exam)\/(.+)$/);
  if(m){if(!G||G.id!==m[2])startRun(m[2],m[1]);else renderStep();}
+ else if(/^#\/games?(\/|$)/.test(h))Games.render();
  else renderMap();
 }
 window.addEventListener('hashchange',route);
@@ -425,6 +428,9 @@ document.addEventListener('click',e=>{
 function renderShot(){
  S.done=new Set(['c1-u1-l1','c1-u1-l2','c1-u1-l3']);
  if(SHOT==='map'){renderMap();return}
+ if(SHOT==='games'){Games.hub();return}
+ if(SHOT&&SHOT.startsWith('g-')){Games.play(SHOT.slice(2),null);return}
+ if(SHOT==='reward'){G={id:'c1-u1-l2',kind:'lesson',item:window.LESSONS[1],steps:[{t:'win',L:window.LESSONS[1]}],idx:0,score:3,answered:4,xp0:S.xp-40};renderStep();return}
  if(SHOT==='lesson'){
   const L=window.LESSONS.find(l=>l.id==='c1-u1-l1');
   G={id:L.id,kind:'lesson',item:L,steps:buildSteps(L),idx:3,score:2,answered:2,xp0:S.xp};
