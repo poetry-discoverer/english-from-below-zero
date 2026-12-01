@@ -9,7 +9,11 @@ const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=rnd(i+1);[a[i],
 const pick=(a,n)=>shuf(a).slice(0,n);
 const say=(id)=>{if(window.playClip&&id)window.playClip(id,true)};
 const gs=()=>({stars:+(localStorage.getItem('zy-gstars')||0),best:JSON.parse(localStorage.getItem('zy-gbest')||'{}')});
-function addStars(n,game,score){const s=gs();localStorage.setItem('zy-gstars',s.stars+n);if(score!=null&&score>(s.best[game]||0)){s.best[game]=score;localStorage.setItem('zy-gbest',JSON.stringify(s.best))}}
+function addStars(n,game,score){const s=gs();localStorage.setItem('zy-gstars',s.stars+n);if(score!=null&&score>(s.best[game]||0)){s.best[game]=score;localStorage.setItem('zy-gbest',JSON.stringify(s.best))}try{window.addXP&&window.addXP(n)}catch(e){}}
+const dayKey=()=>{const x=new Date();return x.getFullYear()+'-'+(x.getMonth()+1)+'-'+x.getDate()};
+function chalPicks(){const k=dayKey();let h=0;for(const c of k)h=(h*31+c.charCodeAt(0))>>>0;const ids=['speed','memory','hunt','pop','build'];return ids.slice().sort(()=>(h=(h*1103515245+12345)>>>0)%2?1:-1).slice(0,3)}
+function chalGet(){try{const c=JSON.parse(localStorage.getItem('zy-chal')||'{}');return c.d===dayKey()?c:{d:dayKey(),done:[],bonus:false}}catch(e){return{d:dayKey(),done:[],bonus:false}}}
+function chalMark(game){const c=chalGet();const picks=chalPicks();if(picks.indexOf(game)<0||c.done.indexOf(game)>-1)return;c.done.push(game);let msg='';if(c.done.length>=3&&!c.bonus){c.bonus=true;const s=gs();localStorage.setItem('zy-gstars',s.stars+5);try{window.addXP&&window.addXP(5)}catch(e){}msg='🏆 خلصت تحدي النهارده! +5 نجوم'}localStorage.setItem('zy-chal',JSON.stringify(c));if(msg&&window.toast)toast(msg)}
 function top(t){const s=gs();return `<div class="topbar"><div class="chip xp">★ <span class="n">${s.stars}</span></div><div class="unit">${E(t)}</div><button class="gx-back" data-g="hub">⬅ رجوع</button></div>`}
 function cat(pose,txt,clip){return `<div class="guide"><img src="img/mascot-${pose}-t.png" alt=""><div class="bubble" ${clip?`data-a="play" data-clip="${clip}"`:''}>${E(txt)}</div></div>`}
 function praise(ok){const t=D().teacher;const c=pick(ok?t.ok:t.no,1)[0];aTimer(()=>say(c),200);}
@@ -32,7 +36,9 @@ Games.hub=function(){stopAudio();
  const card=g=>`<button class="gx-card" data-g="play" data-game="${g.id}"><div class="ic">${g.ic}</div><div class="t">${g.t}</div><div class="d">${g.d}</div>${s.best[g.id]?`<div class="b">أحسن نتيجة ${s.best[g.id]}</div>`:''}</button>`;
  const d=D(),cur=Games.ctx&&Games.ctx.lesson&&d.lessons&&d.lessons[Games.ctx.lesson]?Games.ctx.lesson:null;
  const les=Object.entries(d.lessons||{}).map(([id,l])=>{const set=new Set(l.words);return{id,title:l.title,n:d.words.filter(w=>set.has(w.en)).length}}).filter(x=>x.n>=4);
- A.innerHTML=top('ألعاب')+`<div class="stage">`+ins('hub')+`<div class="gx-grid">`+kid.map(card).join('')+`</div>
+ const ch=chalGet(),picks=chalPicks();
+ const chCard=`<div class="gx-chal"><b>🏆 تحدي النهارده</b><span>${ch.bonus?'خلصت التحدي! برافو عليك 🌟':'العب الألعاب دي النهارده وخد +5 نجوم'}</span><div class="gx-chips">${picks.map(id=>{const g=GAMES.find(x=>x.id===id);const dn=ch.done.indexOf(id)>-1;return `<button class="gx-lc${dn?' on':''}" data-g="play" data-game="${id}"><b>${dn?'✅ ':''}${g.ic} ${g.t}</b></button>`}).join('')}</div></div>`;
+ A.innerHTML=top('ألعاب')+`<div class="stage">`+ins('hub')+chCard+`<div class="gx-grid">`+kid.map(card).join('')+`</div>
  ${les.length?`<div class="gx-sec">العب بكلمات درس معين${cur?' · <b>'+E(d.lessons[cur].title)+'</b>':''}</div>
  ${cur?`<button class="btn ghost" data-g="lesall">✕ كل الكلمات</button>`:''}
  <div class="gx-les">${les.map(l=>`<button class="gx-lc${l.id===cur?' on':''}" data-g="les" data-id="${l.id}"><b>${E(l.title)}</b><span>${l.n} كلمة</span></button>`).join('')}</div>`:''}
@@ -46,7 +52,7 @@ Games.hub=function(){stopAudio();
 /* ---------- shared finish ---------- */
 function finish(game,score,max,extra){
  const ratio=max?score/max:1,st=ratio>=.9?3:ratio>=.6?2:1;
- addStars(st,game,score);
+ addStars(st,game,score);chalMark(game);
  const lesson=Games.ctx&&Games.ctx.lesson;
  A.innerHTML=top('خلصت اللعبة')+`<div class="stage"><div class="win"><img class="mascot" src="img/mascot-win-t.png"><h2>برافو عليك!</h2>
  <div class="stars">${[1,2,3].map(i=>`<span class="${i<=st?'on':'off'}">★</span>`).join('')}</div>
@@ -240,3 +246,7 @@ document.addEventListener('click',e=>{
 });
 window.Games=Games;
 })();
+
+.gx-chal{background:#FFF3DC;border:2px solid #F2D49B;border-radius:18px;padding:12px 14px;margin:0 0 14px;display:flex;flex-direction:column;gap:4px}
+.gx-chal b{color:#8a5a00}.gx-chal span{font-size:13px;color:#9A7B5F}
+.gx-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
