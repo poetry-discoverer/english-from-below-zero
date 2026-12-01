@@ -1,5 +1,6 @@
 /* Zayed writing course (الكتابة من تحت الصفر): handwriting tracing + typed writing. Everything stays on the device. */
 'use strict';
+const HAVE=new Set(window.AUDIO_HAVE||[]);const hasA=id=>!!id&&HAVE.has(id);
 const $=s=>document.querySelector(s);
 const D=window.WD, SK=window.SK;
 const app=$('#app');
@@ -12,7 +13,6 @@ function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clea
 /* ---------- audio: one global player ---------- */
 let CUR=null;
 function stopAudio(){if(CUR){try{CUR.pause();CUR.currentTime=0}catch(e){}CUR=null}document.querySelectorAll('.playing').forEach(e=>e.classList.remove('playing'))}
-const HAVE=new Set(window.AUDIO_HAVE||[]);const hasA=id=>!!id&&HAVE.has(id);
 function playClip(id,quiet){
   if(!id)return; if(window.AUDIO_HAVE&&!hasA(id)){toast('الصوت بيتجهز، جرّب تاني قريب');return} stopAudio();
   const a=new Audio('audio/'+id+'.mp3');a.playbackRate=S.rate;CUR=a;
