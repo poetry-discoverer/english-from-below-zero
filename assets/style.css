@@ -105,7 +105,7 @@ a{color:var(--blue);text-decoration:none}
 .complete-zone{text-align:center;margin:30px 0 60px}
 .navrow{display:flex;gap:10px;justify-content:space-between;margin:10px 0 40px}
 .footer{padding:26px 0 60px;text-align:center;color:var(--ink-soft);font-size:.85rem}
-.fade{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s}
+.fade{opacity:0;transform:translateY(14px);transition:opacity .5s,transform .5s;animation:fadeInFailsafe .6s ease 1.4s forwards}
 .fade.in{opacity:1;transform:none}
 #confetti{position:fixed;inset:0;pointer-events:none;z-index:0}main,.wrap,#player,.lesson-head,#lhead{position:relative;z-index:1}
 mark{background:#fff3b0;border-radius:4px;padding:0 3px}
@@ -274,3 +274,5 @@ html[style*="zoom"] #srq,html[style*="zoom"] .search input{font-size:.85rem}
 @media(min-width:700px){.topbar .logo{font-size:1.6rem!important}.topbar .logo .owl,.topbar .logo .owl img{width:64px!important;height:64px!important}.topbar .stats .pill{font-size:.85rem!important}}
 .hero h1{color:#652808}
 
+
+@keyframes fadeInFailsafe{to{opacity:1;transform:none}}
