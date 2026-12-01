@@ -12,8 +12,9 @@ function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clea
 /* ---------- audio: one global player ---------- */
 let CUR=null;
 function stopAudio(){if(CUR){try{CUR.pause();CUR.currentTime=0}catch(e){}CUR=null}document.querySelectorAll('.playing').forEach(e=>e.classList.remove('playing'))}
+const HAVE=new Set(window.AUDIO_HAVE||[]);const hasA=id=>!!id&&HAVE.has(id);
 function playClip(id,quiet){
-  if(!id)return; stopAudio();
+  if(!id)return; if(window.AUDIO_HAVE&&!hasA(id)){toast('الصوت بيتجهز، جرّب تاني قريب');return} stopAudio();
   const a=new Audio('audio/'+id+'.mp3');a.playbackRate=S.rate;CUR=a;
   const els=[...document.querySelectorAll('[data-clip="'+id+'"]')];els.forEach(e=>e.classList.add('playing'));
   const off=()=>{els.forEach(e=>e.classList.remove('playing'));if(CUR===a)CUR=null};
@@ -21,7 +22,7 @@ function playClip(id,quiet){
   a.play().catch(()=>{off()});
 }
 function hearBtn(clip,label){
-  if(!clip)return '';
+  if(!hasA(clip))return '';
   return `<button class="hear" data-a="play" data-clip="${clip}">🔊 ${esc(label||'اسمع')}</button>`;
 }
 
@@ -205,8 +206,8 @@ function lessonDone(n){return !!S.done[D.lessons[n-1].id]}
 function unlocked(n){return true} /* all lessons open; progress still tracked (Omar, Dec 1) */
 function guide(text,clip,pose,en){
   return `<div class="guide"><img src="img/mascot-${pose||'wave'}-t.png" alt="">
-  <div class="bubble" ${clip?`data-a="play" data-clip="${clip}"`:''}>${esc(text)}${en?`<div class="tinyen" dir="ltr" lang="en">${esc(en)}</div>`:''}
-  ${clip?`<button class="say" data-a="play" data-clip="${clip}">🔊 اسمع المعلّم</button>`:''}</div></div>`;
+  <div class="bubble" ${hasA(clip)?`data-a="play" data-clip="${clip}"`:''}>${esc(text)}${en?`<div class="tinyen" dir="ltr" lang="en">${esc(en)}</div>`:''}
+  ${hasA(clip)?`<button class="say" data-a="play" data-clip="${clip}">🔊 اسمع المعلّم</button>`:''}</div></div>`;
 }
 function topbar(t){return `<div class="topbar"><div class="chip xp">★ <span class="n" id="xpN">${S.xp}</span></div><div class="unit">${esc(t||'الكتابة من تحت الصفر')}</div><div class="chip streak"><a href="../" style="color:inherit;text-decoration:none">🏠</a></div></div>`}
 function prog(steps,idx){return `<div class="prog">`+steps.map((s,i)=>`<i class="${i<idx?'on':''}"></i>`).join('')+`</div>`}

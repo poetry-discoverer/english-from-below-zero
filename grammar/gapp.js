@@ -11,19 +11,20 @@ function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clea
 /* audio: one global player */
 let CUR=null;
 function stopAudio(){if(CUR){try{CUR.pause();CUR.currentTime=0}catch(e){}CUR=null}document.querySelectorAll('.playing').forEach(e=>e.classList.remove('playing'))}
+const HAVE=new Set(window.AUDIO_HAVE||[]);const hasA=id=>!!id&&HAVE.has(id);
 function playClip(id){
-  if(!id)return; stopAudio();
+  if(!id)return; if(window.AUDIO_HAVE&&!hasA(id)){toast('الصوت بيتجهز، جرّب تاني قريب');return} stopAudio();
   const a=new Audio('audio/'+id+'.mp3');a.playbackRate=S.rate;CUR=a;
   const els=[...document.querySelectorAll('[data-clip="'+id+'"]')];els.forEach(e=>e.classList.add('playing'));
   const off=()=>{els.forEach(e=>e.classList.remove('playing'));if(CUR===a)CUR=null};
   a.addEventListener('ended',off);a.addEventListener('error',off);
   a.play().catch(()=>{off()});
 }
-function hearBtn(clip,label){if(!clip)return '';return `<button class="hear" data-a="play" data-clip="${clip}">🔊 ${esc(label||'اسمع')}</button>`}
+function hearBtn(clip,label){if(!hasA(clip))return '';return `<button class="hear" data-a="play" data-clip="${clip}">🔊 ${esc(label||'اسمع')}</button>`}
 function guide(text,clip,pose,en){
   return `<div class="guide"><img src="img/mascot-${pose||'wave'}-t.png" alt="">
-  <div class="bubble" ${clip?`data-a="play" data-clip="${clip}"`:''}>${esc(text)}${en?`<div class="tinyen" dir="ltr" lang="en">${esc(en)}</div>`:''}
-  ${clip?`<button class="say" data-a="play" data-clip="${clip}">🔊 اسمع المعلّم</button>`:''}</div></div>`;
+  <div class="bubble" ${hasA(clip)?`data-a="play" data-clip="${clip}"`:''}>${esc(text)}${en?`<div class="tinyen" dir="ltr" lang="en">${esc(en)}</div>`:''}
+  ${hasA(clip)?`<button class="say" data-a="play" data-clip="${clip}">🔊 اسمع المعلّم</button>`:''}</div></div>`;
 }
 function topbar(title){return `<div class="topbar"><button class="chip" data-a="home">🏠</button><div class="unit">${esc(title)}</div><a class="chip" href="../index.html" style="text-decoration:none;color:inherit" aria-label="الرئيسية">🏠 الرئيسية</a><div class="chip xp">⭐ <span class="n">${S.xp}</span></div></div>`}
 function confetti(){const c=$('#confetti');const cols=['#58CC02','#1CB0F6','#FF7A1A','#FFC800','#FF5A5A'];for(let i=0;i<60;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.background=cols[i%5];e.style.animationDuration=(1.5+Math.random()*1.5)+'s';e.style.transform='rotate('+(Math.random()*360)+'deg)';c.appendChild(e);setTimeout(()=>e.remove(),3200)}}
@@ -35,7 +36,7 @@ const shuf=(a,seed)=>{a=a.slice();let s=seed||1;for(let i=a.length-1;i>0;i--){s=
 function unlocked(n){return true} /* all lessons open; progress still tracked (Omar, Dec 1) */
 function renderMap(){
   stopAudio();G=null;
-  let h=topbar('قواعد من تحت الصفر')+`<div class="stage"><div class="wmap-head"><div class="big-pen">🗣️</div><h1>قواعد من تحت الصفر</h1><p>القواعد بالمصري، خطوة خطوة.</p></div>`;
+  let h=topbar('قواعد من تحت الصفر')+`<div class="stage"><div class="wmap-head"><div class="big-pen">🗣️</div><h1>قواعد من تحت الصفر</h1><p>القواعد بالمصري، خطوة خطوة. مناسب من سن ٦ سنين (الشرح بالعربي).</p></div>`;
   D.levels.forEach(lv=>{
     const ls=D.lessons.filter(l=>l.level===lv.n);const done=ls.filter(l=>S.done[l.id]).length;
     h+=`<div class="wlevel"><div class="wlv-head"><div class="wlv-n">${lv.n}</div><div><div class="wlv-t">${esc(lv.title)}</div><div class="wlv-s">${esc(lv.sub)} · ${done}/${ls.length}</div></div></div><div class="wnodes">`;
