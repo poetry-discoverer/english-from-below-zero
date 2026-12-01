@@ -369,7 +369,7 @@ document.addEventListener('click',e=>{
  if(a==='speed'){S.rate=+el.dataset.r;localStorage.setItem('zy-rate',S.rate);
   el.parentElement.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===el));return}
  if(a==='open'){openSheet(el.dataset.id,el.dataset.kind);return}
- if(a==='locked'){toast('خلّص اللي قبله الأول');return}
+ if(a==='locked'){toast('خلّص اللي قبله الأول، أو جرّب كلماته في الألعاب 🎮');return}
  if(a==='close-sheet'){closeSheet();return}
  if(a==='start'){closeSheet();startRun(el.dataset.id,el.dataset.kind);return}
  if(a==='next'){G.idx++;G.tries=0;clearBanner();renderStep();return}

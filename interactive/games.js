@@ -30,7 +30,12 @@ const Games={};
 Games.hub=function(){stopAudio();
  const s=gs(),kid=GAMES.filter(g=>g.id!=='board'),bd=GAMES.find(g=>g.id==='board');
  const card=g=>`<button class="gx-card" data-g="play" data-game="${g.id}"><div class="ic">${g.ic}</div><div class="t">${g.t}</div><div class="d">${g.d}</div>${s.best[g.id]?`<div class="b">أحسن نتيجة ${s.best[g.id]}</div>`:''}</button>`;
+ const d=D(),cur=Games.ctx&&Games.ctx.lesson&&d.lessons&&d.lessons[Games.ctx.lesson]?Games.ctx.lesson:null;
+ const les=Object.entries(d.lessons||{}).map(([id,l])=>{const set=new Set(l.words);return{id,title:l.title,n:d.words.filter(w=>set.has(w.en)).length}}).filter(x=>x.n>=4);
  A.innerHTML=top('ألعاب')+`<div class="stage">`+ins('hub')+`<div class="gx-grid">`+kid.map(card).join('')+`</div>
+ ${les.length?`<div class="gx-sec">العب بكلمات درس معين${cur?' · <b>'+E(d.lessons[cur].title)+'</b>':''}</div>
+ ${cur?`<button class="btn ghost" data-g="lesall">✕ كل الكلمات</button>`:''}
+ <div class="gx-les">${les.map(l=>`<button class="gx-lc${l.id===cur?' on':''}" data-g="les" data-id="${l.id}"><b>${E(l.title)}</b><span>${l.n} كلمة</span></button>`).join('')}</div>`:''}
  <details class="gx-adults"><summary>🔒 قسم الكبار</summary>
   <div class="gx-sec">لعبة تحدي</div><div class="gx-grid">${card(bd)}</div>
   </details>
@@ -227,6 +232,8 @@ document.addEventListener('click',e=>{
  if(a==='hub'){location.hash='#/games';return}
  if(a==='map'){location.hash='#/map';if(window.renderMap)window.renderMap();return}
  if(a==='play'){location.hash='#/game/'+el.dataset.game;return}
+ if(a==='les'){Games.ctx={lesson:el.dataset.id};Games.hub();return}
+ if(a==='lesall'){Games.ctx=null;Games.hub();return}
  if(a==='again'){Games.play(el.dataset.game,Games.ctx);return}
  if(a==='reward'){const g=['speed','memory','pop'][rnd(3)];location.hash='#/game/'+g+'/'+el.dataset.lesson;return}
  if(Games._h)Games._h(a,el);
