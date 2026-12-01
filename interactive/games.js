@@ -33,8 +33,9 @@ Games.hub=function(){stopAudio();
  A.innerHTML=top('ألعاب')+`<div class="stage">`+ins('hub')+`<div class="gx-grid">`+kid.map(card).join('')+`</div>
  <details class="gx-adults"><summary>🔒 قسم الكبار</summary>
   <div class="gx-sec">لعبة تحدي</div><div class="gx-grid">${card(bd)}</div>
-  <div class="gx-sec">ألعاب جاهزة برّه الموقع</div><div class="gx-ext">`+
-  (D().external||[]).map(x=>`<a class="gx-ext-c" href="${x.url}" target="_blank" rel="noopener"><b>${E(x.name)}</b><span>${E(x.ar)}</span><i>فتح ↗</i></a>`).join('')+`</div></details>
+  </details>
+ <div class="gx-sec">ألعاب جاهزة برّه الموقع</div><div class="gx-ext">`+
+  (D().external||[]).map(x=>`<a class="gx-ext-c" href="${x.url}" target="_blank" rel="noopener"><b>${E(x.name)}</b><span>${E(x.ar)}</span><i>فتح ↗</i></a>`).join('')+`</div>
  <button class="btn ghost" data-g="map">⬅ رجوع للخريطة</button></div>`;
 };
 /* ---------- shared finish ---------- */

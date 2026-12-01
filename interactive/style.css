@@ -14,7 +14,7 @@ button{font-family:inherit;border:none;cursor:pointer;background:none}
   padding:10px 14px;background:rgba(255,246,236,.94);backdrop-filter:blur(6px);border-bottom:2px solid #F1E3D0}
 .topbar .unit{font-weight:700;font-size:14px;color:#9A7B5F;flex:1;text-align:center}
 .chip{display:flex;align-items:center;gap:5px;background:#fff;border:2px solid #F1E3D0;border-radius:999px;
-  padding:5px 12px;font-weight:800;font-size:15px}
+  padding:5px 12px;font-weight:800;font-size:15px;min-height:44px;box-sizing:border-box}
 .chip.xp{color:#E8A000}.chip.streak{color:#FF7A1A}
 .chip .n{transition:transform .2s}
 .chip .n.bump{transform:scale(1.5)}
