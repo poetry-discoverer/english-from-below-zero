@@ -121,19 +121,19 @@ function renderMap(){
   h+=`<div class="unit-banner"><h2>${esc(u.title)}</h2><p>${esc(u.sub)}</p></div><div class="path">`;
   const offs=[0,-70,70,-70,0,70];
   u.lessons.forEach((l,i)=>{
-   const st=S.done.has(l.id)?'done':(l.id===cur?'current':'locked');
+   const st=S.done.has(l.id)?'done':(l.id===cur?'current':'');
    const off=offs[i%offs.length];
    const label=l.title_ar.split('،')[0].split(':')[0];
    h+=`<div class="node-row"><div class="node ${st}" style="transform:translateX(${off}px)">
     ${l.id===cur?'<img class="mascot-float" src="img/mascot-wave-t.png">':''}
-    <button class="circle" data-a="${st==='locked'?'locked':'open'}" data-id="${l.id}" data-kind="lesson">${st==='done'?'✓':(i+1)}</button>
+    <button class="circle" data-a="open" data-id="${l.id}" data-kind="lesson">${st==='done'?'✓':(i+1)}</button>
     <div class="nm">${esc(label)}</div>
    </div></div>`;
   });
   const exDone=S.done.has(u.exam);
   const exCur=!exDone&&u.lessons.every(l=>S.done.has(l.id));
-  h+=`<div class="node-row"><div class="node ${exDone?'done':exCur?'current':'locked'}">
-   <button class="circle" data-a="${exCur||exDone?'open':'locked'}" data-id="${u.exam}" data-kind="exam">★</button>
+  h+=`<div class="node-row"><div class="node ${exDone?'done':'current'}">
+   <button class="circle" data-a="open" data-id="${u.exam}" data-kind="exam">★</button>
    <div class="nm">امتحان الوحدة</div></div></div>`;
   h+=`</div>`;
  });
