@@ -179,7 +179,7 @@ function review(){
     let h='<div class="pl-top"><div class="pl-bar"><i style="width:'+Math.round(qi/queue.length*100)+'%"></i></div><div class="pl-count" dir="ltr">'+(qi+1)+' / '+queue.length+'</div></div>';
     h+='<div class="pl-card" id="plc"><div class="big">🔁</div><h2 style="margin:0 0 6px">مراجعة الأخطاء</h2><div class="pl-hint" style="color:#666;margin-bottom:10px">الأسئلة اللي غلطت فيها، حلّها صح قبل ما تخلّص.</div><div class="pl-q">'+o.q+'</div>';
     opts.forEach((t,k)=>{ h+='<button class="pl-opt" data-k="'+k+'">'+t+'</button>'; });
-    h+='<div id="plfb"></div></div>';
+    h+='<div id="plfb" aria-live="polite"></div></div>';
     root.innerHTML=h;
     root.querySelectorAll('.pl-opt').forEach(b=>b.onclick=()=>{
       const k=+b.dataset.k, fb=document.getElementById('plfb'); unlocked=true; ac();
@@ -194,7 +194,7 @@ function review(){
 function wireBar(){ const bar=document.querySelector('.pl-top .pl-bar'), cnt=document.querySelector('.pl-top .pl-count'); if(!bar||!cnt||S.length<2) return; const N=S.length, _R=PARTS[partOf(idx)], NL=_R[1]-_R[0], IL=idx-_R[0];
   bar.className='pl-bar pl-stepper'; bar.removeAttribute('role'); bar.removeAttribute('tabindex'); bar.innerHTML='<button type="button" class="pl-st pl-stp">\u2192 \u0633\u0627\u0628\u0642</button><span class="pl-stl"></span><button type="button" class="pl-st pl-stn">\u062a\u0627\u0644\u064a \u2190</button>';
   const p=bar.querySelector('.pl-stp'), n=bar.querySelector('.pl-stn'), l=bar.querySelector('.pl-stl');
-  const q0=S[idx]&&(S[idx].t==='mc'||S[idx].t==='tf'||S[idx].t==='recall'||S[idx].t==='write');
+  const q0=S[idx]&&(S[idx].t==='mc'||S[idx].t==='tf'||S[idx].t==='recall'||S[idx].t==='write'||S[idx].t==='pic'||S[idx].t==='listen'||S[idx].t==='spell');
   l.textContent=(q0?'\u0633\u0624\u0627\u0644 ':'\u0643\u0627\u0631\u062a ')+(IL+1)+' \u0645\u0646 '+NL; cnt.textContent=(IL+1)+' / '+NL; cnt.onclick=null; cnt.style.cursor='default';
   p.disabled=idx<=_R[0]; n.disabled=idx>=N-1;
   window.__ans=window.__ans||{};
@@ -238,7 +238,7 @@ function bandUI(){ try{ const h=document.getElementById('lhead'); if(!h) return;
   const d=document.querySelector('details.accx'); let ch=h.querySelector('.lh-att');
   if(!ch){ if(!d){ if(!window.__bt){ window.__bt=1; setTimeout(()=>{ window.__bt=0; try{ bandUI(); }catch(e){} },700); } return; } ch=document.createElement('button'); ch.type='button'; ch.className='lh-att'; ch.innerHTML='<span class="lh-ic">☰</span> <span>ملحقات الدرس</span>'; ch.setAttribute('aria-label','ملحقات الدرس'); ch.title='ملحقات الدرس'; h.appendChild(ch); d.open=true; ch.onclick=(ev)=>{ ev.stopPropagation(); const dd=document.querySelector('details.accx'); dd.open=true; dd.style.top=(h.getBoundingClientRect().bottom+8)+'px'; dd.classList.toggle('sheet'); ch.setAttribute('aria-expanded',dd.classList.contains('sheet')?'true':'false'); }; document.addEventListener('click',e=>{ const dd=document.querySelector('details.accx'); if(dd&&dd.classList.contains('sheet')&&!dd.contains(e.target)&&!ch.contains(e.target)) dd.classList.remove('sheet'); }); } }catch(e){ window.__e=String(e) } }
 function render(){ try{ document.querySelectorAll('body>.pl-nav').forEach(e=>e.remove()); }catch(e){} if(pend){ pendCard(); try{ bandUI(); }catch(e){ window.__e2=String(e) } return; } render0(); try{ bandUI(); }catch(e){ window.__e=String(e) } try{ partsUI(); }catch(e){} try{ lcAward(); }catch(e){} try{ addRev(); }catch(e){} try{ wireBar(); }catch(e){} try{ document.querySelectorAll('.pl-stepper').forEach(e=>e.style.setProperty('display','none','important')); }catch(e){} restoreAns(); }
-function addRev(){ const cur=S[idx]; if(cur&&cur.t==='learn'){ return; } if(false){ const r=document.createElement('button'); r.className='pl-btn2'; r.type='button'; r.id='plrestart'; r.style.cssText='margin:10px auto 0;display:block'; r.textContent='🔁 أعيد الدرس من الأول'; r.onclick=()=>{ idx=0; back=false; render(); window.scrollTo(0,0); }; document.getElementById('plc').appendChild(r); return; } if(!cur||['mc','tf','recall','write'].indexOf(cur.t)<0||!document.getElementById('plc')) return;
+function addRev(){ const cur=S[idx]; if(cur&&cur.t==='learn'){ return; } if(false){ const r=document.createElement('button'); r.className='pl-btn2'; r.type='button'; r.id='plrestart'; r.style.cssText='margin:10px auto 0;display:block'; r.textContent='🔁 أعيد الدرس من الأول'; r.onclick=()=>{ idx=0; back=false; render(); window.scrollTo(0,0); }; document.getElementById('plc').appendChild(r); return; } if(!cur||['mc','tf','recall','write','pic','listen','spell'].indexOf(cur.t)<0||!document.getElementById('plc')) return;
   const b=document.createElement('button'); b.className='pl-btn2'; b.id='plrev'; b.type='button'; b.style.cssText='margin:10px auto 0;display:block'; b.textContent='📖 ارجع لنص الدرس';
   const host=document.getElementById('plc'); host.appendChild(b);
   b.onclick=()=>{ if(document.getElementById('plrevbox')) return; const o=document.createElement('div'); o.id='plrevbox'; o.setAttribute('role','dialog'); o.style.cssText='position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center';
@@ -259,17 +259,19 @@ function render0(){
   if(s.t==='learn'){ h+=audioBox(s.a,s.ae)+'<div class="pl-text">'+s.h+'</div>'+nxt; }
   else if(s.t==='section'){ const _t=s.h.replace(/^(<span class="em">.*?<\/span>\s*)+/,''), _r=/تذكّر واكتب/.test(s.h), _p=_t.replace(/<[^>]+>/g,'').trim(), _q=/^(الكويز|اختبر نفسك|Quiz)/i.test(_p);
     h+='<div class="big">'+(((document.querySelector('.lesson-head .emoji .em')||{}).textContent||'').trim()||'📄')+'</div><div class="pl-sec-kick">'+(_r?'تمرين قصير':(_q?'اختبار سريع':'بداية جزء جديد'))+'</div><h2>'+_t+'</h2><p class="pl-sec-sub">'+(_r?'اقفل الصفحة وفكّر: إيه أهم فكرة في الجزء اللي فات؟ اكتبها في دماغك في سطر واحد، وبعدها شوف الإجابة.':(_q?'كام سؤال سريع يتأكدوا إنك فهمت. خد وقتك.':'الجزء ده بيشرح «'+_p+'» على كروت قصيرة. امشي كارت كارت، وفي الآخر سؤال بيتأكد إنك فهمت.'))+'</p>'+nxt.replace('>التالي<','>'+(_r?'شوف الإجابة':(_q?'يلا نختبر':'يلا نبدأ'))+'<'); }
-  else if(s.t==='mc'||s.t==='tf'){
-    h+=(s.a?audioBox(s.a):'')+'<div class="pl-q">'+s.q+'</div>';
+  else if(s.t==='mc'||s.t==='tf'||s.t==='pic'||s.t==='listen'){
+    h+=(s.a&&s.t!=='pic'?audioBox(s.a):'')+'<div class="pl-q">'+s.q+'</div>';
     const P0=permOf(s); const opts=s.t==='tf'?(s.tfo||['صح ✅','غلط ❌']):(P0?P0.map(i=>s.opts[i]):s.opts);
     opts.forEach((o,k)=>{ h+='<button class="pl-opt" data-k="'+k+'">'+o+'</button>'; });
-    h+='<div id="plfb"></div>';
+    h+='<div id="plfb" aria-live="polite"></div>';
   }
-  else if(s.t==='recall'){ h+='<div class="pl-q">'+s.q+'</div><div class="pl-hint" style="color:#666;margin-bottom:10px">اكتب إجابتك بإيدك الأول، وبعدين اضغط.</div><textarea class="pl-write" id="plrw" placeholder="اكتب إجابتك هنا… بتتحفظ عندك"></textarea><button class="pl-next" id="plshow" style="background:#ab410a;box-shadow:0 6px 0 #833107">اعرض الإجابة النموذجية</button><div id="plfb"></div>'; }
+  else if(s.t==='spell'){ h+='<div class="pl-q" style="text-align:center">✍️ رتّب الحروف واكتب كلمة «<b>'+s.ar+'</b>»</div><div style="text-align:center;margin:6px 0 2px"><button type="button" class="pl-btn2" id="plsph" style="display:inline-block;width:auto;min-height:44px;padding:8px 18px">▶ اسمع الكلمة</button></div><div id="plspa" dir="ltr" lang="en" style="min-height:58px;display:flex;gap:6px;justify-content:center;align-items:center;flex-wrap:wrap;margin:10px 0;font-size:1.8em;font-weight:900;color:#833107"></div><div id="plspl" dir="ltr" style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:10px 0"></div><div id="plfb" aria-live="polite"></div>'; }
+  else if(s.t==='say'){ h+='<div class="pl-q" style="text-align:center"><div style="font-size:1.05em;font-weight:800;color:#666;margin-bottom:8px">🗣️ اسمع الكلمة وقولها بصوت عالي</div><span class="en" dir="ltr" lang="en" style="font-size:2.4em;font-weight:900;line-height:1.3">'+s.word+'</span><div style="font-size:1.25em;font-weight:800">'+s.ar+'</div></div><div style="text-align:center;margin:8px 0"><button type="button" class="pl-btn2" id="plsayp" style="display:inline-block;width:auto;min-height:44px;padding:8px 18px">▶ اسمعها تاني</button></div><div style="display:flex;gap:10px;margin-top:8px"><button class="pl-next" id="plsayok" style="flex:1;margin:0">قدرت أقولها ✅</button><button class="pl-btn2" id="plsayno" style="flex:1;margin:0">لسه بتمرّن 🔁</button></div>'; }
+  else if(s.t==='recall'){ h+='<div class="pl-q">'+s.q+'</div><div class="pl-hint" style="color:#666;margin-bottom:10px">اكتب إجابتك بإيدك الأول، وبعدين اضغط.</div><textarea class="pl-write" id="plrw" placeholder="اكتب إجابتك هنا… بتتحفظ عندك"></textarea><button class="pl-next" id="plshow" style="background:#ab410a;box-shadow:0 6px 0 #833107">اعرض الإجابة النموذجية</button><div id="plfb" aria-live="polite"></div>'; }
   else if(s.t==='write'){ h+='<div class="pl-q">'+s.q+'</div>'+(s.a?'<div id="plmodel"></div>':'')+'<textarea class="pl-write" id="plw" placeholder="اكتب إجابتك هنا، أو اتكلم بالميكروفون… بتتحفظ عندك"></textarea>'+MICBAR+(s.a?'<button class="pl-next" id="plsub" style="background:#ab410a;box-shadow:0 6px 0 #833107">سلّم إجابتي وقارنها</button><button class="pl-btn2" id="plshowm" style="margin-top:8px">اعرض الإجابة النموذجية</button>':'')+'<div class="pl-nav"'+(s.a?' style="display:none" id="plnavw"':'')+'>'+(idx>0?'<button class="pl-back" aria-label="رجوع">→</button>':'')+'<button class="pl-next" id="plnext">التالي</button></div>'; }
   else if(s.t==='end'){
     const pdf=M.pdf&&M.pdf[LID];
-    const _tot=S.filter(x=>x.t==='mc'||x.t==='tf').length, _bad=missed.filter(x=>x.t==='mc'||x.t==='tf').length, _ok=Math.max(0,_tot-_bad);
+    const _tot=S.filter(x=>x.t==='mc'||x.t==='tf'||x.t==='pic'||x.t==='listen').length, _bad=missed.filter(x=>x.t==='mc'||x.t==='tf'||x.t==='pic'||x.t==='listen').length, _ok=Math.max(0,_tot-_bad);
     h+='<div class="big">🏆</div><h2>برافو! خلصت الدرس</h2><div class="xps">⭐ كسبت '+gained+' نقطة في الدرس ده'+(_tot?'<br>✅ إجابات صح: <bdi dir="ltr">'+_ok+' / '+_tot+'</bdi>':'')+'</div>';
     if(pdf) h+='<a class="pl-btn2" href="../pdf/'+pdf+'" target="_blank" rel="noopener">📄 حمّل PDF الدرس كامل بالتمارين</a>';
     if(s.teaser) h+='<div class="pl-text" style="font-size:20px;line-height:1.9;margin:8px 0">'+s.teaser+'</div>';
@@ -281,7 +283,7 @@ function render0(){
   const card=document.getElementById('plc'); try{ setupTabs(card); }catch(e){} wireAudio(card,s.a);
   document.getElementById('plmute').onclick=()=>{ const q=st(); q.mute=soundOn(); save(q); if(q.mute) stopAudio(); else { ac(); sfx('click'); } document.getElementById('plmute').textContent=soundOn()?'🔊':'🔇'; };
   if(s.t==='section'&&!back&&idx>0) sfx('power');
-  if((s.t==='learn'||(s.t==='mc'&&s.a))&&unlocked) playClip(s.a,card);
+  if((s.t==='learn'||((s.t==='mc'||s.t==='listen')&&s.a))&&unlocked) playClip(s.a,card);
   if(s.t==='learn'&&listen&&!hasClip(s.a)){ const i0=idx; setTimeout(()=>{ if(listen&&idx===i0) listenNext(); },3500); }
   if((s.t==='learn'||s.t==='section')&&(idx===0||s.t==='section')&&S.some(x=>x.t==='learn'&&hasClip(x.a))){ const lb=document.createElement('button'); lb.className='pl-listen'; lb.textContent=listen?'⏹ إيقاف وضع الاستماع':'🎧 استمع للدرس كله من غير أسئلة'; lb.onclick=()=>{ if(listen){ listen=false; stopAudio(); lb.textContent='🎧 استمع للدرس كله من غير أسئلة'; return; } listen=true; unlocked=true; ac(); const s0=st(); if(s0.mute){ s0.mute=false; save(s0); } render(); }; card.insertBefore(lb,card.firstChild); }
   if(s.t==='learn'&&!unlocked&&hasClip(s.a)){ const bb=card.querySelector('.pl-play'); if(bb) bb.classList.add('pulse'); const hint=document.createElement('div'); hint.className='pl-tap'; hint.textContent='🎧 اضغط ▶ مرة واحدة وبعدها الصوت هيشتغل لوحده'; card.insertBefore(hint,card.firstChild); }
@@ -294,7 +296,7 @@ function render0(){
   if(s.t==='write'&&s.a){ document.getElementById('plshowm').onclick=()=>{ unlocked=true; sfx('click'); const w=document.getElementById('plw'); const q=st(); q.answers=q.answers||{}; if(w.value.trim()){ q.answers[s.key]=w.value; save(q); } w.readOnly=true; micStop(); document.getElementById('plmodel').insertAdjacentHTML('afterbegin','<div class="pl-fb info"><div style="font-size:17px;font-weight:600">الإجابة النموذجية:</div>'+s.a+'</div>'); document.getElementById('plmodel').scrollIntoView({behavior:'smooth',block:'center'}); document.getElementById('plsub').remove(); document.getElementById('plshowm').remove(); const nv=document.getElementById('plnavw'); if(nv) nv.style.display=''; }; document.getElementById('plsub').onclick=()=>{ unlocked=true; sfx('click'); const w=document.getElementById('plw'); const v=w.value.trim(); if(!v){ w.focus(); return; } const q=st(); q.answers=q.answers||{}; q.answers[s.key]=w.value; save(q); const wc=v.split(/\s+/).length; once(LID+':'+idx,wc>=15?10:3,wc>=15?'كتبت!':''); if(wc<15){ const n=document.createElement('div'); n.className='pl-hint'; n.style.cssText='color:#666;margin:8px 0'; n.textContent='جرّب تكتب أكتر من كده المرة الجاية (١٥ كلمة أو أكتر تديك نقاط أكتر).'; document.getElementById('plmodel').appendChild(n); } w.readOnly=true; micStop(); document.getElementById('plmodel').insertAdjacentHTML('afterbegin','<div class="pl-fb info"><div style="font-size:17px;font-weight:600">الإجابة النموذجية:</div>'+s.a+'</div>'); document.getElementById('plmodel').scrollIntoView({behavior:'smooth',block:'center'}); document.getElementById('plsub').remove(); const sm=document.getElementById('plshowm'); if(sm) sm.remove(); const nv=document.getElementById('plnavw'); if(nv) nv.style.display=''; }; }
   if(s.t==='write'){ const q=st(); const w=document.getElementById('plw'); if(q.answers&&q.answers[s.key]) w.value=q.answers[s.key]; micInit(s.key); }
   if(s.t==='write'){ const w=document.getElementById('plw'), nx=document.getElementById('plnext'); if(w&&nx){ const sync=()=>{ const has=!!w.value.trim(); nx.disabled=!has; nx.style.opacity=has?'':'.45'; }; sync(); ['input','change','keyup'].forEach(ev=>w.addEventListener(ev,sync)); const iv=setInterval(()=>{ if(!document.body.contains(w)){ clearInterval(iv); return; } sync(); },400); } }
-  if(s.t==='mc'||s.t==='tf'){
+  if(s.t==='mc'||s.t==='tf'||s.t==='pic'||s.t==='listen'){
     let tries=0, done=false; const PP=permOf(s), dA=PP?PP.indexOf(s.ans):s.ans, oi=k=>PP?PP[k]:k;
     card.querySelectorAll('.pl-opt').forEach(b=>b.onclick=()=>{
       if(done) return; const k=+b.dataset.k;
@@ -302,6 +304,7 @@ function render0(){
       const fb=document.getElementById('plfb');
       unlocked=true; ac(); if(ok){ done=true; b.classList.add('right'); const q=st(); q.combo=(q.combo||0)+1; save(q); if(q.combo>=3&&tries===0) sfx('combo',q.combo); else sfx('right');
         burst(b); const pts=tries===0?10:4; if(!q.sx[LID+':'+idx]){ q.sx[LID+':'+idx]=1; save(q); xp(pts, tries===0&&q.combo>=3?'🔥':''); }
+        if(s.t==='pic'&&s.a&&hasClip(s.a)) playClip(s.a,card);
         fb.innerHTML='<div class="pl-fb ok">✅ صح! '+(s.why?'<div style="font-size:17px;font-weight:600;margin-top:4px">'+s.why+'</div>':'')+'<button class="pl-next" id="plgo">كمّل</button></div>';
         document.getElementById('plgo').onclick=()=>{ sfx('jump'); go(1); };
       } else { sfx('wrong'); tries++; if(missed.indexOf(s)<0){ missed.push(s); try{ const _q=st(); _q.sr=_q.sr||{}; const _id=LID+':'+S.indexOf(s); if(!_q.sr[_id]){ _q.sr[_id]={st:0,due:Date.now()}; save(_q); } }catch(e){} } b.classList.add('wrong'); const q=st(); q.combo=0; save(q);
@@ -311,6 +314,18 @@ function render0(){
         } else { fb.innerHTML='<div class="pl-fb no">❌ لأ، جرّب تاني</div>'; setTimeout(()=>{b.classList.remove('wrong');b.style.opacity=.45;b.disabled=true;},420); } }
     });
   }
+  if(s.t==='spell'){ const word=s.word, ansEl=document.getElementById('plspa'), lEl=document.getElementById('plspl'); let cur='';
+    const mkReset=()=>{ cur=''; ansEl.textContent=''; lEl.querySelectorAll('button').forEach(x=>{ x.disabled=false; x.style.opacity=''; }); };
+    s.letters.forEach((L,i)=>{ const b=document.createElement('button'); b.type='button'; b.textContent=L; b.setAttribute('style','min-width:52px;min-height:56px;border-radius:14px;border:2px solid #eaded8;border-bottom-width:5px;background:#fff;font:inherit;font-size:1.6em;font-weight:900;cursor:pointer;color:#333');
+      b.onclick=()=>{ unlocked=true; ac(); sfx('click'); b.disabled=true; b.style.opacity='.35'; cur+=L; const sp=document.createElement('span'); sp.textContent=L; ansEl.appendChild(sp);
+        if(cur.length===word.length){ if(cur===word){ sfx('right'); burst(ansEl); once(LID+':'+idx,8); if(s.a&&hasClip(s.a)) playClip(s.a,card);
+            document.getElementById('plfb').innerHTML='<div class="pl-fb ok">✅ صح! <span class="en" dir="ltr" lang="en">'+word+'</span> معناها '+s.ar+'<button class="pl-next" id="plgo">كمّل</button></div>'; document.getElementById('plgo').onclick=()=>{ sfx('jump'); go(1); }; }
+          else { sfx('wrong'); if(missed.indexOf(s)<0) missed.push(s); const fb=document.getElementById('plfb'); fb.innerHTML='<div class="pl-fb no">❌ لأ، جرّب تاني</div>'; setTimeout(()=>{ fb.innerHTML=''; mkReset(); },800); } } };
+      lEl.appendChild(b); });
+    const hb=document.getElementById('plsph'); if(hb) hb.onclick=()=>{ unlocked=true; ac(); playClip(s.a,card); }; }
+  if(s.t==='say'){ const pb=document.getElementById('plsayp'); if(pb) pb.onclick=()=>{ unlocked=true; ac(); playClip(s.a,card); }; if(unlocked&&s.a&&hasClip(s.a)) playClip(s.a,card);
+    document.getElementById('plsayok').onclick=()=>{ unlocked=true; ac(); sfx('right'); once(LID+':'+idx,3); go(1); };
+    document.getElementById('plsayno').onclick=()=>{ unlocked=true; ac(); sfx('click'); once(LID+':'+idx,1); go(1); }; }
   if(s.t==='recall'){
     const rw=document.getElementById('plrw'),rk=LID+':r'+idx; { const q0=st(); q0.answers=q0.answers||{}; if(q0.answers[rk]) rw.value=q0.answers[rk]; }
     document.getElementById('plshow').onclick=()=>{ unlocked=true; ac(); sfx('click'); const qq=st(); qq.answers=qq.answers||{}; if(rw.value.trim()){ qq.answers[rk]=rw.value; save(qq); } rw.readOnly=true;
