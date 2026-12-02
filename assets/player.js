@@ -95,6 +95,7 @@ function playWA(id,card){ // fallback: decode with WebAudio
     dec.then(ab=>new Promise((ok,no)=>c.decodeAudioData(ab,ok,no))).then(buf=>{ bufs[id]=buf; go(buf); }).catch(er=>showErr(card,'🔇 الصوت ما اشتغلش على الجهاز ده ('+(er&&er.name||'decode')+'). جرّب Chrome أو اضغط ▶ تاني.'));
   }catch(er){ showErr(card,'🔇 الصوت ما اشتغلش ('+er.message+')'); }
 }
+function waitCue(card,on){ if(!card) return; let e=card.querySelector('.pl-waitcue'); if(on){ if(!e){ e=document.createElement('div'); e.className='pl-waitcue'; e.style.cssText='color:#8a6d00;font-weight:800;font-size:14px;margin:6px 0;text-align:center'; e.textContent='⏳ الصوت لسه بيحمّل… اسمع الأول وبعدين جاوب'; const fb=card.querySelector('#plfb'); if(fb&&fb.parentNode) fb.parentNode.insertBefore(e,fb); else card.appendChild(e); } } else if(e) e.remove(); }
 function playClip(id,card){
   if(!soundOn()||!hasClip(id)) return;
   stopWA();
@@ -102,13 +103,13 @@ function playClip(id,card){
   const btn=card&&card.querySelector('.pl-play'); let failed=false;
   A.preload='auto'; A.src=clipUrl(id); A._id=id; A.playbackRate=speed; if(card){ card.classList.add('loading'); if(btn) btn.textContent='⏳'; }
   A.onplay=()=>{ if(card&&A.currentTime<0.3) card._man=false; if(card) card._cur=null; autoTab(card); clearErr(card); if(card){ card.classList.add('loading'); } if(btn) btn.textContent='⏳'; };
-  A.onwaiting=()=>{ if(card) card.classList.add('loading'); if(btn) btn.textContent='⏳'; };
-  A.onplaying=()=>{ if(card){ card.classList.remove('loading'); card.classList.add('playing'); } if(btn) btn.textContent='⏸'; uiTime(card); };
-  A.onpause=()=>{ if(card){ card.classList.remove('playing'); card.classList.remove('loading'); } if(btn) btn.textContent='▶'; };
-  A.onended=()=>{ if(card) card.classList.remove('playing'); if(btn) btn.textContent='▶'; listenAdv(); };
+  A.onwaiting=()=>{ if(card) card.classList.add('loading'); if(btn) btn.textContent='⏳'; waitCue(card,1); };
+  A.onplaying=()=>{ if(card){ card.classList.remove('loading'); card.classList.add('playing'); } if(btn) btn.textContent='⏸'; waitCue(card,0); uiTime(card); };
+  A.onpause=()=>{ if(card){ card.classList.remove('playing'); card.classList.remove('loading'); } if(btn) btn.textContent='▶'; waitCue(card,0); };
+  A.onended=()=>{ if(card) card.classList.remove('playing'); if(btn) btn.textContent='▶'; waitCue(card,0); listenAdv(); };
   A.ontimeupdate=()=>{ uiTime(card); autoTab(card); }; A.onloadedmetadata=()=>uiTime(card); A.ondurationchange=()=>uiTime(card);
   A.onerror=()=>{ if(failed) return; failed=true; playWA(id,card); };
-  setTimeout(()=>{ try{ if(card&&card.classList.contains('loading')&&A.paused&&A._id===id){ card.classList.remove('loading'); if(btn&&btn.textContent==='\u23f3') btn.textContent='\u25b6'; } }catch(e){} },6000);
+  setTimeout(()=>{ try{ if(card&&card.classList.contains('loading')&&A.paused&&A._id===id){ card.classList.remove('loading'); if(btn&&btn.textContent==='\u23f3') btn.textContent='\u25b6'; waitCue(card,0); } }catch(e){} },6000);
   const pr=A.play();
   if(pr&&pr.catch) pr.catch(er=>{
     if(er&&er.name==='NotAllowedError'){ softHint(card); const bb=card&&card.querySelector('.pl-play'); if(bb) bb.classList.add('pulse'); unlocked=false; }
