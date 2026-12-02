@@ -8,7 +8,7 @@
 @media(min-width:700px){.topbar .logo .hl-i{width:150px!important}.topbar .logo .hl-t{font-size:3.4rem!important}.topbar .logo{column-gap:28px!important}}
 
 /* v3.1 elegant font, smaller polished logo, symmetric */
-.topbar .logo .hl-t{font-family:'PlayfairHL','Playfair Display',Georgia,serif!important;font-style:italic!important;font-weight:700!important;letter-spacing:.2px;font-size:clamp(1.15rem,5.6vw,2.6rem)!important;text-align:center!important;background:linear-gradient(180deg,#c77348,#914f2d);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;padding:4px 2px}
+.topbar .logo .hl-t{font-family:'PlayfairHL','Playfair Display',Georgia,serif!important;font-style:italic!important;font-weight:700!important;letter-spacing:.2px;font-size:clamp(1.15rem,5.6vw,2.6rem)!important;text-align:center!important;background:linear-gradient(180deg,#b5490f,#914f2d);-webkit-background-clip:text;background-clip:text;color:transparent!important;-webkit-text-fill-color:transparent;padding:4px 2px}
 .topbar .logo .hl-l,.topbar .logo .hl-r{text-align:center!important}
 .topbar .logo .hl-i{width:clamp(70px,19vw,104px)!important;border-radius:24%!important;box-shadow:0 4px 12px rgba(55,148,160,.28),0 0 0 3px #fff,0 0 0 4px #f2e6e0}
 @media(min-width:700px){.topbar .logo .hl-i{width:110px!important}.topbar .logo .hl-t{font-size:2.8rem!important}.topbar .logo{column-gap:24px!important}}

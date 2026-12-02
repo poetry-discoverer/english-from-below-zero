@@ -149,7 +149,7 @@ html body #plrail i.c{background:#2fa56e!important;box-shadow:0 0 0 3px rgba(47,
 
 /* loading state inside #player: visible until player.js renders the first step (root.innerHTML wipes it) */
 .pl-loading{display:flex;flex-direction:column;align-items:center;gap:12px;padding:52px 16px;font-weight:800;color:#8a86a3;text-align:center}
-.pl-loading .pl-spin{width:36px;height:36px;border-radius:50%;border:4px solid #e6e2f2;border-top-color:#f26b21;animation:plspin .9s linear infinite}
+.pl-loading .pl-spin{width:36px;height:36px;border-radius:50%;border:4px solid #e6e2f2;border-top-color:#c2501a;animation:plspin .9s linear infinite}
 @keyframes plspin{to{transform:rotate(360deg)}}
 /* keep the loading state in view: lesson-head reserves space, so center it fixed until first render */
 .pl-loading{position:fixed;left:0;right:0;top:34vh;z-index:60;margin:0 auto;max-width:320px}
