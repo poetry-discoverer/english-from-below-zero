@@ -11,7 +11,7 @@ function srRight(id){ const s=S(), r=s.sr[id]; if(!r) return; if(r.st===0){ s.sr
 function shuf(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 function prep(b){ const ms=Array.isArray(b.a); const ix=shuf(b.o.map((_,i)=>i)); if(b.o.length===2||b.type==='tf') ix.sort((x,y)=>x-y); return {b, ix, ms, a:ms?b.a.map(x=>ix.indexOf(x)).sort((x,y)=>x-y):ix.indexOf(b.a)}; }
 function el(h){ if(!root) return; root.innerHTML=h; window.scrollTo(0,0); }
-const NAMES={sounds:'رحلة الأصوات',basics:'الأساسيات',all:'كل الأسئلة'};
+const NAMES={sounds:'رحلة الأصوات',basics:'الأساسيات',start:'ابدأ من هنا',all:'كل الأسئلة'};
 let sfxOn=function(k){ };
 function tone(f,t,d){ try{ const c=new (window.AudioContext||window.webkitAudioContext)(), o=c.createOscillator(), g=c.createGain(); o.type='triangle'; o.frequency.value=f; g.gain.value=.12; o.connect(g); g.connect(c.destination); o.start(c.currentTime+t); o.stop(c.currentTime+t+d); }catch(e){} }
 const snd={right(){ if(window.CHIP) CHIP.right(); }, wrong(){ if(window.CHIP) CHIP.wrong(); }};
@@ -83,13 +83,13 @@ function examHome(){ const s=S(); const sets=SITE.sets;
 function end(r,k){ el('<div class="plan-card" style="text-align:center"><div style="font-size:56px">🎯</div><h2>خلصت التدريب: '+r.right+' من '+r.total+'</h2><p style="color:#666">الأسئلة اللي غلطت فيها بتتحط في «المراجعة» فوراً، وتقدر تراجعها دلوقتي.</p></div><a class="pl-next" href="exam.html" style="text-align:center;text-decoration:none">رجوع</a>'); }
 
 // ---- fixed exams: several models per lesson / unit / course
-const SCOPES={lesson:'امتحان درس',unit:'امتحان وحدة',course:'امتحان كورس'};
+const SCOPES={lesson:'امتحان درس',unit:'امتحان وحدة',course:'امتحان كورس',final:'امتحان نهائي'};
 function esc2(t){ return String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
 function examsHome(){ const s=S(); const tracks={}; EXAMS.forEach(e=>{ (tracks[e.track]=tracks[e.track]||[]).push(e); });
   let h='<div class="lesson-head"><div class="emoji"><span class="em">🧪</span></div><h1>امتحانات محددة<span class="h1-en" dir="ltr">Targeted Exams</span></h1><p style="color:var(--ink-soft)">امتحانات بوقت وبأسئلة ثابتة، على مستوى الدرس أو الوحدة أو الكورس، وفي كل مستوى أكتر من نموذج. أسئلتك الغلط بتروح «المراجعة» فوراً.</p></div>';
   if(!EXAMS.length) h+='<div class="plan-card" style="text-align:center;color:#666">الامتحانات بتتضاف قريباً.</div>';
   Object.keys(tracks).forEach(t=>{ h+='<h2 style="margin:22px 0 10px">'+(NAMES[t]||t)+'</h2>';
-    ['lesson','unit','course'].forEach(sc=>{ const L=tracks[t].filter(e=>e.scope===sc); if(!L.length) return;
+    ['lesson','unit','course','final'].forEach(sc=>{ const L=tracks[t].filter(e=>e.scope===sc); if(!L.length) return;
       h+='<h3 style="margin:14px 0 8px;color:#666">'+SCOPES[sc]+'</h3>';
       L.forEach(e=>{ const r=s.exams[e.id]; const m=e.minutes||Math.ceil(e.items.length*0.75);
         h+='<div class="plan-card" style="margin-bottom:12px"><h3 style="margin:0 0 4px">'+esc2(e.title||e.id)+(e.model?' · نموذج '+esc2(e.model):'')+'</h3><p style="color:#666;margin:0 0 10px">'+e.items.length+' سؤال · '+m+' دقيقة · النجاح '+(e.pass_percent||60)+'%'+(r?' · آخر نتيجة '+r.last+'% · أفضل '+r.best+'%':'')+'</p><button class="pl-next" data-ex="'+esc2(e.id)+'">ابدأ</button>'+(e.pdf?' <a href="'+e.pdf+'" target="_blank" rel="noopener" style="font-weight:900;color:#9f5934;margin-right:14px">📄 نسخة PDF للطباعة</a>':'')+'</div>'; }); }); });

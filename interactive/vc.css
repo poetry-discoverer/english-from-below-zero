@@ -19,4 +19,4 @@
 .vc-time{min-width:2ch;font-weight:800;font-variant-numeric:tabular-nums;color:var(--rc)}
 .vc-skip{background:transparent;border-style:solid;color:var(--ink);opacity:.9}
 .vc-cont{background:var(--a);border-color:var(--a);color:var(--ai)}
-.vc-note{font-size:.78rem;opacity:.7;line-height:1.5}
+.vc-note{font-size:.82rem;opacity:.7;line-height:1.5}
