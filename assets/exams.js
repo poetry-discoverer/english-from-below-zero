@@ -12375,266 +12375,254 @@ window.EXAMS=[
    {
     "id": "c1-u1-exam:1",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">When we read a word, we use...</div><div class=\"ar-sub\">لما نقرا كلمة بنستخدم...</div>",
+    "l": "c1-u1-l3",
+    "lt": "الحروف D–F Letters D-F",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"سمكة\" in English?</div><div class=\"ar-sub\">إزاي تقول «سمكة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the name</span> <small style=\"opacity:.8\">الاسم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the shape</span> <small style=\"opacity:.8\">الشكل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the colour</span> <small style=\"opacity:.8\">اللون</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span> <small style=\"opacity:.8\">ملكة</small>"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
-     "صح. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t."
+     "غلط. الصح هو fish. «سمكة» بالإنجليزي fish.",
+     "غلط. الصح هو fish. «سمكة» بالإنجليزي fish.",
+     "صح. «سمكة» بالإنجليزي fish.",
+     "غلط. الصح هو fish. «سمكة» بالإنجليزي fish."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">When we read a word, we use...</div><div class=\"ar-sub\">لما نقرا كلمة بنستخدم...</div>"
+    "why": "«سمكة» بالإنجليزي fish"
    },
    {
     "id": "c1-u1-exam:2",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
+    "l": "c1-u1-l2",
+    "lt": "الحروف A–C Letters A-C",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"book\" mean?</div><div class=\"ar-sub\">«book» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">O</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">P</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">L</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">E</span>"
+     "كتاب",
+     "مفتاح",
+     "بنت",
+     "شمس"
     ],
-    "a": 2,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">L</span>. lemon بتبدأ بالحرف L.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">L</span>. lemon بتبدأ بالحرف L.",
-     "صح. lemon بتبدأ بالحرف L.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">L</span>. lemon بتبدأ بالحرف L."
+     "صح. «book» يعني كتاب.",
+     "غلط. الصح هو كتاب. «book» يعني كتاب.",
+     "غلط. الصح هو كتاب. «book» يعني كتاب.",
+     "غلط. الصح هو كتاب. «book» يعني كتاب."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">L</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
+    "why": "«book» يعني كتاب"
    },
    {
     "id": "c1-u1-exam:3",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter F?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف F؟</div>",
+    "l": "c1-u1-l8",
+    "lt": "الحروف S–U Letters S-U",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف S؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find S</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">قبعة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lemon</span> <small style=\"opacity:.8\">ليمون</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span> <small style=\"opacity:.8\">ملكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span>. كلمة fish بتبدأ بصوت الحرف F.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span>. كلمة fish بتبدأ بصوت الحرف F.",
-     "صح. كلمة fish بتبدأ بصوت الحرف F.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span>. كلمة fish بتبدأ بصوت الحرف F."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span>. كلمة sun بتبدأ بصوت الحرف S.",
+     "صح. كلمة sun بتبدأ بصوت الحرف S.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span>. كلمة sun بتبدأ بصوت الحرف S.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span>. كلمة sun بتبدأ بصوت الحرف S."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter F?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف F؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span>"
    },
    {
     "id": "c1-u1-exam:4",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
+    "l": "c1-u1-l1",
+    "lt": "أهلا بيك: إزاي تذاكر Welcome: how to study",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">الحرف ليه حاجتين. إيه هما؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">The letter has two things. Which two?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">V</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">S</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">C</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">G</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span> <small style=\"opacity:.8\">اسم وصوت</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a colour and a size</span> <small style=\"opacity:.8\">لون وحجم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a number and a day</span> <small style=\"opacity:.8\">رقم ويوم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a word and a story</span> <small style=\"opacity:.8\">كلمة وحدوتة</small>"
     ],
     "a": 0,
     "ex": [
-     "صح. van بتبدأ بالحرف V.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">V</span>. van بتبدأ بالحرف V.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">V</span>. van بتبدأ بالحرف V.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">V</span>. van بتبدأ بالحرف V."
+     "صح. الحرف ليه اسم وليه صوت.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span>. الحرف ليه اسم وليه صوت.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span>. الحرف ليه اسم وليه صوت.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span>. الحرف ليه اسم وليه صوت."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">V</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span>"
    },
    {
     "id": "c1-u1-exam:5",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">The letter has two things. Which two?</div><div class=\"ar-sub\">الحرف ليه حاجتين. إيه هما؟</div>",
+    "l": "c1-u1-l7",
+    "lt": "الحروف P–R Letters P-R",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف Q؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find Q</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a number and a day</span> <small style=\"opacity:.8\">رقم ويوم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a word and a story</span> <small style=\"opacity:.8\">كلمة وحدوتة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span> <small style=\"opacity:.8\">اسم وصوت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a colour and a size</span> <small style=\"opacity:.8\">لون وحجم</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">key</span> <small style=\"opacity:.8\">مفتاح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">zoo</span> <small style=\"opacity:.8\">حديقة حيوان</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span> <small style=\"opacity:.8\">ملكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span>. الحرف ليه اسم وليه صوت.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span>. الحرف ليه اسم وليه صوت.",
-     "صح. الحرف ليه اسم وليه صوت.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span>. الحرف ليه اسم وليه صوت."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span>. كلمة queen بتبدأ بصوت الحرف Q.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span>. كلمة queen بتبدأ بصوت الحرف Q.",
+     "صح. كلمة queen بتبدأ بصوت الحرف Q.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span>. كلمة queen بتبدأ بصوت الحرف Q."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a name and a sound</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">The letter has two things. Which two?</div><div class=\"ar-sub\">الحرف ليه حاجتين. إيه هما؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span>"
    },
    {
     "id": "c1-u1-exam:6",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter E?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف E؟</div>",
+    "l": "c1-u1-l3",
+    "lt": "الحروف D–F Letters D-F",
+    "q": "<div style=\"text-align:center\"><img src=\"img/dog.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ink</span> <small style=\"opacity:.8\">حبر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span> <small style=\"opacity:.8\">قمر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span> <small style=\"opacity:.8\">بيضة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cat</span> <small style=\"opacity:.8\">قطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span> <small style=\"opacity:.8\">بنت</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span>. كلمة egg بتبدأ بصوت الحرف E.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span>. كلمة egg بتبدأ بصوت الحرف E.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span>. كلمة egg بتبدأ بصوت الحرف E.",
-     "صح. كلمة egg بتبدأ بصوت الحرف E."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> معناها كلب",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> معناها كلب",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> معناها كلب",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> معناها كلب"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter E?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف E؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> معناها كلب"
    },
    {
     "id": "c1-u1-exam:7",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter B?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف B؟</div>",
+    "l": "c1-u1-l2",
+    "lt": "الحروف A–C Letters A-C",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قطة\" in English?</div><div class=\"ar-sub\">إزاي تقول «قطة» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">octopus</span> <small style=\"opacity:.8\">أخطبوط</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span> <small style=\"opacity:.8\">كتاب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">key</span> <small style=\"opacity:.8\">مفتاح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cat</span> <small style=\"opacity:.8\">قطة</small>"
     ],
-    "a": 1,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>. كلمة book بتبدأ بصوت الحرف B.",
-     "صح. كلمة book بتبدأ بصوت الحرف B.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>. كلمة book بتبدأ بصوت الحرف B.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>. كلمة book بتبدأ بصوت الحرف B."
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat.",
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat.",
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat.",
+     "صح. «قطة» بالإنجليزي cat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter B?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف B؟</div>"
+    "why": "«قطة» بالإنجليزي cat"
    },
    {
     "id": "c1-u1-exam:8",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
+    "l": "c1-u1-l4",
+    "lt": "الحروف G–I Letters G-I",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف I؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find I</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">V</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Q</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">R</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ink</span> <small style=\"opacity:.8\">حبر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span> <small style=\"opacity:.8\">كتاب</small>"
     ],
-    "a": 3,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">R</span>. rain بتبدأ بالحرف R.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">R</span>. rain بتبدأ بالحرف R.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">R</span>. rain بتبدأ بالحرف R.",
-     "صح. rain بتبدأ بالحرف R."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ink</span>. كلمة ink بتبدأ بصوت الحرف I.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ink</span>. كلمة ink بتبدأ بصوت الحرف I.",
+     "صح. كلمة ink بتبدأ بصوت الحرف I.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ink</span>. كلمة ink بتبدأ بصوت الحرف I."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">R</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">ink</span>"
    },
    {
     "id": "c1-u1-exam:9",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
+    "l": "c1-u1-l9",
+    "lt": "الحروف V–Z Letters V-Z",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"أصفر\" in English?</div><div class=\"ar-sub\">إزاي تقول «أصفر» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">F</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">G</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Z</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span> <small style=\"opacity:.8\">قمر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> <small style=\"opacity:.8\">أصفر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span> <small style=\"opacity:.8\">بيضة</small>"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">G</span>. girl بتبدأ بالحرف G.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">G</span>. girl بتبدأ بالحرف G.",
-     "صح. girl بتبدأ بالحرف G.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">G</span>. girl بتبدأ بالحرف G."
+     "غلط. الصح هو yellow. «أصفر» بالإنجليزي yellow.",
+     "صح. «أصفر» بالإنجليزي yellow.",
+     "غلط. الصح هو yellow. «أصفر» بالإنجليزي yellow.",
+     "غلط. الصح هو yellow. «أصفر» بالإنجليزي yellow."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">G</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
+    "why": "«أصفر» بالإنجليزي yellow"
    },
    {
     "id": "c1-u1-exam:10",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
+    "l": "c1-u1-l4",
+    "lt": "الحروف G–I Letters G-I",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قبعة\" in English?</div><div class=\"ar-sub\">إزاي تقول «قبعة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">B</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">M</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">K</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">قبعة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span> <small style=\"opacity:.8\">ملكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>"
     ],
     "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">B</span>. book بتبدأ بالحرف B.",
-     "صح. book بتبدأ بالحرف B.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">B</span>. book بتبدأ بالحرف B.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">B</span>. book بتبدأ بالحرف B."
+     "غلط. الصح هو hat. «قبعة» بالإنجليزي hat.",
+     "صح. «قبعة» بالإنجليزي hat.",
+     "غلط. الصح هو hat. «قبعة» بالإنجليزي hat.",
+     "غلط. الصح هو hat. «قبعة» بالإنجليزي hat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">B</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
+    "why": "«قبعة» بالإنجليزي hat"
    },
    {
     "id": "c1-u1-exam:11",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter M?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف M؟</div>",
+    "l": "c1-u1-l5",
+    "lt": "الحروف J–L Letters J-L",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف J؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find J</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">box</span> <small style=\"opacity:.8\">صندوق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span> <small style=\"opacity:.8\">قمر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ink</span> <small style=\"opacity:.8\">حبر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">octopus</span> <small style=\"opacity:.8\">أخطبوط</small>"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span>. كلمة moon بتبدأ بصوت الحرف M.",
-     "صح. كلمة moon بتبدأ بصوت الحرف M.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span>. كلمة moon بتبدأ بصوت الحرف M.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span>. كلمة moon بتبدأ بصوت الحرف M."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span>. كلمة juice بتبدأ بصوت الحرف J.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span>. كلمة juice بتبدأ بصوت الحرف J.",
+     "صح. كلمة juice بتبدأ بصوت الحرف J.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span>. كلمة juice بتبدأ بصوت الحرف J."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter M?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف M؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span>"
    },
    {
     "id": "c1-u1-exam:12",
     "c": "sounds",
-    "l": "c1-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
+    "l": "c1-u1-l6",
+    "lt": "الحروف M–O Letters M-O",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"مناخير\" in English?</div><div class=\"ar-sub\">إزاي تقول «مناخير» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">B</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">P</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span> <small style=\"opacity:.8\">ملكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">nose</span> <small style=\"opacity:.8\">مناخير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span> <small style=\"opacity:.8\">بيضة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> <small style=\"opacity:.8\">أصفر</small>"
     ],
-    "a": 0,
+    "a": 1,
     "ex": [
-     "صح. umbrella بتبدأ بالحرف U.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>. umbrella بتبدأ بالحرف U.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>. umbrella بتبدأ بالحرف U.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>. umbrella بتبدأ بالحرف U."
+     "غلط. الصح هو nose. «مناخير» بالإنجليزي nose.",
+     "صح. «مناخير» بالإنجليزي nose.",
+     "غلط. الصح هو nose. «مناخير» بالإنجليزي nose.",
+     "غلط. الصح هو nose. «مناخير» بالإنجليزي nose."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
+    "why": "«مناخير» بالإنجليزي nose"
    }
   ]
  },
@@ -12652,266 +12640,254 @@ window.EXAMS=[
    {
     "id": "c1-u2-exam:1",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l1",
+    "lt": "الصوت القصير a Short a",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"طاسة\" in English?</div><div class=\"ar-sub\">إزاي تقول «طاسة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">أتوبيس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pan</span> <small style=\"opacity:.8\">طاسة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">map</span> <small style=\"opacity:.8\">خريطة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">big</span> <small style=\"opacity:.8\">كبير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> <small style=\"opacity:.8\">شنطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> <small style=\"opacity:.8\">سرير</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> <small style=\"opacity:.8\">شفة</small>"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">big</span>. الكلمة big.",
-     "صح. الكلمة big.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">big</span>. الكلمة big.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">big</span>. الكلمة big."
+     "صح. «طاسة» بالإنجليزي pan.",
+     "غلط. الصح هو pan. «طاسة» بالإنجليزي pan.",
+     "غلط. الصح هو pan. «طاسة» بالإنجليزي pan.",
+     "غلط. الصح هو pan. «طاسة» بالإنجليزي pan."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">big</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«طاسة» بالإنجليزي pan"
    },
    {
     "id": "c1-u2-exam:2",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l1",
+    "lt": "الصوت القصير a Short a",
+    "q": "<div style=\"text-align:center\"><img src=\"img/bag.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">قبعة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span> <small style=\"opacity:.8\">مج</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> <small style=\"opacity:.8\">كوباية</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span> <small style=\"opacity:.8\">سخن</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span> <small style=\"opacity:.8\">مج</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> <small style=\"opacity:.8\">شنطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">box</span> <small style=\"opacity:.8\">صندوق</small>"
     ],
-    "a": 3,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span>. الكلمة hot يعني سخن.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span>. الكلمة hot يعني سخن.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span>. الكلمة hot يعني سخن.",
-     "صح. الكلمة hot يعني سخن."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> معناها شنطة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> معناها شنطة",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> معناها شنطة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> معناها شنطة"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> معناها شنطة"
    },
    {
     "id": "c1-u2-exam:3",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l4",
+    "lt": "الصوت القصير o Short o",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"mop\" mean?</div><div class=\"ar-sub\">«mop» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">big</span> <small style=\"opacity:.8\">كبير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">أتوبيس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ten</span> <small style=\"opacity:.8\">عشرة</small>"
+     "ممسحة",
+     "خريطة",
+     "مج",
+     "أحمر"
     ],
     "a": 0,
     "ex": [
-     "صح. الكلمة dog يعني كلب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span>. الكلمة dog يعني كلب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span>. الكلمة dog يعني كلب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span>. الكلمة dog يعني كلب."
+     "صح. «mop» يعني ممسحة.",
+     "غلط. الصح هو ممسحة. «mop» يعني ممسحة.",
+     "غلط. الصح هو ممسحة. «mop» يعني ممسحة.",
+     "غلط. الصح هو ممسحة. «mop» يعني ممسحة."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«mop» يعني ممسحة"
    },
    {
     "id": "c1-u2-exam:4",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l4",
+    "lt": "الصوت القصير o Short o",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ممسحة\" in English?</div><div class=\"ar-sub\">إزاي تقول «ممسحة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">دبوس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">nut</span> <small style=\"opacity:.8\">حبة مكسرات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> <small style=\"opacity:.8\">شفة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lid</span> <small style=\"opacity:.8\">غطا</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">map</span> <small style=\"opacity:.8\">خريطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mop</span> <small style=\"opacity:.8\">ممسحة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">red</span> <small style=\"opacity:.8\">أحمر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span> <small style=\"opacity:.8\">مج</small>"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span>. الكلمة lip يعني شفة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span>. الكلمة lip يعني شفة.",
-     "صح. الكلمة lip يعني شفة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span>. الكلمة lip يعني شفة."
+     "غلط. الصح هو mop. «ممسحة» بالإنجليزي mop.",
+     "صح. «ممسحة» بالإنجليزي mop.",
+     "غلط. الصح هو mop. «ممسحة» بالإنجليزي mop.",
+     "غلط. الصح هو mop. «ممسحة» بالإنجليزي mop."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«ممسحة» بالإنجليزي mop"
    },
    {
     "id": "c1-u2-exam:5",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l1",
+    "lt": "الصوت القصير a Short a",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قطة\" in English?</div><div class=\"ar-sub\">إزاي تقول «قطة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bug</span> <small style=\"opacity:.8\">حشرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span> <small style=\"opacity:.8\">يقعد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">دبوس</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leg</span> <small style=\"opacity:.8\">رجل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cat</span> <small style=\"opacity:.8\">قطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">net</span> <small style=\"opacity:.8\">شبكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> <small style=\"opacity:.8\">شفة</small>"
     ],
     "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span>. الكلمة sit يعني يقعد.",
-     "صح. الكلمة sit يعني يقعد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span>. الكلمة sit يعني يقعد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span>. الكلمة sit يعني يقعد."
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat.",
+     "صح. «قطة» بالإنجليزي cat.",
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat.",
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«قطة» بالإنجليزي cat"
    },
    {
     "id": "c1-u2-exam:6",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l3",
+    "lt": "الصوت القصير i Short i",
+    "q": "<div style=\"text-align:center\"><img src=\"img/lip.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">box</span> <small style=\"opacity:.8\">صندوق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bug</span> <small style=\"opacity:.8\">حشرة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">pan</span> <small style=\"opacity:.8\">طاسة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lid</span> <small style=\"opacity:.8\">غطا</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> <small style=\"opacity:.8\">شفة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mop</span> <small style=\"opacity:.8\">ممسحة</small>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. الكلمة pen.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span>. الكلمة pen.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span>. الكلمة pen.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span>. الكلمة pen."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> معناها شفة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> معناها شفة",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> معناها شفة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> معناها شفة"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> معناها شفة"
    },
    {
     "id": "c1-u2-exam:7",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l5",
+    "lt": "الصوت القصير u Short u",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"حبة مكسرات\" in English?</div><div class=\"ar-sub\">إزاي تقول «حبة مكسرات» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">map</span> <small style=\"opacity:.8\">خريطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> <small style=\"opacity:.8\">شنطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">net</span> <small style=\"opacity:.8\">شبكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pot</span> <small style=\"opacity:.8\">حلة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> <small style=\"opacity:.8\">سرير</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">nut</span> <small style=\"opacity:.8\">حبة مكسرات</small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span>. الكلمة bed يعني سرير.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span>. الكلمة bed يعني سرير.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span>. الكلمة bed يعني سرير.",
-     "صح. الكلمة bed يعني سرير."
+     "غلط. الصح هو nut. «حبة مكسرات» بالإنجليزي nut.",
+     "غلط. الصح هو nut. «حبة مكسرات» بالإنجليزي nut.",
+     "غلط. الصح هو nut. «حبة مكسرات» بالإنجليزي nut.",
+     "صح. «حبة مكسرات» بالإنجليزي nut."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«حبة مكسرات» بالإنجليزي nut"
    },
    {
     "id": "c1-u2-exam:8",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l2",
+    "lt": "الصوت القصير e Short e",
+    "q": "<div style=\"text-align:center\"><img src=\"img/leg.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pan</span> <small style=\"opacity:.8\">طاسة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leg</span> <small style=\"opacity:.8\">رجل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pot</span> <small style=\"opacity:.8\">حلة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">دبوس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">big</span> <small style=\"opacity:.8\">كبير</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span> <small style=\"opacity:.8\">مج</small>"
     ],
     "a": 0,
     "ex": [
-     "صح. الكلمة pan يعني طاسة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pan</span>. الكلمة pan يعني طاسة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pan</span>. الكلمة pan يعني طاسة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pan</span>. الكلمة pan يعني طاسة."
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">leg</span> معناها رجل",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">leg</span> معناها رجل",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">leg</span> معناها رجل",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">leg</span> معناها رجل"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">pan</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">leg</span> معناها رجل"
    },
    {
     "id": "c1-u2-exam:9",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l2",
+    "lt": "الصوت القصير e Short e",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"أحمر\" in English?</div><div class=\"ar-sub\">إزاي تقول «أحمر» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bug</span> <small style=\"opacity:.8\">حشرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">nut</span> <small style=\"opacity:.8\">حبة مكسرات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">box</span> <small style=\"opacity:.8\">صندوق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">net</span> <small style=\"opacity:.8\">شبكة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">red</span> <small style=\"opacity:.8\">أحمر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">net</span> <small style=\"opacity:.8\">شبكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">دبوس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">nut</span>. الكلمة nut يعني حبة مكسرات.",
-     "صح. الكلمة nut يعني حبة مكسرات.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">nut</span>. الكلمة nut يعني حبة مكسرات.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">nut</span>. الكلمة nut يعني حبة مكسرات."
+     "صح. «أحمر» بالإنجليزي red.",
+     "غلط. الصح هو red. «أحمر» بالإنجليزي red.",
+     "غلط. الصح هو red. «أحمر» بالإنجليزي red.",
+     "غلط. الصح هو red. «أحمر» بالإنجليزي red."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">nut</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«أحمر» بالإنجليزي red"
    },
    {
     "id": "c1-u2-exam:10",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l5",
+    "lt": "الصوت القصير u Short u",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"nut\" mean?</div><div class=\"ar-sub\">«nut» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">red</span> <small style=\"opacity:.8\">أحمر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">أتوبيس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ten</span> <small style=\"opacity:.8\">عشرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>"
+     "حبة مكسرات",
+     "شنطة",
+     "كلب",
+     "شبكة"
     ],
     "a": 0,
     "ex": [
-     "صح. الكلمة red يعني أحمر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">red</span>. الكلمة red يعني أحمر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">red</span>. الكلمة red يعني أحمر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">red</span>. الكلمة red يعني أحمر."
+     "صح. «nut» يعني حبة مكسرات.",
+     "غلط. الصح هو حبة مكسرات. «nut» يعني حبة مكسرات.",
+     "غلط. الصح هو حبة مكسرات. «nut» يعني حبة مكسرات.",
+     "غلط. الصح هو حبة مكسرات. «nut» يعني حبة مكسرات."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">red</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«nut» يعني حبة مكسرات"
    },
    {
     "id": "c1-u2-exam:11",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l2",
+    "lt": "الصوت القصير e Short e",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"red\" mean?</div><div class=\"ar-sub\">«red» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> <small style=\"opacity:.8\">كوباية</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">أتوبيس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> <small style=\"opacity:.8\">شنطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> <small style=\"opacity:.8\">كاب</small>"
+     "دبوس",
+     "شبكة",
+     "كلب",
+     "أحمر"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. الكلمة cup يعني كوباية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span>. الكلمة cup يعني كوباية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span>. الكلمة cup يعني كوباية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span>. الكلمة cup يعني كوباية."
+     "غلط. الصح هو أحمر. «red» يعني أحمر.",
+     "غلط. الصح هو أحمر. «red» يعني أحمر.",
+     "غلط. الصح هو أحمر. «red» يعني أحمر.",
+     "صح. «red» يعني أحمر."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«red» يعني أحمر"
    },
    {
     "id": "c1-u2-exam:12",
     "c": "sounds",
-    "l": "c1-u2-exam",
-    "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l3",
+    "lt": "الصوت القصير i Short i",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"sit\" mean?</div><div class=\"ar-sub\">«sit» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> <small style=\"opacity:.8\">كوباية</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cat</span> <small style=\"opacity:.8\">قطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bug</span> <small style=\"opacity:.8\">حشرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> <small style=\"opacity:.8\">كاب</small>"
+     "أتوبيس",
+     "يقعد",
+     "ستة",
+     "أحمر"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span>. الكلمة cap يعني كاب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span>. الكلمة cap يعني كاب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span>. الكلمة cap يعني كاب.",
-     "صح. الكلمة cap يعني كاب."
+     "غلط. الصح هو يقعد. «sit» يعني يقعد.",
+     "صح. «sit» يعني يقعد.",
+     "غلط. الصح هو يقعد. «sit» يعني يقعد.",
+     "غلط. الصح هو يقعد. «sit» يعني يقعد."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«sit» يعني يقعد"
    }
   ]
  },
@@ -12929,266 +12905,254 @@ window.EXAMS=[
    {
     "id": "c1-u3-exam:1",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l6",
+    "lt": "أصوات صعبة: r و l و w و h Hard sounds: r, l, w, h",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ياكل\" in English?</div><div class=\"ar-sub\">إزاي تقول «ياكل» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">they</span> <small style=\"opacity:.8\">هم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">day</span> <small style=\"opacity:.8\">يوم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">then</span> <small style=\"opacity:.8\">بعدين</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thank</span> <small style=\"opacity:.8\">يشكر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> <small style=\"opacity:.8\">جدا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">علبة صفيح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heat</span> <small style=\"opacity:.8\">ياكل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يضرب</small>"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">day</span>. الكلمة day يعني يوم، مش they اللي معناها هم.",
-     "صح. الكلمة day يعني يوم، مش they اللي معناها هم.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">day</span>. الكلمة day يعني يوم، مش they اللي معناها هم.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">day</span>. الكلمة day يعني يوم، مش they اللي معناها هم."
+     "غلط. الصح هو heat. «ياكل» بالإنجليزي heat.",
+     "غلط. الصح هو heat. «ياكل» بالإنجليزي heat.",
+     "صح. «ياكل» بالإنجليزي heat.",
+     "غلط. الصح هو heat. «ياكل» بالإنجليزي heat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">day</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«ياكل» بالإنجليزي heat"
    },
    {
     "id": "c1-u3-exam:2",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l2",
+    "lt": "أصوات صعبة: f و v Hard sounds: f vs v",
+    "q": "<div style=\"text-align:center\"><img src=\"img/leaf.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bang</span> <small style=\"opacity:.8\">خبطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ban</span> <small style=\"opacity:.8\">يمنع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wing</span> <small style=\"opacity:.8\">جناح</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sing</span> <small style=\"opacity:.8\">يغني</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">think</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heat</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span> <small style=\"opacity:.8\"></small>"
     ],
     "a": 0,
     "ex": [
-     "صح. الكلمة bang يعني خبطة، مش ban اللي معناها يمنع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bang</span>. الكلمة bang يعني خبطة، مش ban اللي معناها يمنع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bang</span>. الكلمة bang يعني خبطة، مش ban اللي معناها يمنع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bang</span>. الكلمة bang يعني خبطة، مش ban اللي معناها يمنع."
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span> معناها "
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bang</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span> معناها "
    },
    {
     "id": "c1-u3-exam:3",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l1",
+    "lt": "أصوات صعبة: p و b Hard sounds: p vs b",
+    "q": "<div style=\"text-align:center\"><img src=\"img/bat.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leave</span> <small style=\"opacity:.8\">يمشي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">save</span> <small style=\"opacity:.8\">يوفر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">very</span> <small style=\"opacity:.8\">جدا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span> <small style=\"opacity:.8\">ورقة شجر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">think</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> <small style=\"opacity:.8\"></small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span>. الكلمة leaf يعني ورقة شجر، مش leave اللي معناها يمشي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span>. الكلمة leaf يعني ورقة شجر، مش leave اللي معناها يمشي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span>. الكلمة leaf يعني ورقة شجر، مش leave اللي معناها يمشي.",
-     "صح. الكلمة leaf يعني ورقة شجر، مش leave اللي معناها يمشي."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها ",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها "
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها "
    },
    {
     "id": "c1-u3-exam:4",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l3",
+    "lt": "أصوات صعبة: th Hard sounds: th sounds",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"thin\" mean?</div><div class=\"ar-sub\">«thin» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">back</span> <small style=\"opacity:.8\">ضهر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> <small style=\"opacity:.8\">يربت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pear</span> <small style=\"opacity:.8\">كمثرى</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bear</span> <small style=\"opacity:.8\">دب</small>"
+     "ضهر",
+     "علبة صفيح",
+     "حمولة",
+     "ذنب"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pear</span>. الكلمة pear يعني كمثرى، مش bear اللي معناها دب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pear</span>. الكلمة pear يعني كمثرى، مش bear اللي معناها دب.",
-     "صح. الكلمة pear يعني كمثرى، مش bear اللي معناها دب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pear</span>. الكلمة pear يعني كمثرى، مش bear اللي معناها دب."
+     "غلط. الصح هو علبة صفيح. «thin» يعني علبة صفيح.",
+     "صح. «thin» يعني علبة صفيح.",
+     "غلط. الصح هو علبة صفيح. «thin» يعني علبة صفيح.",
+     "غلط. الصح هو علبة صفيح. «thin» يعني علبة صفيح."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">pear</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«thin» يعني علبة صفيح"
    },
    {
     "id": "c1-u3-exam:5",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l5",
+    "lt": "أصوات صعبة: i و ee Hard sounds: short i vs long ee",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"خروف\" in English?</div><div class=\"ar-sub\">إزاي تقول «خروف» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sink</span> <small style=\"opacity:.8\">حوض</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tin</span> <small style=\"opacity:.8\">علبة صفيح</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">رفيع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\">مضرب (بيسبول)</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يضرب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">خروف</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">think</span> <small style=\"opacity:.8\">حوض</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">west</span> <small style=\"opacity:.8\">صديري</small>"
     ],
     "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tin</span>. الكلمة tin يعني علبة صفيح، مش thin اللي معناها رفيع.",
-     "صح. الكلمة tin يعني علبة صفيح، مش thin اللي معناها رفيع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tin</span>. الكلمة tin يعني علبة صفيح، مش thin اللي معناها رفيع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tin</span>. الكلمة tin يعني علبة صفيح، مش thin اللي معناها رفيع."
+     "غلط. الصح هو ship. «خروف» بالإنجليزي ship.",
+     "صح. «خروف» بالإنجليزي ship.",
+     "غلط. الصح هو ship. «خروف» بالإنجليزي ship.",
+     "غلط. الصح هو ship. «خروف» بالإنجليزي ship."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">tin</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«خروف» بالإنجليزي ship"
    },
    {
     "id": "c1-u3-exam:6",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l2",
+    "lt": "أصوات صعبة: f و v Hard sounds: f vs v",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ميني باص\" in English?</div><div class=\"ar-sub\">إزاي تقول «ميني باص» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">light</span> <small style=\"opacity:.8\">نور</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">يمين</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">vest</span> <small style=\"opacity:.8\">صديري</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wet</span> <small style=\"opacity:.8\">مبلول</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span> <small style=\"opacity:.8\">مقعد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">road</span> <small style=\"opacity:.8\">حمولة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">ميني باص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">نور</small>"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">right</span>. الكلمة right يعني يمين، مش light اللي معناها نور.",
-     "صح. الكلمة right يعني يمين، مش light اللي معناها نور.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">right</span>. الكلمة right يعني يمين، مش light اللي معناها نور.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">right</span>. الكلمة right يعني يمين، مش light اللي معناها نور."
+     "غلط. الصح هو fan. «ميني باص» بالإنجليزي fan.",
+     "غلط. الصح هو fan. «ميني باص» بالإنجليزي fan.",
+     "صح. «ميني باص» بالإنجليزي fan.",
+     "غلط. الصح هو fan. «ميني باص» بالإنجليزي fan."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«ميني باص» بالإنجليزي fan"
    },
    {
     "id": "c1-u3-exam:7",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l6",
+    "lt": "أصوات صعبة: r و l و w و h Hard sounds: r, l, w, h",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"right\" mean?</div><div class=\"ar-sub\">«right» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> <small style=\"opacity:.8\">يربت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">back</span> <small style=\"opacity:.8\">ضهر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span> <small style=\"opacity:.8\">يحزم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\">مضرب (بيسبول)</small>"
+     "دب",
+     "نور",
+     "منظر",
+     "يوم"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span>. الكلمة bat يعني مضرب، مش pat اللي معناها يربت.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span>. الكلمة bat يعني مضرب، مش pat اللي معناها يربت.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span>. الكلمة bat يعني مضرب، مش pat اللي معناها يربت.",
-     "صح. الكلمة bat يعني مضرب، مش pat اللي معناها يربت."
+     "غلط. الصح هو نور. «right» يعني نور.",
+     "صح. «right» يعني نور.",
+     "غلط. الصح هو نور. «right» يعني نور.",
+     "غلط. الصح هو نور. «right» يعني نور."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«right» يعني نور"
    },
    {
     "id": "c1-u3-exam:8",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l3",
+    "lt": "أصوات صعبة: th Hard sounds: th sounds",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"علبة صفيح\" in English?</div><div class=\"ar-sub\">إزاي تقول «علبة صفيح» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leave</span> <small style=\"opacity:.8\">يمشي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">خروف</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span> <small style=\"opacity:.8\">تلة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heal</span> <small style=\"opacity:.8\">يشفي</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sing</span> <small style=\"opacity:.8\">ذنب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">road</span> <small style=\"opacity:.8\">حمولة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span> <small style=\"opacity:.8\">ضهر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">علبة صفيح</small>"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span>. الكلمة hill يعني تلة، مش heal اللي معناها يشفي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span>. الكلمة hill يعني تلة، مش heal اللي معناها يشفي.",
-     "صح. الكلمة hill يعني تلة، مش heal اللي معناها يشفي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span>. الكلمة hill يعني تلة، مش heal اللي معناها يشفي."
+     "غلط. الصح هو thin. «علبة صفيح» بالإنجليزي thin.",
+     "غلط. الصح هو thin. «علبة صفيح» بالإنجليزي thin.",
+     "غلط. الصح هو thin. «علبة صفيح» بالإنجليزي thin.",
+     "صح. «علبة صفيح» بالإنجليزي thin."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«علبة صفيح» بالإنجليزي thin"
    },
    {
     "id": "c1-u3-exam:9",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l4",
+    "lt": "أصوات صعبة: ng Hard sounds: ng sound",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يمنع\" in English?</div><div class=\"ar-sub\">إزاي تقول «يمنع» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hair</span> <small style=\"opacity:.8\">شعر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">road</span> <small style=\"opacity:.8\">طريق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">air</span> <small style=\"opacity:.8\">هوا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">west</span> <small style=\"opacity:.8\">غرب</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">they</span> <small style=\"opacity:.8\">يوم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">then</span> <small style=\"opacity:.8\">عرين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">نور</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bang</span> <small style=\"opacity:.8\">يمنع</small>"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. الكلمة hair يعني شعر، مش air اللي معناها هوا.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hair</span>. الكلمة hair يعني شعر، مش air اللي معناها هوا.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hair</span>. الكلمة hair يعني شعر، مش air اللي معناها هوا.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hair</span>. الكلمة hair يعني شعر، مش air اللي معناها هوا."
+     "غلط. الصح هو bang. «يمنع» بالإنجليزي bang.",
+     "غلط. الصح هو bang. «يمنع» بالإنجليزي bang.",
+     "غلط. الصح هو bang. «يمنع» بالإنجليزي bang.",
+     "صح. «يمنع» بالإنجليزي bang."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">hair</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«يمنع» بالإنجليزي bang"
    },
    {
     "id": "c1-u3-exam:10",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l5",
+    "lt": "أصوات صعبة: i و ee Hard sounds: short i vs long ee",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يشفي\" in English?</div><div class=\"ar-sub\">إزاي تقول «يشفي» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heal</span> <small style=\"opacity:.8\">يشفي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">قطعة صغيرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span> <small style=\"opacity:.8\">تلة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">خروف</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thing</span> <small style=\"opacity:.8\">رفيع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">ميني باص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hair</span> <small style=\"opacity:.8\">هوا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span> <small style=\"opacity:.8\">يشفي</small>"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. الكلمة heal يعني يشفي، مش hill اللي معناها تلة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">heal</span>. الكلمة heal يعني يشفي، مش hill اللي معناها تلة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">heal</span>. الكلمة heal يعني يشفي، مش hill اللي معناها تلة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">heal</span>. الكلمة heal يعني يشفي، مش hill اللي معناها تلة."
+     "غلط. الصح هو hill. «يشفي» بالإنجليزي hill.",
+     "غلط. الصح هو hill. «يشفي» بالإنجليزي hill.",
+     "غلط. الصح هو hill. «يشفي» بالإنجليزي hill.",
+     "صح. «يشفي» بالإنجليزي hill."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">heal</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«يشفي» بالإنجليزي hill"
    },
    {
     "id": "c1-u3-exam:11",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l4",
+    "lt": "أصوات صعبة: ng Hard sounds: ng sound",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"wing\" mean?</div><div class=\"ar-sub\">«wing» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wing</span> <small style=\"opacity:.8\">جناح</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">win</span> <small style=\"opacity:.8\">يكسب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bang</span> <small style=\"opacity:.8\">خبطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ban</span> <small style=\"opacity:.8\">يمنع</small>"
+     "خروف",
+     "خزان",
+     "هوا",
+     "يكسب"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ban</span>. الكلمة ban يعني يمنع، مش bang اللي معناها خبطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ban</span>. الكلمة ban يعني يمنع، مش bang اللي معناها خبطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ban</span>. الكلمة ban يعني يمنع، مش bang اللي معناها خبطة.",
-     "صح. الكلمة ban يعني يمنع، مش bang اللي معناها خبطة."
+     "غلط. الصح هو يكسب. «wing» يعني يكسب.",
+     "غلط. الصح هو يكسب. «wing» يعني يكسب.",
+     "غلط. الصح هو يكسب. «wing» يعني يكسب.",
+     "صح. «wing» يعني يكسب."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">ban</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«wing» يعني يكسب"
    },
    {
     "id": "c1-u3-exam:12",
     "c": "sounds",
-    "l": "c1-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u3-l1",
+    "lt": "أصوات صعبة: p و b Hard sounds: p vs b",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ضهر\" in English?</div><div class=\"ar-sub\">إزاي تقول «ضهر» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> <small style=\"opacity:.8\">معدية</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">very</span> <small style=\"opacity:.8\">جدا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">مروحة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">then</span> <small style=\"opacity:.8\">عرين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">خروف</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span> <small style=\"opacity:.8\">ضهر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span> <small style=\"opacity:.8\">يشفي</small>"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">very</span>. الكلمة very يعني جدا، مش ferry اللي معناها معدية.",
-     "صح. الكلمة very يعني جدا، مش ferry اللي معناها معدية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">very</span>. الكلمة very يعني جدا، مش ferry اللي معناها معدية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">very</span>. الكلمة very يعني جدا، مش ferry اللي معناها معدية."
+     "غلط. الصح هو pack. «ضهر» بالإنجليزي pack.",
+     "غلط. الصح هو pack. «ضهر» بالإنجليزي pack.",
+     "صح. «ضهر» بالإنجليزي pack.",
+     "غلط. الصح هو pack. «ضهر» بالإنجليزي pack."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">very</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«ضهر» بالإنجليزي pack"
    }
   ]
  },
@@ -13206,266 +13170,254 @@ window.EXAMS=[
    {
     "id": "c1-u4-exam:1",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l4",
+    "lt": "حرف e الصامت Silent e",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ملحوظة\" in English?</div><div class=\"ar-sub\">إزاي تقول «ملحوظة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cape</span> <small style=\"opacity:.8\">عباءة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hope</span> <small style=\"opacity:.8\">يتمنى</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hop</span> <small style=\"opacity:.8\">ينط</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span> <small style=\"opacity:.8\">شريط لاصق</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tap</span> <small style=\"opacity:.8\">شريط لاصق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">سفينة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chicken</span> <small style=\"opacity:.8\">فرخة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">not</span> <small style=\"opacity:.8\">ملحوظة</small>"
     ],
-    "a": 1,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hope</span>. hope يعني يتمنى.",
-     "صح. hope يعني يتمنى.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hope</span>. hope يعني يتمنى.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hope</span>. hope يعني يتمنى."
+     "غلط. الصح هو not. «ملحوظة» بالإنجليزي not.",
+     "غلط. الصح هو not. «ملحوظة» بالإنجليزي not.",
+     "غلط. الصح هو not. «ملحوظة» بالإنجليزي not.",
+     "صح. «ملحوظة» بالإنجليزي not."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">hope</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«ملحوظة» بالإنجليزي not"
    },
    {
     "id": "c1-u4-exam:2",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l1",
+    "lt": "sh و ch sh and ch",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"shop\" mean?</div><div class=\"ar-sub\">«shop» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">phone</span> <small style=\"opacity:.8\">تليفون / موبايل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">photo</span> <small style=\"opacity:.8\">صورة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> <small style=\"opacity:.8\">ساعة حيطة</small>"
+     "محل",
+     "رخيص",
+     "أزرق",
+     "قف"
     ],
     "a": 0,
     "ex": [
-     "صح. الكلمة phone يعني تليفون.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">phone</span>. الكلمة phone يعني تليفون.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">phone</span>. الكلمة phone يعني تليفون.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">phone</span>. الكلمة phone يعني تليفون."
+     "صح. «shop» يعني محل.",
+     "غلط. الصح هو محل. «shop» يعني محل.",
+     "غلط. الصح هو محل. «shop» يعني محل.",
+     "غلط. الصح هو محل. «shop» يعني محل."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">phone</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«shop» يعني محل"
    },
    {
     "id": "c1-u4-exam:3",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l3",
+    "lt": "أصوات متجمعة (st, bl, tr...) Blends",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"شجرة\" in English?</div><div class=\"ar-sub\">إزاي تقول «شجرة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> <small style=\"opacity:.8\">أكل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">see</span> <small style=\"opacity:.8\">يشوف</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> <small style=\"opacity:.8\">كويس</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> <small style=\"opacity:.8\">ساعة حيطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>"
     ],
-    "a": 0,
+    "a": 1,
     "ex": [
-     "صح. الكلمة food يعني أكل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">food</span>. الكلمة food يعني أكل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">food</span>. الكلمة food يعني أكل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">food</span>. الكلمة food يعني أكل."
+     "غلط. الصح هو tree. «شجرة» بالإنجليزي tree.",
+     "صح. «شجرة» بالإنجليزي tree.",
+     "غلط. الصح هو tree. «شجرة» بالإنجليزي tree.",
+     "غلط. الصح هو tree. «شجرة» بالإنجليزي tree."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">food</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«شجرة» بالإنجليزي tree"
    },
    {
     "id": "c1-u4-exam:4",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l1",
+    "lt": "sh و ch sh and ch",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"سمكة\" in English?</div><div class=\"ar-sub\">إزاي تقول «سمكة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span> <small style=\"opacity:.8\">جزمة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">سفينة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">star</span> <small style=\"opacity:.8\">نجمة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hop</span> <small style=\"opacity:.8\">يتمنى</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span>. الكلمة fish يعني سمكة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span>. الكلمة fish يعني سمكة.",
-     "صح. الكلمة fish يعني سمكة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span>. الكلمة fish يعني سمكة."
+     "غلط. الصح هو fish. «سمكة» بالإنجليزي fish.",
+     "صح. «سمكة» بالإنجليزي fish.",
+     "غلط. الصح هو fish. «سمكة» بالإنجليزي fish.",
+     "غلط. الصح هو fish. «سمكة» بالإنجليزي fish."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«سمكة» بالإنجليزي fish"
    },
    {
     "id": "c1-u4-exam:5",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l4",
+    "lt": "حرف e الصامت Silent e",
+    "q": "<div style=\"text-align:center\"><img src=\"img/cap.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">سفينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">white</span> <small style=\"opacity:.8\">أبيض</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shop</span> <small style=\"opacity:.8\"></small>"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span>. الكلمة chip يعني شيبسي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span>. الكلمة chip يعني شيبسي.",
-     "صح. الكلمة chip يعني شيبسي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span>. الكلمة chip يعني شيبسي."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> معناها ",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> معناها "
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> معناها "
    },
    {
     "id": "c1-u4-exam:6",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l1",
+    "lt": "sh و ch sh and ch",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"فرخة\" in English?</div><div class=\"ar-sub\">إزاي تقول «فرخة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span> <small style=\"opacity:.8\">ركبة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> <small style=\"opacity:.8\">ساعة حيطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">white</span> <small style=\"opacity:.8\">أبيض</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يعض</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> <small style=\"opacity:.8\">طيارة ورق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chicken</span> <small style=\"opacity:.8\">فرخة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span>. الكلمة black يعني أسود.",
-     "صح. الكلمة black يعني أسود.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span>. الكلمة black يعني أسود.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span>. الكلمة black يعني أسود."
+     "غلط. الصح هو chicken. «فرخة» بالإنجليزي chicken.",
+     "غلط. الصح هو chicken. «فرخة» بالإنجليزي chicken.",
+     "صح. «فرخة» بالإنجليزي chicken.",
+     "غلط. الصح هو chicken. «فرخة» بالإنجليزي chicken."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«فرخة» بالإنجليزي chicken"
    },
    {
     "id": "c1-u4-exam:7",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l3",
+    "lt": "أصوات متجمعة (st, bl, tr...) Blends",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قف\" in English?</div><div class=\"ar-sub\">إزاي تقول «قف» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span> <small style=\"opacity:.8\">شاي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span> <small style=\"opacity:.8\">ياكل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span> <small style=\"opacity:.8\">جبنة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">stop</span> <small style=\"opacity:.8\">قف</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يعض</small>"
     ],
-    "a": 0,
+    "a": 1,
     "ex": [
-     "صح. الكلمة tea يعني شاي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span>. الكلمة tea يعني شاي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span>. الكلمة tea يعني شاي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span>. الكلمة tea يعني شاي."
+     "غلط. الصح هو stop. «قف» بالإنجليزي stop.",
+     "صح. «قف» بالإنجليزي stop.",
+     "غلط. الصح هو stop. «قف» بالإنجليزي stop.",
+     "غلط. الصح هو stop. «قف» بالإنجليزي stop."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«قف» بالإنجليزي stop"
    },
    {
     "id": "c1-u4-exam:8",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l5",
+    "lt": "حرفين صوتيين مع بعض Vowel teams",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"tea\" mean?</div><div class=\"ar-sub\">«tea» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cub</span> <small style=\"opacity:.8\">شبل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span> <small style=\"opacity:.8\">يعض</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span> <small style=\"opacity:.8\">شريط لاصق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tap</span> <small style=\"opacity:.8\">حنفية</small>"
+     "يقطع",
+     "شاي",
+     "أزرق",
+     "جبنة"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span>. tape يعني شريط لاصق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span>. tape يعني شريط لاصق.",
-     "صح. tape يعني شريط لاصق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span>. tape يعني شريط لاصق."
+     "غلط. الصح هو شاي. «tea» يعني شاي.",
+     "صح. «tea» يعني شاي.",
+     "غلط. الصح هو شاي. «tea» يعني شاي.",
+     "غلط. الصح هو شاي. «tea» يعني شاي."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«tea» يعني شاي"
    },
    {
     "id": "c1-u4-exam:9",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l5",
+    "lt": "حرفين صوتيين مع بعض Vowel teams",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"بالطو / جاكيت\" in English?</div><div class=\"ar-sub\">إزاي تقول «بالطو / جاكيت» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">grass</span> <small style=\"opacity:.8\">نجيلة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tap</span> <small style=\"opacity:.8\">شريط لاصق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span> <small style=\"opacity:.8\">جزمة</small>"
     ],
-    "a": 0,
+    "a": 1,
     "ex": [
-     "صح. الكلمة blue يعني أزرق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span>. الكلمة blue يعني أزرق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span>. الكلمة blue يعني أزرق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span>. الكلمة blue يعني أزرق."
+     "غلط. الصح هو coat. «بالطو / جاكيت» بالإنجليزي coat.",
+     "صح. «بالطو / جاكيت» بالإنجليزي coat.",
+     "غلط. الصح هو coat. «بالطو / جاكيت» بالإنجليزي coat.",
+     "غلط. الصح هو coat. «بالطو / جاكيت» بالإنجليزي coat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«بالطو / جاكيت» بالإنجليزي coat"
    },
    {
     "id": "c1-u4-exam:10",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l2",
+    "lt": "ck و ph و wh و kn ck, ph, wh, kn",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ساعة حيطة\" in English?</div><div class=\"ar-sub\">إزاي تقول «ساعة حيطة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">star</span> <small style=\"opacity:.8\">نجمة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">green</span> <small style=\"opacity:.8\">أخضر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> <small style=\"opacity:.8\">أكل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">rain</span> <small style=\"opacity:.8\">مطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> <small style=\"opacity:.8\">ساعة حيطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. الكلمة tree يعني شجرة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span>. الكلمة tree يعني شجرة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span>. الكلمة tree يعني شجرة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span>. الكلمة tree يعني شجرة."
+     "غلط. الصح هو clock. «ساعة حيطة» بالإنجليزي clock.",
+     "غلط. الصح هو clock. «ساعة حيطة» بالإنجليزي clock.",
+     "صح. «ساعة حيطة» بالإنجليزي clock.",
+     "غلط. الصح هو clock. «ساعة حيطة» بالإنجليزي clock."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«ساعة حيطة» بالإنجليزي clock"
    },
    {
     "id": "c1-u4-exam:11",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l2",
+    "lt": "ck و ph و wh و kn ck, ph, wh, kn",
+    "q": "<div style=\"text-align:center\"><img src=\"img/duck.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span> <small style=\"opacity:.8\">جزمة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chicken</span> <small style=\"opacity:.8\">فرخة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> <small style=\"opacity:.8\">ساعة حيطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cub</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">duck</span> <small style=\"opacity:.8\">بطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">white</span> <small style=\"opacity:.8\">أبيض</small>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. الكلمة shoe يعني جزمة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span>. الكلمة shoe يعني جزمة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span>. الكلمة shoe يعني جزمة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span>. الكلمة shoe يعني جزمة."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">duck</span> معناها بطة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">duck</span> معناها بطة",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">duck</span> معناها بطة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">duck</span> معناها بطة"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">duck</span> معناها بطة"
    },
    {
     "id": "c1-u4-exam:12",
     "c": "sounds",
-    "l": "c1-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l2",
+    "lt": "ck و ph و wh و kn ck, ph, wh, kn",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"knife\" mean?</div><div class=\"ar-sub\">«knife» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">white</span> <small style=\"opacity:.8\">أبيض</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span> <small style=\"opacity:.8\">ركبة</small>"
+     "كرسي",
+     "قمر",
+     "سكينة",
+     "أسود"
     ],
-    "a": 3,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span>. الكلمة knee يعني ركبة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span>. الكلمة knee يعني ركبة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span>. الكلمة knee يعني ركبة.",
-     "صح. الكلمة knee يعني ركبة."
+     "غلط. الصح هو سكينة. «knife» يعني سكينة.",
+     "غلط. الصح هو سكينة. «knife» يعني سكينة.",
+     "صح. «knife» يعني سكينة.",
+     "غلط. الصح هو سكينة. «knife» يعني سكينة."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«knife» يعني سكينة"
    }
   ]
  },
@@ -13483,244 +13435,254 @@ window.EXAMS=[
    {
     "id": "c1-u5-exam:1",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
+    "l": "c1-u5-l3",
+    "lt": "الصوت الضعيف Weak sounds",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"كمبيوتر\" in English?</div><div class=\"ar-sub\">إزاي تقول «كمبيوتر» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">PO-lice</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hotel</span> <small style=\"opacity:.8\">فندق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">computer</span> <small style=\"opacity:.8\">كمبيوتر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cat</span> <small style=\"opacity:.8\">قطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">elephant</span> <small style=\"opacity:.8\">فيل</small>"
     ],
-    "a": 0,
+    "a": 1,
     "ex": [
-     "صح. النبر على المقطع التاني: po-LICE.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span>. النبر على المقطع التاني: po-LICE.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: po-LICE.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: po-LICE."
+     "غلط. الصح هو computer. «كمبيوتر» بالإنجليزي computer.",
+     "صح. «كمبيوتر» بالإنجليزي computer.",
+     "غلط. الصح هو computer. «كمبيوتر» بالإنجليزي computer.",
+     "غلط. الصح هو computer. «كمبيوتر» بالإنجليزي computer."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
+    "why": "«كمبيوتر» بالإنجليزي computer"
    },
    {
     "id": "c1-u5-exam:2",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>",
+    "l": "c1-u5-l2",
+    "lt": "النبر Stress",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"تاني\" in English?</div><div class=\"ar-sub\">إزاي تقول «تاني» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fa-mi-LY</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fa-MI-ly</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pick it up</span> <small style=\"opacity:.8\">شيله</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">doctor</span> <small style=\"opacity:.8\">دكتور</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">again</span> <small style=\"opacity:.8\">تاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> <small style=\"opacity:.8\">شباك</small>"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly.",
-     "صح. النبر في FA-mi-ly.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly."
+     "غلط. الصح هو again. «تاني» بالإنجليزي again.",
+     "غلط. الصح هو again. «تاني» بالإنجليزي again.",
+     "صح. «تاني» بالإنجليزي again.",
+     "غلط. الصح هو again. «تاني» بالإنجليزي again."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
+    "why": "«تاني» بالإنجليزي again"
    },
    {
     "id": "c1-u5-exam:3",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
+    "l": "c1-u5-l1",
+    "lt": "المقاطع Syllables",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"كلب\" in English?</div><div class=\"ar-sub\">إزاي تقول «كلب» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">banana</span> <small style=\"opacity:.8\">موزة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">today</span> <small style=\"opacity:.8\">النهارده</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">elephant</span> <small style=\"opacity:.8\">فيل</small>"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد.",
-     "صح. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد."
+     "صح. «كلب» بالإنجليزي dog.",
+     "غلط. الصح هو dog. «كلب» بالإنجليزي dog.",
+     "غلط. الصح هو dog. «كلب» بالإنجليزي dog.",
+     "غلط. الصح هو dog. «كلب» بالإنجليزي dog."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
+    "why": "«كلب» بالإنجليزي dog"
    },
    {
     "id": "c1-u5-exam:4",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>",
+    "l": "c1-u5-l3",
+    "lt": "الصوت الضعيف Weak sounds",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"computer\" mean?</div><div class=\"ar-sub\">«computer» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea-cher (الاتنين بنفس القوة)</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea-CHER</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+     "قطة",
+     "فيل",
+     "فندق",
+     "كمبيوتر"
     ],
-    "a": 1,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher.",
-     "صح. النبر في TEA-cher.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher."
+     "غلط. الصح هو كمبيوتر. «computer» يعني كمبيوتر.",
+     "غلط. الصح هو كمبيوتر. «computer» يعني كمبيوتر.",
+     "غلط. الصح هو كمبيوتر. «computer» يعني كمبيوتر.",
+     "صح. «computer» يعني كمبيوتر."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
+    "why": "«computer» يعني كمبيوتر"
    },
    {
     "id": "c1-u5-exam:5",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u5-l2",
+    "lt": "النبر Stress",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"تفاحة\" in English?</div><div class=\"ar-sub\">إزاي تقول «تفاحة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pick it up</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am okay</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an apple</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">table</span> <small style=\"opacity:.8\">ترابيزة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span> <small style=\"opacity:.8\">تفاحة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">come on in</span> <small style=\"opacity:.8\">اتفضل ادخل</small>"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>. العبارة هي: what is it.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>. العبارة هي: what is it.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>. العبارة هي: what is it.",
-     "صح. العبارة هي: what is it."
+     "غلط. الصح هو apple. «تفاحة» بالإنجليزي apple.",
+     "صح. «تفاحة» بالإنجليزي apple.",
+     "غلط. الصح هو apple. «تفاحة» بالإنجليزي apple.",
+     "غلط. الصح هو apple. «تفاحة» بالإنجليزي apple."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«تفاحة» بالإنجليزي apple"
    },
    {
     "id": "c1-u5-exam:6",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u5-l1",
+    "lt": "المقاطع Syllables",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قطة\" in English?</div><div class=\"ar-sub\">إزاي تقول «قطة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thank you very much</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an apple</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am okay</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">guitar</span> <small style=\"opacity:.8\">جيتار</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cat</span> <small style=\"opacity:.8\">قطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">again</span> <small style=\"opacity:.8\">تاني</small>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. العبارة هي: turn it off.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>. العبارة هي: turn it off.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>. العبارة هي: turn it off.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>. العبارة هي: turn it off."
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat.",
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat.",
+     "صح. «قطة» بالإنجليزي cat.",
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«قطة» بالإنجليزي cat"
    },
    {
     "id": "c1-u5-exam:7",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u5-l3",
+    "lt": "الصوت الضعيف Weak sounds",
+    "q": "<div style=\"text-align:center\"><img src=\"img/computer.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am okay</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is it a cat</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an apple</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">banana</span> <small style=\"opacity:.8\">موزة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> <small style=\"opacity:.8\">شباك</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">computer</span> <small style=\"opacity:.8\">كمبيوتر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tomato</span> <small style=\"opacity:.8\">طماطم</small>"
     ],
-    "a": 3,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">an apple</span>. العبارة هي: an apple.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">an apple</span>. العبارة هي: an apple.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">an apple</span>. العبارة هي: an apple.",
-     "صح. العبارة هي: an apple."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">computer</span> معناها كمبيوتر",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">computer</span> معناها كمبيوتر",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">computer</span> معناها كمبيوتر",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">computer</span> معناها كمبيوتر"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">an apple</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">computer</span> معناها كمبيوتر"
    },
    {
     "id": "c1-u5-exam:8",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
+    "l": "c1-u5-l4",
+    "lt": "توصيل الكلام Linking words",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"pick it up\" mean?</div><div class=\"ar-sub\">«pick it up» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">HO-tel</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+     "اقفله",
+     "شيله",
+     "فيل",
+     "دكتور"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو شيله. «pick it up» يعني شيله.",
+     "صح. «pick it up» يعني شيله.",
+     "غلط. الصح هو شيله. «pick it up» يعني شيله.",
+     "غلط. الصح هو شيله. «pick it up» يعني شيله."
+    ],
+    "why": "«pick it up» يعني شيله"
+   },
+   {
+    "id": "c1-u5-exam:9",
+    "c": "sounds",
+    "l": "c1-u5-l1",
+    "lt": "المقاطع Syllables",
+    "q": "<div style=\"text-align:center\"><img src=\"img/table.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">table</span> <small style=\"opacity:.8\">ترابيزة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span> <small style=\"opacity:.8\">تفاحة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tomato</span> <small style=\"opacity:.8\">طماطم</small>"
     ],
     "a": 0,
     "ex": [
-     "صح. النبر على المقطع التاني: ho-TEL.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span>. النبر على المقطع التاني: ho-TEL.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL."
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">table</span> معناها ترابيزة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">table</span> معناها ترابيزة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">table</span> معناها ترابيزة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">table</span> معناها ترابيزة"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">table</span> معناها ترابيزة"
    },
    {
     "id": "c1-u5-exam:10",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>",
+    "l": "c1-u5-l2",
+    "lt": "النبر Stress",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"guitar\" mean?</div><div class=\"ar-sub\">«guitar» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-pu-TER</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">COM-pu-ter</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+     "دكتور",
+     "شباك",
+     "شيله",
+     "جيتار"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter.",
-     "صح. النبر في com-PU-ter.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter."
+     "غلط. الصح هو جيتار. «guitar» يعني جيتار.",
+     "غلط. الصح هو جيتار. «guitar» يعني جيتار.",
+     "غلط. الصح هو جيتار. «guitar» يعني جيتار.",
+     "صح. «guitar» يعني جيتار."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
+    "why": "«guitar» يعني جيتار"
    },
    {
     "id": "c1-u5-exam:11",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
+    "l": "c1-u5-l4",
+    "lt": "توصيل الكلام Linking words",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ده إيه\" in English?</div><div class=\"ar-sub\">إزاي تقول «ده إيه» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">BE-gin</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">again</span> <small style=\"opacity:.8\">تاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tomato</span> <small style=\"opacity:.8\">طماطم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span> <small style=\"opacity:.8\">ده إيه</small>"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. النبر على المقطع التاني: be-GIN.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span>. النبر على المقطع التاني: be-GIN.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN."
+     "غلط. الصح هو what is it. «ده إيه» بالإنجليزي what is it.",
+     "غلط. الصح هو what is it. «ده إيه» بالإنجليزي what is it.",
+     "غلط. الصح هو what is it. «ده إيه» بالإنجليزي what is it.",
+     "صح. «ده إيه» بالإنجليزي what is it."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
+    "why": "«ده إيه» بالإنجليزي what is it"
    },
    {
     "id": "c1-u5-exam:12",
     "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
+    "l": "c1-u5-l4",
+    "lt": "توصيل الكلام Linking words",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"turn it off\" mean?</div><div class=\"ar-sub\">«turn it off» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>"
+     "طماطم",
+     "اقفله",
+     "تاني",
+     "فندق"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. elephant فيها 3 مقاطع: el-e-phant.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. elephant فيها 3 مقاطع: el-e-phant.",
-     "صح. elephant فيها 3 مقاطع: el-e-phant.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. elephant فيها 3 مقاطع: el-e-phant."
+     "غلط. الصح هو اقفله. «turn it off» يعني اقفله.",
+     "صح. «turn it off» يعني اقفله.",
+     "غلط. الصح هو اقفله. «turn it off» يعني اقفله.",
+     "غلط. الصح هو اقفله. «turn it off» يعني اقفله."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
+    "why": "«turn it off» يعني اقفله"
    }
   ]
  },
@@ -13738,266 +13700,254 @@ window.EXAMS=[
    {
     "id": "c1-u6-exam:1",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>",
+    "l": "c1-u6-l2",
+    "lt": "اقرا جمل بسيطة Read simple sentences",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"الكلب\" in English?</div><div class=\"ar-sub\">إزاي تقول «الكلب» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">you</span> <small style=\"opacity:.8\">انت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span> <small style=\"opacity:.8\">(بيوصل الكلام) هو / هي ...</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">in</span> <small style=\"opacity:.8\">في</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">on</span> <small style=\"opacity:.8\">على</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The dog is</span> <small style=\"opacity:.8\">الكلب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">in the box.</span> <small style=\"opacity:.8\">في الصندوق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The goat sits</span> <small style=\"opacity:.8\">العنزة قاعدة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">on the cap.</span> <small style=\"opacity:.8\">على الكاب</small>"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">on</span>. on يعني على.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">on</span>. on يعني على.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">on</span>. on يعني على.",
-     "صح. on يعني على."
+     "صح. «الكلب» بالإنجليزي The dog is.",
+     "غلط. الصح هو The dog is. «الكلب» بالإنجليزي The dog is.",
+     "غلط. الصح هو The dog is. «الكلب» بالإنجليزي The dog is.",
+     "غلط. الصح هو The dog is. «الكلب» بالإنجليزي The dog is."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">on</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>"
+    "why": "«الكلب» بالإنجليزي The dog is"
    },
    {
     "id": "c1-u6-exam:2",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u6-l1",
+    "lt": "كلمات صغيرة مهمة Small important words",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"to\" mean?</div><div class=\"ar-sub\">«to» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">We are in the van.</span> <small style=\"opacity:.8\">احنا في الميني باص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The sun is hot.</span> <small style=\"opacity:.8\">الشمس حامية</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a red cup.</span> <small style=\"opacity:.8\">دي كوباية حمرا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">This is my pen.</span> <small style=\"opacity:.8\">ده قلمي</small>"
+     "على",
+     "احنا",
+     "لـ / إلى",
+     "على السرير"
     ],
-    "a": 3,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">This is my pen.</span>. This is my pen. يعني ده قلمي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">This is my pen.</span>. This is my pen. يعني ده قلمي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">This is my pen.</span>. This is my pen. يعني ده قلمي.",
-     "صح. This is my pen. يعني ده قلمي."
+     "غلط. الصح هو لـ / إلى. «to» يعني لـ / إلى.",
+     "غلط. الصح هو لـ / إلى. «to» يعني لـ / إلى.",
+     "صح. «to» يعني لـ / إلى.",
+     "غلط. الصح هو لـ / إلى. «to» يعني لـ / إلى."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">This is my pen.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«to» يعني لـ / إلى"
    },
    {
     "id": "c1-u6-exam:3",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u6-l2",
+    "lt": "اقرا جمل بسيطة Read simple sentences",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"We are\" mean?</div><div class=\"ar-sub\">«We are» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">She is in the shop.</span> <small style=\"opacity:.8\">هي في المحل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is my brother.</span> <small style=\"opacity:.8\">هو أخويا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">We are in the van.</span> <small style=\"opacity:.8\">احنا في الميني باص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The sun is hot.</span> <small style=\"opacity:.8\">الشمس حامية</small>"
+     "احنا",
+     "في",
+     "على الكاب",
+     "بتاعي"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">He is my brother.</span>. He is my brother. يعني هو أخويا.",
-     "صح. He is my brother. يعني هو أخويا.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">He is my brother.</span>. He is my brother. يعني هو أخويا.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">He is my brother.</span>. He is my brother. يعني هو أخويا."
+     "صح. «We are» يعني احنا.",
+     "غلط. الصح هو احنا. «We are» يعني احنا.",
+     "غلط. الصح هو احنا. «We are» يعني احنا.",
+     "غلط. الصح هو احنا. «We are» يعني احنا."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is my brother.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«We are» يعني احنا"
    },
    {
     "id": "c1-u6-exam:4",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>",
+    "l": "c1-u6-l3",
+    "lt": "حدوتتين صغيرتين Two small stories",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"Sam has\" mean?</div><div class=\"ar-sub\">«Sam has» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the</span> <small style=\"opacity:.8\">ال</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">you</span> <small style=\"opacity:.8\">انت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">he</span> <small style=\"opacity:.8\">هو</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">to</span> <small style=\"opacity:.8\">لـ / إلى</small>"
+     "عنزة",
+     "سام عنده",
+     "في الشمس",
+     "القطة"
     ],
-    "a": 0,
+    "a": 1,
     "ex": [
-     "صح. the يعني ال.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>. the يعني ال.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>. the يعني ال.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>. the يعني ال."
+     "غلط. الصح هو سام عنده. «Sam has» يعني سام عنده.",
+     "صح. «Sam has» يعني سام عنده.",
+     "غلط. الصح هو سام عنده. «Sam has» يعني سام عنده.",
+     "غلط. الصح هو سام عنده. «Sam has» يعني سام عنده."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>"
+    "why": "«Sam has» يعني سام عنده"
    },
    {
     "id": "c1-u6-exam:5",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 2: What colour is the cap?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c1-u6-l1",
+    "lt": "كلمات صغيرة مهمة Small important words",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"and\" mean?</div><div class=\"ar-sub\">«and» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Black</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Blue</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Green</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Red</span>"
+     "على السرير",
+     "هو",
+     "في الصندوق",
+     "و"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Red</span>. The cap is red.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Red</span>. The cap is red.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Red</span>. The cap is red.",
-     "صح. The cap is red."
+     "غلط. الصح هو و. «and» يعني و.",
+     "غلط. الصح هو و. «and» يعني و.",
+     "غلط. الصح هو و. «and» يعني و.",
+     "صح. «and» يعني و."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Red</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 2: What colour is the cap?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "«and» يعني و"
    },
    {
     "id": "c1-u6-exam:6",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>",
+    "l": "c1-u6-l3",
+    "lt": "حدوتتين صغيرتين Two small stories",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"A goat is\" mean?</div><div class=\"ar-sub\">«A goat is» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">we</span> <small style=\"opacity:.8\">احنا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">on</span> <small style=\"opacity:.8\">على</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">she</span> <small style=\"opacity:.8\">هي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">he</span> <small style=\"opacity:.8\">هو</small>"
+     "في الميني باص",
+     "عنزة",
+     "في المحل",
+     "على السرير"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">she</span>. she يعني هي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">she</span>. she يعني هي.",
-     "صح. she يعني هي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">she</span>. she يعني هي."
+     "غلط. الصح هو عنزة. «A goat is» يعني عنزة.",
+     "صح. «A goat is» يعني عنزة.",
+     "غلط. الصح هو عنزة. «A goat is» يعني عنزة.",
+     "غلط. الصح هو عنزة. «A goat is» يعني عنزة."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">she</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>"
+    "why": "«A goat is» يعني عنزة"
    },
    {
     "id": "c1-u6-exam:7",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u6-l1",
+    "lt": "كلمات صغيرة مهمة Small important words",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"my\" mean?</div><div class=\"ar-sub\">«my» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطر سريع أوي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I think it is a fish.</span> <small style=\"opacity:.8\">أنا شايف إنها سمكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span> <small style=\"opacity:.8\">متشكر جدا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span> <small style=\"opacity:.8\">هو مدرس كويس</small>"
+     "لـ / إلى",
+     "على الكاب",
+     "ال",
+     "بتاعي"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span>. He is a good teacher. يعني هو مدرس كويس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span>. He is a good teacher. يعني هو مدرس كويس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span>. He is a good teacher. يعني هو مدرس كويس.",
-     "صح. He is a good teacher. يعني هو مدرس كويس."
+     "غلط. الصح هو بتاعي. «my» يعني بتاعي.",
+     "غلط. الصح هو بتاعي. «my» يعني بتاعي.",
+     "غلط. الصح هو بتاعي. «my» يعني بتاعي.",
+     "صح. «my» يعني بتاعي."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«my» يعني بتاعي"
    },
    {
     "id": "c1-u6-exam:8",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u6-l3",
+    "lt": "حدوتتين صغيرتين Two small stories",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"a red cap.\" mean?</div><div class=\"ar-sub\">«a red cap.» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span> <small style=\"opacity:.8\">هو مدرس كويس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The big dog is on the bed.</span> <small style=\"opacity:.8\">الكلب الكبير على السرير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span> <small style=\"opacity:.8\">متشكر جدا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I think it is a fish.</span> <small style=\"opacity:.8\">أنا شايف إنها سمكة</small>"
+     "هي",
+     "العنزة قاعدة",
+     "في المحل",
+     "كاب أحمر"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span>. Thank you very much. يعني متشكر جدا.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span>. Thank you very much. يعني متشكر جدا.",
-     "صح. Thank you very much. يعني متشكر جدا.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span>. Thank you very much. يعني متشكر جدا."
+     "غلط. الصح هو كاب أحمر. «a red cap.» يعني كاب أحمر.",
+     "غلط. الصح هو كاب أحمر. «a red cap.» يعني كاب أحمر.",
+     "غلط. الصح هو كاب أحمر. «a red cap.» يعني كاب أحمر.",
+     "صح. «a red cap.» يعني كاب أحمر."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«a red cap.» يعني كاب أحمر"
    },
    {
     "id": "c1-u6-exam:9",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 2: Who sits on the cap?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c1-u6-l2",
+    "lt": "اقرا جمل بسيطة Read simple sentences",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"It is\" mean?</div><div class=\"ar-sub\">«It is» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A dog</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A cat</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A goat</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Sam</span>"
+     "على الكاب",
+     "دي",
+     "في الشمس",
+     "بتاعي"
     ],
     "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">A cat</span>. A cat sits on the cap.",
-     "صح. A cat sits on the cap.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">A cat</span>. A cat sits on the cap.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">A cat</span>. A cat sits on the cap."
+     "غلط. الصح هو دي. «It is» يعني دي.",
+     "صح. «It is» يعني دي.",
+     "غلط. الصح هو دي. «It is» يعني دي.",
+     "غلط. الصح هو دي. «It is» يعني دي."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">A cat</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 2: Who sits on the cap?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "«It is» يعني دي"
    },
    {
     "id": "c1-u6-exam:10",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 1: Where does the goat sit at the end?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c1-u6-l3",
+    "lt": "حدوتتين صغيرتين Two small stories",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"الكاب\" in English?</div><div class=\"ar-sub\">إزاي تقول «الكاب» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">In a cup</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">In the van</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">In the sun</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">On a cap</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The cap is</span> <small style=\"opacity:.8\">الكاب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">on</span> <small style=\"opacity:.8\">على</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A cat sits</span> <small style=\"opacity:.8\">قطة قاعدة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The goat sits</span> <small style=\"opacity:.8\">العنزة قاعدة</small>"
     ],
-    "a": 2,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">In the sun</span>. The goat sits in the sun.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">In the sun</span>. The goat sits in the sun.",
-     "صح. The goat sits in the sun.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">In the sun</span>. The goat sits in the sun."
+     "صح. «الكاب» بالإنجليزي The cap is.",
+     "غلط. الصح هو The cap is. «الكاب» بالإنجليزي The cap is.",
+     "غلط. الصح هو The cap is. «الكاب» بالإنجليزي The cap is.",
+     "غلط. الصح هو The cap is. «الكاب» بالإنجليزي The cap is."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">In the sun</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 1: Where does the goat sit at the end?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "«الكاب» بالإنجليزي The cap is"
    },
    {
     "id": "c1-u6-exam:11",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u6-l2",
+    "lt": "اقرا جمل بسيطة Read simple sentences",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"القطة\" in English?</div><div class=\"ar-sub\">إزاي تقول «القطة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The sun is hot.</span> <small style=\"opacity:.8\">الشمس حامية</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The dog is big.</span> <small style=\"opacity:.8\">الكلب كبير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is my brother.</span> <small style=\"opacity:.8\">هو أخويا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">We are in the van.</span> <small style=\"opacity:.8\">احنا في الميني باص</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The cat is</span> <small style=\"opacity:.8\">القطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">in the sun.</span> <small style=\"opacity:.8\">في الشمس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Sam has</span> <small style=\"opacity:.8\">سام عنده</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The goat is</span> <small style=\"opacity:.8\">العنزة</small>"
     ],
     "a": 0,
     "ex": [
-     "صح. The sun is hot. يعني الشمس حامية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The sun is hot.</span>. The sun is hot. يعني الشمس حامية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The sun is hot.</span>. The sun is hot. يعني الشمس حامية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The sun is hot.</span>. The sun is hot. يعني الشمس حامية."
+     "صح. «القطة» بالإنجليزي The cat is.",
+     "غلط. الصح هو The cat is. «القطة» بالإنجليزي The cat is.",
+     "غلط. الصح هو The cat is. «القطة» بالإنجليزي The cat is.",
+     "غلط. الصح هو The cat is. «القطة» بالإنجليزي The cat is."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">The sun is hot.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«القطة» بالإنجليزي The cat is"
    },
    {
     "id": "c1-u6-exam:12",
     "c": "sounds",
-    "l": "c1-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u6-l1",
+    "lt": "كلمات صغيرة مهمة Small important words",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"he\" mean?</div><div class=\"ar-sub\">«he» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span> <small style=\"opacity:.8\">متشكر جدا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The ship is in the sun.</span> <small style=\"opacity:.8\">السفينة في الشمس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">We eat bread and cheese.</span> <small style=\"opacity:.8\">احنا بناكل عيش وجبنة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I think it is a fish.</span> <small style=\"opacity:.8\">أنا شايف إنها سمكة</small>"
+     "على الكاب",
+     "هي",
+     "هو",
+     "على السرير"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">We eat bread and cheese.</span>. We eat bread and cheese. يعني احنا بناكل عيش وجبنة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">We eat bread and cheese.</span>. We eat bread and cheese. يعني احنا بناكل عيش وجبنة.",
-     "صح. We eat bread and cheese. يعني احنا بناكل عيش وجبنة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">We eat bread and cheese.</span>. We eat bread and cheese. يعني احنا بناكل عيش وجبنة."
+     "غلط. الصح هو هو. «he» يعني هو.",
+     "غلط. الصح هو هو. «he» يعني هو.",
+     "صح. «he» يعني هو.",
+     "غلط. الصح هو هو. «he» يعني هو."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">We eat bread and cheese.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«he» يعني هو"
    }
   ]
  },
@@ -14015,882 +13965,842 @@ window.EXAMS=[
    {
     "id": "c1-final-exam:1",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u3-l3",
+    "lt": "أصوات صعبة: th Hard sounds: th sounds",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"علبة صفيح\" in English?</div><div class=\"ar-sub\">إزاي تقول «علبة صفيح» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an apple</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">come on in</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is it a cat</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sing</span> <small style=\"opacity:.8\">ذنب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">road</span> <small style=\"opacity:.8\">حمولة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span> <small style=\"opacity:.8\">ضهر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">علبة صفيح</small>"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">come on in</span>. العبارة هي: come on in.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">come on in</span>. العبارة هي: come on in.",
-     "صح. العبارة هي: come on in.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">come on in</span>. العبارة هي: come on in."
+     "غلط. الصح هو thin. «علبة صفيح» بالإنجليزي thin.",
+     "غلط. الصح هو thin. «علبة صفيح» بالإنجليزي thin.",
+     "غلط. الصح هو thin. «علبة صفيح» بالإنجليزي thin.",
+     "صح. «علبة صفيح» بالإنجليزي thin."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">come on in</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«علبة صفيح» بالإنجليزي thin"
    },
    {
     "id": "c1-final-exam:2",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u2-l5",
+    "lt": "الصوت القصير u Short u",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"nut\" mean?</div><div class=\"ar-sub\">«nut» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am a man.</span> <small style=\"opacity:.8\">أنا راجل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The dog is in the box.</span> <small style=\"opacity:.8\">الكلب في الصندوق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The sun is hot.</span> <small style=\"opacity:.8\">الشمس حامية</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">She is in the shop.</span> <small style=\"opacity:.8\">هي في المحل</small>"
+     "حبة مكسرات",
+     "شنطة",
+     "كلب",
+     "شبكة"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">She is in the shop.</span>. She is in the shop. يعني هي في المحل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">She is in the shop.</span>. She is in the shop. يعني هي في المحل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">She is in the shop.</span>. She is in the shop. يعني هي في المحل.",
-     "صح. She is in the shop. يعني هي في المحل."
+     "صح. «nut» يعني حبة مكسرات.",
+     "غلط. الصح هو حبة مكسرات. «nut» يعني حبة مكسرات.",
+     "غلط. الصح هو حبة مكسرات. «nut» يعني حبة مكسرات.",
+     "غلط. الصح هو حبة مكسرات. «nut» يعني حبة مكسرات."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">She is in the shop.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«nut» يعني حبة مكسرات"
    },
    {
     "id": "c1-final-exam:3",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l1",
+    "lt": "sh و ch sh and ch",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"cheese\" mean?</div><div class=\"ar-sub\">«cheese» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\">مضرب (بيسبول)</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span> <small style=\"opacity:.8\">يحزم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bark</span> <small style=\"opacity:.8\">ينبح</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> <small style=\"opacity:.8\">يربت</small>"
+     "بالطو / جاكيت",
+     "طيارة",
+     "جبنة",
+     "أخضر"
     ],
-    "a": 3,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span>. الكلمة pat يعني يربت، مش bat اللي معناها مضرب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span>. الكلمة pat يعني يربت، مش bat اللي معناها مضرب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span>. الكلمة pat يعني يربت، مش bat اللي معناها مضرب.",
-     "صح. الكلمة pat يعني يربت، مش bat اللي معناها مضرب."
+     "غلط. الصح هو جبنة. «cheese» يعني جبنة.",
+     "غلط. الصح هو جبنة. «cheese» يعني جبنة.",
+     "صح. «cheese» يعني جبنة.",
+     "غلط. الصح هو جبنة. «cheese» يعني جبنة."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«cheese» يعني جبنة"
    },
    {
     "id": "c1-final-exam:4",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u8-l5",
+    "lt": "الصوت الطويل u Long u",
+    "q": "<div style=\"text-align:center\"><img src=\"img/food.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span> <small style=\"opacity:.8\">جبنة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chicken</span> <small style=\"opacity:.8\">فرخة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">computer</span> <small style=\"opacity:.8\">كمبيوتر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span> <small style=\"opacity:.8\">قمر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> <small style=\"opacity:.8\">أكل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cube</span> <small style=\"opacity:.8\">مكعب</small>"
     ],
-    "a": 3,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span>. الكلمة chair يعني كرسي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span>. الكلمة chair يعني كرسي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span>. الكلمة chair يعني كرسي.",
-     "صح. الكلمة chair يعني كرسي."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> معناها أكل",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> معناها أكل",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> معناها أكل",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> معناها أكل"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> معناها أكل"
    },
    {
     "id": "c1-final-exam:5",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 2: What does Sam have at the end?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c1-u2-l1",
+    "lt": "الصوت القصير a Short a",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قطة\" in English?</div><div class=\"ar-sub\">إزاي تقول «قطة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A big van</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A red bed</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A pen</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A cup of tea</span>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">A cup of tea</span>. Sam has a cup of tea.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">A cup of tea</span>. Sam has a cup of tea.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">A cup of tea</span>. Sam has a cup of tea.",
-     "صح. Sam has a cup of tea."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">A cup of tea</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 2: What does Sam have at the end?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c1-final-exam:6",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">E</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">T</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">L</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. egg بتبدأ بالحرف E.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">E</span>. egg بتبدأ بالحرف E.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">E</span>. egg بتبدأ بالحرف E.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">E</span>. egg بتبدأ بالحرف E."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">E</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
-   },
-   {
-    "id": "c1-final-exam:7",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">photo</span> <small style=\"opacity:.8\">صورة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span> <small style=\"opacity:.8\">ركبة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span>. الكلمة knife يعني سكينة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span>. الكلمة knife يعني سكينة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span>. الكلمة knife يعني سكينة.",
-     "صح. الكلمة knife يعني سكينة."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:8",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">P</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Y</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">R</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. pen بتبدأ بالحرف P.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">P</span>. pen بتبدأ بالحرف P.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">P</span>. pen بتبدأ بالحرف P.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">P</span>. pen بتبدأ بالحرف P."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">P</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
-   },
-   {
-    "id": "c1-final-exam:9",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leg</span> <small style=\"opacity:.8\">رجل</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cat</span> <small style=\"opacity:.8\">قطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> <small style=\"opacity:.8\">كوباية</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> <small style=\"opacity:.8\">كاب</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span>. الكلمة cap.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span>. الكلمة cap.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span>. الكلمة cap.",
-     "صح. الكلمة cap."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:10",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. tomato فيها 3 مقاطع: to-ma-to.",
-     "صح. tomato فيها 3 مقاطع: to-ma-to.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. tomato فيها 3 مقاطع: to-ma-to.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. tomato فيها 3 مقاطع: to-ma-to."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
-   },
-   {
-    "id": "c1-final-exam:11",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pan</span> <small style=\"opacity:.8\">طاسة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">net</span> <small style=\"opacity:.8\">شبكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> <small style=\"opacity:.8\">كاب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">nut</span> <small style=\"opacity:.8\">حبة مكسرات</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">net</span>. الكلمة net يعني شبكة.",
-     "صح. الكلمة net يعني شبكة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">net</span>. الكلمة net يعني شبكة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">net</span>. الكلمة net يعني شبكة."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">net</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:12",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">to</span> <small style=\"opacity:.8\">لـ / إلى</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span> <small style=\"opacity:.8\">بتاعي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">in</span> <small style=\"opacity:.8\">في</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">he</span> <small style=\"opacity:.8\">هو</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>. my يعني بتاعي.",
-     "صح. my يعني بتاعي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>. my يعني بتاعي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>. my يعني بتاعي."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>"
-   },
-   {
-    "id": "c1-final-exam:13",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">K</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">G</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">J</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">R</span>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">J</span>. juice بتبدأ بالحرف J.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">J</span>. juice بتبدأ بالحرف J.",
-     "صح. juice بتبدأ بالحرف J.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">J</span>. juice بتبدأ بالحرف J."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">J</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
-   },
-   {
-    "id": "c1-final-exam:14",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pear</span> <small style=\"opacity:.8\">كمثرى</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">back</span> <small style=\"opacity:.8\">ضهر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\">مضرب (بيسبول)</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span> <small style=\"opacity:.8\">يحزم</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span>. الكلمة pack يعني يحزم، مش back اللي معناها ضهر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span>. الكلمة pack يعني يحزم، مش back اللي معناها ضهر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span>. الكلمة pack يعني يحزم، مش back اللي معناها ضهر.",
-     "صح. الكلمة pack يعني يحزم، مش back اللي معناها ضهر."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:15",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ta-BLE</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span>. النبر على المقطع الأول: TA-ble.",
-     "صح. النبر على المقطع الأول: TA-ble.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
-   },
-   {
-    "id": "c1-final-exam:16",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> <small style=\"opacity:.8\">كاب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span> <small style=\"opacity:.8\">سخن</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">قبعة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mop</span> <small style=\"opacity:.8\">ممسحة</small>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span>. الكلمة hat يعني قبعة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span>. الكلمة hat يعني قبعة.",
-     "صح. الكلمة hat يعني قبعة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span>. الكلمة hat يعني قبعة."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:17",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span> <small style=\"opacity:.8\">كتاب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span> <small style=\"opacity:.8\">قمر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span> <small style=\"opacity:.8\">ياكل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. الكلمة book يعني كتاب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>. الكلمة book يعني كتاب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>. الكلمة book يعني كتاب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>. الكلمة book يعني كتاب."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:18",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">live</span> <small style=\"opacity:.8\">يعيش (الفعل)</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">خروف</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heal</span> <small style=\"opacity:.8\">يشفي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">سفينة</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span>. الكلمة ship يعني مركب، مش sheep اللي معناها خروف.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span>. الكلمة ship يعني مركب، مش sheep اللي معناها خروف.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span>. الكلمة ship يعني مركب، مش sheep اللي معناها خروف.",
-     "صح. الكلمة ship يعني مركب، مش sheep اللي معناها خروف."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:19",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ten</span> <small style=\"opacity:.8\">عشرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bug</span> <small style=\"opacity:.8\">حشرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> <small style=\"opacity:.8\">شنطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">big</span> <small style=\"opacity:.8\">كبير</small>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span>. الكلمة bag يعني شنطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span>. الكلمة bag يعني شنطة.",
-     "صح. الكلمة bag يعني شنطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span>. الكلمة bag يعني شنطة."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:20",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheap</span> <small style=\"opacity:.8\">رخيص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">خروف</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chop</span> <small style=\"opacity:.8\">يقطع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span>. الكلمة sheep يعني خروف، مش cheap اللي معناها رخيص.",
-     "صح. الكلمة sheep يعني خروف، مش cheap اللي معناها رخيص.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span>. الكلمة sheep يعني خروف، مش cheap اللي معناها رخيص.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span>. الكلمة sheep يعني خروف، مش cheap اللي معناها رخيص."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:21",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span> <small style=\"opacity:.8\">هو مدرس كويس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The ship is in the sun.</span> <small style=\"opacity:.8\">السفينة في الشمس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span> <small style=\"opacity:.8\">متشكر جدا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I think it is a fish.</span> <small style=\"opacity:.8\">أنا شايف إنها سمكة</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The ship is in the sun.</span>. The ship is in the sun. يعني السفينة في الشمس.",
-     "صح. The ship is in the sun. يعني السفينة في الشمس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The ship is in the sun.</span>. The ship is in the sun. يعني السفينة في الشمس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The ship is in the sun.</span>. The ship is in the sun. يعني السفينة في الشمس."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">The ship is in the sun.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
-   },
-   {
-    "id": "c1-final-exam:22",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">O</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">K</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">N</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">S</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. octopus بتبدأ بالحرف O.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">O</span>. octopus بتبدأ بالحرف O.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">O</span>. octopus بتبدأ بالحرف O.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">O</span>. octopus بتبدأ بالحرف O."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">O</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
-   },
-   {
-    "id": "c1-final-exam:23",
-    "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lid</span> <small style=\"opacity:.8\">غطا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">box</span> <small style=\"opacity:.8\">صندوق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> <small style=\"opacity:.8\">كاب</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> <small style=\"opacity:.8\">شفة</small>"
     ],
     "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">box</span>. الكلمة box يعني صندوق.",
-     "صح. الكلمة box يعني صندوق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">box</span>. الكلمة box يعني صندوق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">box</span>. الكلمة box يعني صندوق."
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat.",
+     "صح. «قطة» بالإنجليزي cat.",
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat.",
+     "غلط. الصح هو cat. «قطة» بالإنجليزي cat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">box</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«قطة» بالإنجليزي cat"
+   },
+   {
+    "id": "c1-final-exam:6",
+    "c": "sounds",
+    "l": "c1-u7-l4",
+    "lt": "أزواج الأصوات: t و d t vs d",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"صعب\" in English?</div><div class=\"ar-sub\">إزاي تقول «صعب» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">كان عنده</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heart</span> <small style=\"opacity:.8\">صعب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">طنينة</small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو heart. «صعب» بالإنجليزي heart.",
+     "غلط. الصح هو heart. «صعب» بالإنجليزي heart.",
+     "صح. «صعب» بالإنجليزي heart.",
+     "غلط. الصح هو heart. «صعب» بالإنجليزي heart."
+    ],
+    "why": "«صعب» بالإنجليزي heart"
+   },
+   {
+    "id": "c1-final-exam:7",
+    "c": "sounds",
+    "l": "c1-u4-l4",
+    "lt": "حرف e الصامت Silent e",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"طيارة ورق\" in English?</div><div class=\"ar-sub\">إزاي تقول «طيارة ورق» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> <small style=\"opacity:.8\">طيارة ورق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">not</span> <small style=\"opacity:.8\">ملحوظة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span> <small style=\"opacity:.8\">جزمة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">grass</span> <small style=\"opacity:.8\">نجيلة</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «طيارة ورق» بالإنجليزي kit.",
+     "غلط. الصح هو kit. «طيارة ورق» بالإنجليزي kit.",
+     "غلط. الصح هو kit. «طيارة ورق» بالإنجليزي kit.",
+     "غلط. الصح هو kit. «طيارة ورق» بالإنجليزي kit."
+    ],
+    "why": "«طيارة ورق» بالإنجليزي kit"
+   },
+   {
+    "id": "c1-final-exam:8",
+    "c": "sounds",
+    "l": "c1-u3-l2",
+    "lt": "أصوات صعبة: f و v Hard sounds: f vs v",
+    "q": "<div style=\"text-align:center\"><img src=\"img/ferry.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heat</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">west</span> <small style=\"opacity:.8\"></small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> معناها ",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> معناها "
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> معناها "
+   },
+   {
+    "id": "c1-final-exam:9",
+    "c": "sounds",
+    "l": "c1-u6-l3",
+    "lt": "حدوتتين صغيرتين Two small stories",
+    "q": "<div style=\"text-align:center\"><img src=\"img/goat.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shop</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">goat</span> <small style=\"opacity:.8\">عنزة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">west</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">park</span> <small style=\"opacity:.8\"></small>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">goat</span> معناها عنزة",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">goat</span> معناها عنزة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">goat</span> معناها عنزة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">goat</span> معناها عنزة"
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">goat</span> معناها عنزة"
+   },
+   {
+    "id": "c1-final-exam:10",
+    "c": "sounds",
+    "l": "c1-u1-l7",
+    "lt": "الحروف P–R Letters P-R",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف P؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find P</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span> <small style=\"opacity:.8\">بنت</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span> <small style=\"opacity:.8\">تفاحة</small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span>. كلمة pen بتبدأ بصوت الحرف P.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span>. كلمة pen بتبدأ بصوت الحرف P.",
+     "صح. كلمة pen بتبدأ بصوت الحرف P.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span>. كلمة pen بتبدأ بصوت الحرف P."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span>"
+   },
+   {
+    "id": "c1-final-exam:11",
+    "c": "sounds",
+    "l": "c1-u3-l4",
+    "lt": "أصوات صعبة: ng Hard sounds: ng sound",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"sing\" mean?</div><div class=\"ar-sub\">«sing» يعني إيه؟</div>",
+    "o": [
+     "حوض",
+     "يكسب",
+     "منظر",
+     "ذنب"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو ذنب. «sing» يعني ذنب.",
+     "غلط. الصح هو ذنب. «sing» يعني ذنب.",
+     "غلط. الصح هو ذنب. «sing» يعني ذنب.",
+     "صح. «sing» يعني ذنب."
+    ],
+    "why": "«sing» يعني ذنب"
+   },
+   {
+    "id": "c1-final-exam:12",
+    "c": "sounds",
+    "l": "c1-u1-l5",
+    "lt": "الحروف J–L Letters J-L",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"key\" mean?</div><div class=\"ar-sub\">«key» يعني إيه؟</div>",
+    "o": [
+     "عصير",
+     "تفاحة",
+     "كتاب",
+     "مفتاح"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو مفتاح. «key» يعني مفتاح.",
+     "غلط. الصح هو مفتاح. «key» يعني مفتاح.",
+     "غلط. الصح هو مفتاح. «key» يعني مفتاح.",
+     "صح. «key» يعني مفتاح."
+    ],
+    "why": "«key» يعني مفتاح"
+   },
+   {
+    "id": "c1-final-exam:13",
+    "c": "sounds",
+    "l": "c1-u3-l3",
+    "lt": "أصوات صعبة: th Hard sounds: th sounds",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"مضرب (بيسبول)\" in English?</div><div class=\"ar-sub\">إزاي تقول «مضرب (بيسبول)» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span> <small style=\"opacity:.8\">يمشي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">they</span> <small style=\"opacity:.8\">يوم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bath</span> <small style=\"opacity:.8\">مضرب (بيسبول)</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">علبة صفيح</small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو bath. «مضرب (بيسبول)» بالإنجليزي bath.",
+     "غلط. الصح هو bath. «مضرب (بيسبول)» بالإنجليزي bath.",
+     "صح. «مضرب (بيسبول)» بالإنجليزي bath.",
+     "غلط. الصح هو bath. «مضرب (بيسبول)» بالإنجليزي bath."
+    ],
+    "why": "«مضرب (بيسبول)» بالإنجليزي bath"
+   },
+   {
+    "id": "c1-final-exam:14",
+    "c": "sounds",
+    "l": "c1-u2-l5",
+    "lt": "الصوت القصير u Short u",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"حشرة\" in English?</div><div class=\"ar-sub\">إزاي تقول «حشرة» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">قبعة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bug</span> <small style=\"opacity:.8\">حشرة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">map</span> <small style=\"opacity:.8\">خريطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span> <small style=\"opacity:.8\">يقعد</small>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو bug. «حشرة» بالإنجليزي bug.",
+     "صح. «حشرة» بالإنجليزي bug.",
+     "غلط. الصح هو bug. «حشرة» بالإنجليزي bug.",
+     "غلط. الصح هو bug. «حشرة» بالإنجليزي bug."
+    ],
+    "why": "«حشرة» بالإنجليزي bug"
+   },
+   {
+    "id": "c1-final-exam:15",
+    "c": "sounds",
+    "l": "c1-u4-l3",
+    "lt": "أصوات متجمعة (st, bl, tr...) Blends",
+    "q": "<div style=\"text-align:center\"><img src=\"img/black.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span> <small style=\"opacity:.8\">ركبة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\"></small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> معناها أسود",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> معناها أسود",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> معناها أسود",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> معناها أسود"
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> معناها أسود"
+   },
+   {
+    "id": "c1-final-exam:16",
+    "c": "sounds",
+    "l": "c1-u7-l5",
+    "lt": "أزواج الأصوات: k و g k vs g",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"lock\" mean?</div><div class=\"ar-sub\">«lock» يعني إيه؟</div>",
+    "o": [
+     "جذع شجرة",
+     "طنينة",
+     "يركب",
+     "دكتور بيطري"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «lock» يعني جذع شجرة.",
+     "غلط. الصح هو جذع شجرة. «lock» يعني جذع شجرة.",
+     "غلط. الصح هو جذع شجرة. «lock» يعني جذع شجرة.",
+     "غلط. الصح هو جذع شجرة. «lock» يعني جذع شجرة."
+    ],
+    "why": "«lock» يعني جذع شجرة"
+   },
+   {
+    "id": "c1-final-exam:17",
+    "c": "sounds",
+    "l": "c1-u4-l2",
+    "lt": "ck و ph و wh و kn ck, ph, wh, kn",
+    "q": "<div style=\"text-align:center\"><img src=\"img/clock.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> <small style=\"opacity:.8\">ساعة حيطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">grass</span> <small style=\"opacity:.8\">نجيلة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span> <small style=\"opacity:.8\">ياكل</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> معناها ساعة حيطة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> معناها ساعة حيطة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> معناها ساعة حيطة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> معناها ساعة حيطة"
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> معناها ساعة حيطة"
+   },
+   {
+    "id": "c1-final-exam:18",
+    "c": "sounds",
+    "l": "c1-u3-l3",
+    "lt": "أصوات صعبة: th Hard sounds: th sounds",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"bath\" mean?</div><div class=\"ar-sub\">«bath» يعني إيه؟</div>",
+    "o": [
+     "علبة صفيح",
+     "يمشي",
+     "مضرب (بيسبول)",
+     "يوم"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو مضرب (بيسبول). «bath» يعني مضرب (بيسبول).",
+     "غلط. الصح هو مضرب (بيسبول). «bath» يعني مضرب (بيسبول).",
+     "صح. «bath» يعني مضرب (بيسبول).",
+     "غلط. الصح هو مضرب (بيسبول). «bath» يعني مضرب (بيسبول)."
+    ],
+    "why": "«bath» يعني مضرب (بيسبول)"
+   },
+   {
+    "id": "c1-final-exam:19",
+    "c": "sounds",
+    "l": "c1-u9-l2",
+    "lt": "الماضي: ed في الآخر Past -ed",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"مشى\" in English?</div><div class=\"ar-sub\">إزاي تقول «مشى» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">walked</span> <small style=\"opacity:.8\">مشى</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bank</span> <small style=\"opacity:.8\">بنك</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dogs</span> <small style=\"opacity:.8\">كلاب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span> <small style=\"opacity:.8\">أتوبيسات</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «مشى» بالإنجليزي walked.",
+     "غلط. الصح هو walked. «مشى» بالإنجليزي walked.",
+     "غلط. الصح هو walked. «مشى» بالإنجليزي walked.",
+     "غلط. الصح هو walked. «مشى» بالإنجليزي walked."
+    ],
+    "why": "«مشى» بالإنجليزي walked"
+   },
+   {
+    "id": "c1-final-exam:20",
+    "c": "sounds",
+    "l": "c1-u3-l5",
+    "lt": "أصوات صعبة: i و ee Hard sounds: short i vs long ee",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يضرب\" in English?</div><div class=\"ar-sub\">إزاي تقول «يضرب» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">west</span> <small style=\"opacity:.8\">صديري</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">خروف</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يضرب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">نور</small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو bit. «يضرب» بالإنجليزي bit.",
+     "غلط. الصح هو bit. «يضرب» بالإنجليزي bit.",
+     "صح. «يضرب» بالإنجليزي bit.",
+     "غلط. الصح هو bit. «يضرب» بالإنجليزي bit."
+    ],
+    "why": "«يضرب» بالإنجليزي bit"
+   },
+   {
+    "id": "c1-final-exam:21",
+    "c": "sounds",
+    "l": "c1-u1-l2",
+    "lt": "الحروف A–C Letters A-C",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف B؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find B</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span> <small style=\"opacity:.8\">كتاب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">octopus</span> <small style=\"opacity:.8\">أخطبوط</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. كلمة book بتبدأ بصوت الحرف B.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>. كلمة book بتبدأ بصوت الحرف B.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>. كلمة book بتبدأ بصوت الحرف B.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>. كلمة book بتبدأ بصوت الحرف B."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span>"
+   },
+   {
+    "id": "c1-final-exam:22",
+    "c": "sounds",
+    "l": "c1-u6-l3",
+    "lt": "حدوتتين صغيرتين Two small stories",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"Sam has\" mean?</div><div class=\"ar-sub\">«Sam has» يعني إيه؟</div>",
+    "o": [
+     "عنزة",
+     "سام عنده",
+     "في الشمس",
+     "القطة"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو سام عنده. «Sam has» يعني سام عنده.",
+     "صح. «Sam has» يعني سام عنده.",
+     "غلط. الصح هو سام عنده. «Sam has» يعني سام عنده.",
+     "غلط. الصح هو سام عنده. «Sam has» يعني سام عنده."
+    ],
+    "why": "«Sam has» يعني سام عنده"
+   },
+   {
+    "id": "c1-final-exam:23",
+    "c": "sounds",
+    "l": "c1-u1-l2",
+    "lt": "الحروف A–C Letters A-C",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"cat\" mean?</div><div class=\"ar-sub\">«cat» يعني إيه؟</div>",
+    "o": [
+     "مياه",
+     "أخطبوط",
+     "مفتاح",
+     "قطة"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو قطة. «cat» يعني قطة.",
+     "غلط. الصح هو قطة. «cat» يعني قطة.",
+     "غلط. الصح هو قطة. «cat» يعني قطة.",
+     "صح. «cat» يعني قطة."
+    ],
+    "why": "«cat» يعني قطة"
    },
    {
     "id": "c1-final-exam:24",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
+    "l": "c1-u9-l4",
+    "lt": "حروف ساكتة Silent letters",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ركبة\" in English?</div><div class=\"ar-sub\">إزاي تقول «ركبة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">C</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">L</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">V</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cleaned</span> <small style=\"opacity:.8\">نضّف</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span> <small style=\"opacity:.8\">أتوبيسات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span> <small style=\"opacity:.8\">ركبة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tank</span> <small style=\"opacity:.8\">خزان</small>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. ink بتبدأ بالحرف I.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>. ink بتبدأ بالحرف I.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>. ink بتبدأ بالحرف I.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>. ink بتبدأ بالحرف I."
+     "غلط. الصح هو knee. «ركبة» بالإنجليزي knee.",
+     "غلط. الصح هو knee. «ركبة» بالإنجليزي knee.",
+     "صح. «ركبة» بالإنجليزي knee.",
+     "غلط. الصح هو knee. «ركبة» بالإنجليزي knee."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
+    "why": "«ركبة» بالإنجليزي knee"
    },
    {
     "id": "c1-final-exam:25",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
+    "l": "c1-u5-l1",
+    "lt": "المقاطع Syllables",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"elephant\" mean?</div><div class=\"ar-sub\">«elephant» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">X</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">B</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">S</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Q</span>"
+     "ترابيزة",
+     "فيل",
+     "طماطم",
+     "فندق"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">S</span>. sun بتبدأ بالحرف S.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">S</span>. sun بتبدأ بالحرف S.",
-     "صح. sun بتبدأ بالحرف S.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">S</span>. sun بتبدأ بالحرف S."
+     "غلط. الصح هو فيل. «elephant» يعني فيل.",
+     "صح. «elephant» يعني فيل.",
+     "غلط. الصح هو فيل. «elephant» يعني فيل.",
+     "غلط. الصح هو فيل. «elephant» يعني فيل."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">S</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
+    "why": "«elephant» يعني فيل"
    },
    {
     "id": "c1-final-exam:26",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u8-l3",
+    "lt": "الصوت الطويل i Long i",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"kite\" mean?</div><div class=\"ar-sub\">«kite» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">plane</span> <small style=\"opacity:.8\">طيارة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>"
+     "خروف",
+     "عصير",
+     "قطار",
+     "طيارة ورق"
     ],
-    "a": 1,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span>. الكلمة black يعني أسود.",
-     "صح. الكلمة black يعني أسود.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span>. الكلمة black يعني أسود.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">black</span>. الكلمة black يعني أسود."
+     "غلط. الصح هو طيارة ورق. «kite» يعني طيارة ورق.",
+     "غلط. الصح هو طيارة ورق. «kite» يعني طيارة ورق.",
+     "غلط. الصح هو طيارة ورق. «kite» يعني طيارة ورق.",
+     "صح. «kite» يعني طيارة ورق."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«kite» يعني طيارة ورق"
    },
    {
     "id": "c1-final-exam:27",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u1-l6",
+    "lt": "الحروف M–O Letters M-O",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"octopus\" mean?</div><div class=\"ar-sub\">«octopus» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">map</span> <small style=\"opacity:.8\">خريطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> <small style=\"opacity:.8\">شنطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span> <small style=\"opacity:.8\">مج</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">six</span> <small style=\"opacity:.8\">ستة</small>"
+     "أخطبوط",
+     "مطر",
+     "عصير",
+     "حبر"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">six</span>. الكلمة six يعني ستة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">six</span>. الكلمة six يعني ستة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">six</span>. الكلمة six يعني ستة.",
-     "صح. الكلمة six يعني ستة."
+     "صح. «octopus» يعني أخطبوط.",
+     "غلط. الصح هو أخطبوط. «octopus» يعني أخطبوط.",
+     "غلط. الصح هو أخطبوط. «octopus» يعني أخطبوط.",
+     "غلط. الصح هو أخطبوط. «octopus» يعني أخطبوط."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">six</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«octopus» يعني أخطبوط"
    },
    {
     "id": "c1-final-exam:28",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u5-l4",
+    "lt": "توصيل الكلام Linking words",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"اقفله\" in English?</div><div class=\"ar-sub\">إزاي تقول «اقفله» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> <small style=\"opacity:.8\">طيارة ورق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">قطعة صغيرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">not</span> <small style=\"opacity:.8\">مش</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span> <small style=\"opacity:.8\">يعض</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tomato</span> <small style=\"opacity:.8\">طماطم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span> <small style=\"opacity:.8\">اقفله</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">again</span> <small style=\"opacity:.8\">تاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hotel</span> <small style=\"opacity:.8\">فندق</small>"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span>. bite يعني يعض.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span>. bite يعني يعض.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span>. bite يعني يعض.",
-     "صح. bite يعني يعض."
+     "غلط. الصح هو turn it off. «اقفله» بالإنجليزي turn it off.",
+     "صح. «اقفله» بالإنجليزي turn it off.",
+     "غلط. الصح هو turn it off. «اقفله» بالإنجليزي turn it off.",
+     "غلط. الصح هو turn it off. «اقفله» بالإنجليزي turn it off."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«اقفله» بالإنجليزي turn it off"
    },
    {
     "id": "c1-final-exam:29",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u8-l5",
+    "lt": "الصوت الطويل u Long u",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"computer\" mean?</div><div class=\"ar-sub\">«computer» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">رفيع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sing</span> <small style=\"opacity:.8\">يغني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">win</span> <small style=\"opacity:.8\">يكسب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wing</span> <small style=\"opacity:.8\">جناح</small>"
+     "مكعب",
+     "كمبيوتر",
+     "أبيض",
+     "شريط لاصق"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">wing</span>. الكلمة wing يعني جناح، مش win اللي معناها يكسب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">wing</span>. الكلمة wing يعني جناح، مش win اللي معناها يكسب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">wing</span>. الكلمة wing يعني جناح، مش win اللي معناها يكسب.",
-     "صح. الكلمة wing يعني جناح، مش win اللي معناها يكسب."
+     "غلط. الصح هو كمبيوتر. «computer» يعني كمبيوتر.",
+     "صح. «computer» يعني كمبيوتر.",
+     "غلط. الصح هو كمبيوتر. «computer» يعني كمبيوتر.",
+     "غلط. الصح هو كمبيوتر. «computer» يعني كمبيوتر."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">wing</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«computer» يعني كمبيوتر"
    },
    {
     "id": "c1-final-exam:30",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u10-l4",
+    "lt": "thirteen ولا thirty؟ -teen vs -ty",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"خمسين\" in English?</div><div class=\"ar-sub\">إزاي تقول «خمسين» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">save</span> <small style=\"opacity:.8\">يوفر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">safe</span> <small style=\"opacity:.8\">آمن</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">very</span> <small style=\"opacity:.8\">جدا</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thirteen</span> <small style=\"opacity:.8\">تلتاشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Three green trees.</span> <small style=\"opacity:.8\">تلات شجر خضر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">WA ter</span> <small style=\"opacity:.8\">مية</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fifty</span> <small style=\"opacity:.8\">خمسين</small>"
     ],
-    "a": 1,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">safe</span>. الكلمة safe يعني آمن، مش save اللي معناها يوفر.",
-     "صح. الكلمة safe يعني آمن، مش save اللي معناها يوفر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">safe</span>. الكلمة safe يعني آمن، مش save اللي معناها يوفر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">safe</span>. الكلمة safe يعني آمن، مش save اللي معناها يوفر."
+     "غلط. الصح هو fifty. «خمسين» بالإنجليزي fifty.",
+     "غلط. الصح هو fifty. «خمسين» بالإنجليزي fifty.",
+     "غلط. الصح هو fifty. «خمسين» بالإنجليزي fifty.",
+     "صح. «خمسين» بالإنجليزي fifty."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">safe</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«خمسين» بالإنجليزي fifty"
    },
    {
     "id": "c1-final-exam:31",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
+    "l": "c1-u5-l2",
+    "lt": "النبر Stress",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"again\" mean?</div><div class=\"ar-sub\">«again» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>"
+     "شيله",
+     "تاني",
+     "شباك",
+     "دكتور"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. window فيها مقطعين: win-dow.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. window فيها مقطعين: win-dow.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. window فيها مقطعين: win-dow.",
-     "صح. window فيها مقطعين: win-dow."
+     "غلط. الصح هو تاني. «again» يعني تاني.",
+     "صح. «again» يعني تاني.",
+     "غلط. الصح هو تاني. «again» يعني تاني.",
+     "غلط. الصح هو تاني. «again» يعني تاني."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
+    "why": "«again» يعني تاني"
    },
    {
     "id": "c1-final-exam:32",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
+    "l": "c1-u9-l3",
+    "lt": "صوتين ورا بعض في الآخر Final blends",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"tank\" mean?</div><div class=\"ar-sub\">«tank» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">C</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">N</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">T</span>"
+     "ساقع",
+     "خروف صغير",
+     "إيد",
+     "خزان"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. apple بتبدأ بالحرف A.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">A</span>. apple بتبدأ بالحرف A.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">A</span>. apple بتبدأ بالحرف A.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">A</span>. apple بتبدأ بالحرف A."
+     "غلط. الصح هو خزان. «tank» يعني خزان.",
+     "غلط. الصح هو خزان. «tank» يعني خزان.",
+     "غلط. الصح هو خزان. «tank» يعني خزان.",
+     "صح. «tank» يعني خزان."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">A</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>"
+    "why": "«tank» يعني خزان"
    },
    {
     "id": "c1-final-exam:33",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u5-l1",
+    "lt": "المقاطع Syllables",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"sun\" mean?</div><div class=\"ar-sub\">«sun» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">يمين</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hair</span> <small style=\"opacity:.8\">شعر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">air</span> <small style=\"opacity:.8\">هوا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">vest</span> <small style=\"opacity:.8\">صديري</small>"
+     "أنا كويس",
+     "تاني",
+     "شمس",
+     "ترابيزة"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">air</span>. الكلمة air يعني هوا، مش hair اللي معناها شعر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">air</span>. الكلمة air يعني هوا، مش hair اللي معناها شعر.",
-     "صح. الكلمة air يعني هوا، مش hair اللي معناها شعر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">air</span>. الكلمة air يعني هوا، مش hair اللي معناها شعر."
+     "غلط. الصح هو شمس. «sun» يعني شمس.",
+     "غلط. الصح هو شمس. «sun» يعني شمس.",
+     "صح. «sun» يعني شمس.",
+     "غلط. الصح هو شمس. «sun» يعني شمس."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">air</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«sun» يعني شمس"
    },
    {
     "id": "c1-final-exam:34",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>",
+    "l": "c1-u7-l2",
+    "lt": "أزواج الأصوات: f و v f vs v",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"boat\" mean?</div><div class=\"ar-sub\">«boat» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">and</span> <small style=\"opacity:.8\">و</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">to</span> <small style=\"opacity:.8\">لـ / إلى</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">on</span> <small style=\"opacity:.8\">على</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span> <small style=\"opacity:.8\">بتاعي</small>"
+     "يخسر",
+     "جدا",
+     "يصوّت",
+     "كان عنده"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">to</span>. to يعني لـ / إلى.",
-     "صح. to يعني لـ / إلى.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">to</span>. to يعني لـ / إلى.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">to</span>. to يعني لـ / إلى."
+     "غلط. الصح هو يصوّت. «boat» يعني يصوّت.",
+     "غلط. الصح هو يصوّت. «boat» يعني يصوّت.",
+     "صح. «boat» يعني يصوّت.",
+     "غلط. الصح هو يصوّت. «boat» يعني يصوّت."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">to</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت إيه؟</div>"
+    "why": "«boat» يعني يصوّت"
    },
    {
     "id": "c1-final-exam:35",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c1-u3-l3",
+    "lt": "أصوات صعبة: th Hard sounds: th sounds",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"three\" mean?</div><div class=\"ar-sub\">«three» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The cat is on the bed.</span> <small style=\"opacity:.8\">القطة على السرير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">This is my pen.</span> <small style=\"opacity:.8\">ده قلمي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The dog is big.</span> <small style=\"opacity:.8\">الكلب كبير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The dog is in the box.</span> <small style=\"opacity:.8\">الكلب في الصندوق</small>"
+     "عرين",
+     "يوفر",
+     "يمشي",
+     "مجاني"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. The cat is on the bed. يعني القطة على السرير.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The cat is on the bed.</span>. The cat is on the bed. يعني القطة على السرير.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The cat is on the bed.</span>. The cat is on the bed. يعني القطة على السرير.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The cat is on the bed.</span>. The cat is on the bed. يعني القطة على السرير."
+     "غلط. الصح هو مجاني. «three» يعني مجاني.",
+     "غلط. الصح هو مجاني. «three» يعني مجاني.",
+     "غلط. الصح هو مجاني. «three» يعني مجاني.",
+     "صح. «three» يعني مجاني."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">The cat is on the bed.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«three» يعني مجاني"
    },
    {
     "id": "c1-final-exam:36",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>",
+    "l": "c1-u9-l1",
+    "lt": "الجمع: s و es في الآخر Plural -s/-es",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قطط\" in English?</div><div class=\"ar-sub\">إزاي تقول «قطط» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ab-OUT</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A-bout</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">climb</span> <small style=\"opacity:.8\">يتسلّق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dogs</span> <small style=\"opacity:.8\">كلاب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cats</span> <small style=\"opacity:.8\">قطط</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">milk</span> <small style=\"opacity:.8\">لبن</small>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. النبر في a-BOUT.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT."
+     "غلط. الصح هو cats. «قطط» بالإنجليزي cats.",
+     "غلط. الصح هو cats. «قطط» بالإنجليزي cats.",
+     "صح. «قطط» بالإنجليزي cats.",
+     "غلط. الصح هو cats. «قطط» بالإنجليزي cats."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
+    "why": "«قطط» بالإنجليزي cats"
    },
    {
     "id": "c1-final-exam:37",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l4",
+    "lt": "الصوت القصير o Short o",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"mop\" mean?</div><div class=\"ar-sub\">«mop» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span> <small style=\"opacity:.8\">مج</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span> <small style=\"opacity:.8\">سخن</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lid</span> <small style=\"opacity:.8\">غطا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">nut</span> <small style=\"opacity:.8\">حبة مكسرات</small>"
+     "ممسحة",
+     "خريطة",
+     "مج",
+     "أحمر"
     ],
     "a": 0,
     "ex": [
-     "صح. الكلمة mug يعني مج.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span>. الكلمة mug يعني مج.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span>. الكلمة mug يعني مج.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span>. الكلمة mug يعني مج."
+     "صح. «mop» يعني ممسحة.",
+     "غلط. الصح هو ممسحة. «mop» يعني ممسحة.",
+     "غلط. الصح هو ممسحة. «mop» يعني ممسحة.",
+     "غلط. الصح هو ممسحة. «mop» يعني ممسحة."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«mop» يعني ممسحة"
    },
    {
     "id": "c1-final-exam:38",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u4-l5",
+    "lt": "حرفين صوتيين مع بعض Vowel teams",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"بالطو / جاكيت\" in English?</div><div class=\"ar-sub\">إزاي تقول «بالطو / جاكيت» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tank</span> <small style=\"opacity:.8\">خزان</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thank</span> <small style=\"opacity:.8\">يشكر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\">مضرب (بيسبول)</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">رفيع</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tap</span> <small style=\"opacity:.8\">شريط لاصق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span> <small style=\"opacity:.8\">جزمة</small>"
     ],
     "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">thank</span>. الكلمة thank يعني يشكر، مش tank اللي معناها خزان.",
-     "صح. الكلمة thank يعني يشكر، مش tank اللي معناها خزان.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">thank</span>. الكلمة thank يعني يشكر، مش tank اللي معناها خزان.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">thank</span>. الكلمة thank يعني يشكر، مش tank اللي معناها خزان."
+     "غلط. الصح هو coat. «بالطو / جاكيت» بالإنجليزي coat.",
+     "صح. «بالطو / جاكيت» بالإنجليزي coat.",
+     "غلط. الصح هو coat. «بالطو / جاكيت» بالإنجليزي coat.",
+     "غلط. الصح هو coat. «بالطو / جاكيت» بالإنجليزي coat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">thank</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«بالطو / جاكيت» بالإنجليزي coat"
    },
    {
     "id": "c1-final-exam:39",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
+    "l": "c1-u9-l4",
+    "lt": "حروف ساكتة Silent letters",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"hour\" mean?</div><div class=\"ar-sub\">«hour» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">win-DOW</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+     "كان عايز",
+     "إيد",
+     "ساعة (وقت)",
+     "يكتب"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span>. النبر على المقطع الأول: WIN-dow.",
-     "صح. النبر على المقطع الأول: WIN-dow.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow."
+     "غلط. الصح هو ساعة (وقت). «hour» يعني ساعة (وقت).",
+     "غلط. الصح هو ساعة (وقت). «hour» يعني ساعة (وقت).",
+     "صح. «hour» يعني ساعة (وقت).",
+     "غلط. الصح هو ساعة (وقت). «hour» يعني ساعة (وقت)."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
+    "why": "«hour» يعني ساعة (وقت)"
    },
    {
     "id": "c1-final-exam:40",
     "c": "sounds",
-    "l": "c1-final-exam",
-    "lt": "الامتحان النهائي: النطق",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c1-u2-l3",
+    "lt": "الصوت القصير i Short i",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"شفة\" in English?</div><div class=\"ar-sub\">إزاي تقول «شفة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span> <small style=\"opacity:.8\">ركبة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">photo</span> <small style=\"opacity:.8\">صورة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> <small style=\"opacity:.8\">ساعة حيطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mug</span> <small style=\"opacity:.8\">مج</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leg</span> <small style=\"opacity:.8\">رجل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lip</span> <small style=\"opacity:.8\">شفة</small>"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span>. الكلمة clock يعني ساعة حيطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span>. الكلمة clock يعني ساعة حيطة.",
-     "صح. الكلمة clock يعني ساعة حيطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span>. الكلمة clock يعني ساعة حيطة."
+     "غلط. الصح هو lip. «شفة» بالإنجليزي lip.",
+     "غلط. الصح هو lip. «شفة» بالإنجليزي lip.",
+     "غلط. الصح هو lip. «شفة» بالإنجليزي lip.",
+     "صح. «شفة» بالإنجليزي lip."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«شفة» بالإنجليزي lip"
    }
   ]
  },
@@ -14908,102 +14818,56 @@ window.EXAMS=[
    {
     "id": "c2-u1-exam:1",
     "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Fill the gap: This is ___ water.</div><div class=\"ar-sub\">كمل الفراغ</div>",
+    "l": "c2-u1-l1",
+    "lt": "البيت The house",
+    "q": "<div style=\"text-align:center\"><img src=\"img/window.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lamp</span> <small style=\"opacity:.8\">لمبة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> <small style=\"opacity:.8\">شباك</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span> <small style=\"opacity:.8\">ساعة إيد</small>"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>. water مش بتتعد، فمفيش a ولا an.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>. water مش بتتعد، فمفيش a ولا an.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>. water مش بتتعد، فمفيش a ولا an.",
-     "صح. water مش بتتعد، فمفيش a ولا an."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> معناها شباك",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> معناها شباك",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> معناها شباك",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> معناها شباك"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Fill the gap: This is ___ water.</div><div class=\"ar-sub\">كمل الفراغ</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> معناها شباك"
    },
    {
     "id": "c2-u1-exam:2",
     "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u1-l1",
+    "lt": "البيت The house",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة معناها \"باب\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which word means \"باب\"?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">rice</span> <small style=\"opacity:.8\">رز</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">milk</span> <small style=\"opacity:.8\">لبن</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span> <small style=\"opacity:.8\">شاي</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">house</span> <small style=\"opacity:.8\">بيت</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lamp</span> <small style=\"opacity:.8\">لمبة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">door</span> <small style=\"opacity:.8\">باب</small>"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. rice يعني رز.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">rice</span>. rice يعني رز.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">rice</span>. rice يعني رز.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">rice</span>. rice يعني رز."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">door</span>. باب بالإنجليزي door.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">door</span>. باب بالإنجليزي door.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">door</span>. باب بالإنجليزي door.",
+     "صح. باب بالإنجليزي door."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">rice</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">door</span>"
    },
    {
     "id": "c2-u1-exam:3",
     "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">house</span> <small style=\"opacity:.8\">بيت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">door</span> <small style=\"opacity:.8\">باب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> <small style=\"opacity:.8\">سرير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lamp</span> <small style=\"opacity:.8\">لمبة</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">lamp</span>. lamp يعني لمبة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">lamp</span>. lamp يعني لمبة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">lamp</span>. lamp يعني لمبة.",
-     "صح. lamp يعني لمبة."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">lamp</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
-   },
-   {
-    "id": "c2-u1-exam:4",
-    "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lamp</span> <small style=\"opacity:.8\">لمبة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">house</span> <small style=\"opacity:.8\">بيت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">door</span> <small style=\"opacity:.8\">باب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span>. chair يعني كرسي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span>. chair يعني كرسي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span>. chair يعني كرسي.",
-     "صح. chair يعني كرسي."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
-   },
-   {
-    "id": "c2-u1-exam:5",
-    "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Fill the gap: This is ___ apple.</div><div class=\"ar-sub\">كمل الفراغ</div>",
+    "l": "c2-u1-l4",
+    "lt": "ده... (This is) This is a...",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">كمل الفراغ</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Fill the gap: This is ___ apple.</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>"
     ],
     "a": 0,
     "ex": [
@@ -15012,15 +14876,77 @@ window.EXAMS=[
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>. apple بتبدأ بصوت a، فنقول an apple.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>. apple بتبدأ بصوت a، فنقول an apple."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Fill the gap: This is ___ apple.</div><div class=\"ar-sub\">كمل الفراغ</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>"
+   },
+   {
+    "id": "c2-u1-exam:4",
+    "c": "basics",
+    "l": "c2-u1-l1",
+    "lt": "البيت The house",
+    "q": "<div style=\"text-align:center\"><img src=\"img/bed.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> <small style=\"opacity:.8\">سرير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">rice</span> <small style=\"opacity:.8\">رز</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span> <small style=\"opacity:.8\">ساعة إيد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">house</span> <small style=\"opacity:.8\">بيت</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> معناها سرير",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> معناها سرير",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> معناها سرير",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> معناها سرير"
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> معناها سرير"
+   },
+   {
+    "id": "c2-u1-exam:5",
+    "c": "basics",
+    "l": "c2-u1-l2",
+    "lt": "حاجات في إيدك Things in your hand",
+    "q": "<div style=\"text-align:center\"><img src=\"img/cup.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">key</span> <small style=\"opacity:.8\">مفتاح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span> <small style=\"opacity:.8\">تفاحة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> <small style=\"opacity:.8\">كوباية</small>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> معناها كوباية",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> معناها كوباية",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> معناها كوباية",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> معناها كوباية"
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> معناها كوباية"
    },
    {
     "id": "c2-u1-exam:6",
     "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"إزازة\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"إزازة\"؟</div>",
+    "l": "c2-u1-l4",
+    "lt": "ده... (This is) This is a...",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">كمل الفراغ</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Fill the gap: This is ___ water.</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>. water مش بتتعد، فمفيش a ولا an.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>. water مش بتتعد، فمفيش a ولا an.",
+     "صح. water مش بتتعد، فمفيش a ولا an.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>. water مش بتتعد، فمفيش a ولا an."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">(nothing)</span>"
+   },
+   {
+    "id": "c2-u1-exam:7",
+    "c": "basics",
+    "l": "c2-u1-l2",
+    "lt": "حاجات في إيدك Things in your hand",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة معناها \"إزازة\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which word means \"إزازة\"?</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span> <small style=\"opacity:.8\">ساعة إيد</small>",
@@ -15034,140 +14960,112 @@ window.EXAMS=[
      "صح. إزازة بالإنجليزي bottle.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">bottle</span>. إزازة بالإنجليزي bottle."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bottle</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"إزازة\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"إزازة\"؟</div>"
-   },
-   {
-    "id": "c2-u1-exam:7",
-    "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span> <small style=\"opacity:.8\">بيضة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">milk</span> <small style=\"opacity:.8\">لبن</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span> <small style=\"opacity:.8\">شاي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. egg يعني بيضة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span>. egg يعني بيضة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span>. egg يعني بيضة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span>. egg يعني بيضة."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bottle</span>"
    },
    {
     "id": "c2-u1-exam:8",
     "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u1-l5",
+    "lt": "هل ده...؟ نعم / لا Is this a...? Yes / No",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الرد الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">What is this? (picture: a key)</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span> <small style=\"opacity:.8\">ساعة إيد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">plate</span> <small style=\"opacity:.8\">طبق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> <small style=\"opacity:.8\">كوباية</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Is this a key?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a door.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>"
     ],
-    "a": 2,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span>. knife يعني سكينة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span>. knife يعني سكينة.",
-     "صح. knife يعني سكينة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span>. knife يعني سكينة."
+     "صح. What is this? يعني ده إيه؟ فنرد بالاسم: It is a key.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>. What is this? يعني ده إيه؟ فنرد بالاسم: It is a key.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>. What is this? يعني ده إيه؟ فنرد بالاسم: It is a key.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>. What is this? يعني ده إيه؟ فنرد بالاسم: It is a key."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>"
    },
    {
     "id": "c2-u1-exam:9",
     "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Is this a door? (picture: a door)</div><div class=\"ar-sub\">اختار الرد الصح</div>",
+    "l": "c2-u1-l3",
+    "lt": "الأكل والشرب Food and drink",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"بيضة\" in English?</div><div class=\"ar-sub\">إزاي تقول «بيضة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, a door.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">This is a door?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">No, it is not.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span> <small style=\"opacity:.8\">بيضة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> <small style=\"opacity:.8\">شنطة</small>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. السؤال عن الشيء ده بالظبط، فنرد Yes, it is.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. السؤال عن الشيء ده بالظبط، فنرد Yes, it is.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. السؤال عن الشيء ده بالظبط، فنرد Yes, it is.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. السؤال عن الشيء ده بالظبط، فنرد Yes, it is."
+     "غلط. الصح هو egg. «بيضة» بالإنجليزي egg.",
+     "غلط. الصح هو egg. «بيضة» بالإنجليزي egg.",
+     "صح. «بيضة» بالإنجليزي egg.",
+     "غلط. الصح هو egg. «بيضة» بالإنجليزي egg."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Is this a door? (picture: a door)</div><div class=\"ar-sub\">اختار الرد الصح</div>"
+    "why": "«بيضة» بالإنجليزي egg"
    },
    {
     "id": "c2-u1-exam:10",
     "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u1-l3",
+    "lt": "الأكل والشرب Food and drink",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"سمكة\" in English?</div><div class=\"ar-sub\">إزاي تقول «سمكة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> <small style=\"opacity:.8\">سرير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> <small style=\"opacity:.8\">شباك</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">house</span> <small style=\"opacity:.8\">بيت</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bottle</span> <small style=\"opacity:.8\">إزازة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">plate</span> <small style=\"opacity:.8\">طبق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">table</span> <small style=\"opacity:.8\">ترابيزة</small>"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">house</span>. house يعني بيت.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">house</span>. house يعني بيت.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">house</span>. house يعني بيت.",
-     "صح. house يعني بيت."
+     "صح. «سمكة» بالإنجليزي fish.",
+     "غلط. الصح هو fish. «سمكة» بالإنجليزي fish.",
+     "غلط. الصح هو fish. «سمكة» بالإنجليزي fish.",
+     "غلط. الصح هو fish. «سمكة» بالإنجليزي fish."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">house</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "«سمكة» بالإنجليزي fish"
    },
    {
     "id": "c2-u1-exam:11",
     "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u1-l5",
+    "lt": "هل ده...؟ نعم / لا Is this a...? Yes / No",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الرد الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Is this a door? (picture: a door)</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span> <small style=\"opacity:.8\">ساعة إيد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">spoon</span> <small style=\"opacity:.8\">معلقة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">plate</span> <small style=\"opacity:.8\">طبق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">phone</span> <small style=\"opacity:.8\">تليفون / موبايل</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, a door.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">This is a door?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">No, it is not.</span>"
     ],
-    "a": 0,
+    "a": 1,
     "ex": [
-     "صح. watch يعني ساعة إيد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span>. watch يعني ساعة إيد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span>. watch يعني ساعة إيد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span>. watch يعني ساعة إيد."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. السؤال عن الشيء ده بالظبط، فنرد Yes, it is.",
+     "صح. السؤال عن الشيء ده بالظبط، فنرد Yes, it is.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. السؤال عن الشيء ده بالظبط، فنرد Yes, it is.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. السؤال عن الشيء ده بالظبط، فنرد Yes, it is."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>"
    },
    {
     "id": "c2-u1-exam:12",
     "c": "basics",
-    "l": "c2-u1-exam",
-    "lt": "امتحان الوحدة 1",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Is this a bed? (picture: a cup)</div><div class=\"ar-sub\">اختار الرد الصح</div>",
+    "l": "c2-u1-l2",
+    "lt": "حاجات في إيدك Things in your hand",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"شنطة\" in English?</div><div class=\"ar-sub\">إزاي تقول «شنطة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">What is this?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">No, it is not.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a bed.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> <small style=\"opacity:.8\">شنطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">door</span> <small style=\"opacity:.8\">باب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span> <small style=\"opacity:.8\">تفاحة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bottle</span> <small style=\"opacity:.8\">إزازة</small>"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">No, it is not.</span>. الصورة كوباية مش سرير، فنرد No, it is not.",
-     "صح. الصورة كوباية مش سرير، فنرد No, it is not.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">No, it is not.</span>. الصورة كوباية مش سرير، فنرد No, it is not.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">No, it is not.</span>. الصورة كوباية مش سرير، فنرد No, it is not."
+     "صح. «شنطة» بالإنجليزي bag.",
+     "غلط. الصح هو bag. «شنطة» بالإنجليزي bag.",
+     "غلط. الصح هو bag. «شنطة» بالإنجليزي bag.",
+     "غلط. الصح هو bag. «شنطة» بالإنجليزي bag."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">No, it is not.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Is this a bed? (picture: a cup)</div><div class=\"ar-sub\">اختار الرد الصح</div>"
+    "why": "«شنطة» بالإنجليزي bag"
    }
   ]
  },
@@ -15462,190 +15360,56 @@ window.EXAMS=[
    {
     "id": "c2-u3-exam:1",
     "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u3-l1",
+    "lt": "العيلة Family",
+    "q": "<div style=\"text-align:center\"><img src=\"img/mother.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">boy</span> <small style=\"opacity:.8\">ولد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">woman</span> <small style=\"opacity:.8\">ست</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">child</span> <small style=\"opacity:.8\">طفل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">man</span> <small style=\"opacity:.8\">راجل</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">engineer</span> <small style=\"opacity:.8\">مهندس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span> <small style=\"opacity:.8\">ظابط شرطة / رجل شرطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span> <small style=\"opacity:.8\">بنت صغيرة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mother</span> <small style=\"opacity:.8\">أم</small>"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. boy يعني ولد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">boy</span>. boy يعني ولد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">boy</span>. boy يعني ولد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">boy</span>. boy يعني ولد."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">mother</span> معناها أم",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">mother</span> معناها أم",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">mother</span> معناها أم",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">mother</span> معناها أم"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">boy</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">mother</span> معناها أم"
    },
    {
     "id": "c2-u3-exam:2",
     "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u3-l4",
+    "lt": "الجمع Plurals",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الجمع الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Two ___ (child)</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sister</span> <small style=\"opacity:.8\">أخت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">son</span> <small style=\"opacity:.8\">ابن</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">father</span> <small style=\"opacity:.8\">أب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">husband</span> <small style=\"opacity:.8\">جوز</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">childes</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">child</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">childs</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">children</span>"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">father</span>. father يعني أب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">father</span>. father يعني أب.",
-     "صح. father يعني أب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">father</span>. father يعني أب."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">children</span>. جمع child هو children.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">children</span>. جمع child هو children.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">children</span>. جمع child هو children.",
+     "صح. جمع child هو children."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">father</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">children</span>"
    },
    {
     "id": "c2-u3-exam:3",
     "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Two ___ (box)</div><div class=\"ar-sub\">اختار الجمع الصح</div>",
+    "l": "c2-u3-l4",
+    "lt": "الجمع Plurals",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الجمع الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Two ___ (woman)</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">boxs</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">box</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">boxies</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. box بتنتهي بـ x فنزود es.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span>. box بتنتهي بـ x فنزود es.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span>. box بتنتهي بـ x فنزود es.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span>. box بتنتهي بـ x فنزود es."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Two ___ (box)</div><div class=\"ar-sub\">اختار الجمع الصح</div>"
-   },
-   {
-    "id": "c2-u3-exam:4",
-    "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"بنت (ابنة)\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"بنت (ابنة)\"؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sister</span> <small style=\"opacity:.8\">أخت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span> <small style=\"opacity:.8\">بنت (ابنة)</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">husband</span> <small style=\"opacity:.8\">جوز</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">father</span> <small style=\"opacity:.8\">أب</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span>. بنت (ابنة) بالإنجليزي daughter.",
-     "صح. بنت (ابنة) بالإنجليزي daughter.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span>. بنت (ابنة) بالإنجليزي daughter.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span>. بنت (ابنة) بالإنجليزي daughter."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"بنت (ابنة)\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"بنت (ابنة)\"؟</div>"
-   },
-   {
-    "id": "c2-u3-exam:5",
-    "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span> <small style=\"opacity:.8\">ظابط شرطة / رجل شرطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">driver</span> <small style=\"opacity:.8\">سواق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span> <small style=\"opacity:.8\">فلاح</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cook</span> <small style=\"opacity:.8\">طباخ / طباخة</small>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span>. farmer يعني فلاح.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span>. farmer يعني فلاح.",
-     "صح. farmer يعني فلاح.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span>. farmer يعني فلاح."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
-   },
-   {
-    "id": "c2-u3-exam:6",
-    "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"فلاح\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"فلاح\"؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span> <small style=\"opacity:.8\">ظابط شرطة / رجل شرطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">engineer</span> <small style=\"opacity:.8\">مهندس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">driver</span> <small style=\"opacity:.8\">سواق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span> <small style=\"opacity:.8\">فلاح</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span>. فلاح بالإنجليزي farmer.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span>. فلاح بالإنجليزي farmer.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span>. فلاح بالإنجليزي farmer.",
-     "صح. فلاح بالإنجليزي farmer."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"فلاح\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"فلاح\"؟</div>"
-   },
-   {
-    "id": "c2-u3-exam:7",
-    "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"طالب\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"طالب\"؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">child</span> <small style=\"opacity:.8\">طفل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">student</span> <small style=\"opacity:.8\">طالب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">teacher</span> <small style=\"opacity:.8\">مدرس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span> <small style=\"opacity:.8\">بنت صغيرة</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">student</span>. طالب بالإنجليزي student.",
-     "صح. طالب بالإنجليزي student.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">student</span>. طالب بالإنجليزي student.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">student</span>. طالب بالإنجليزي student."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">student</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"طالب\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"طالب\"؟</div>"
-   },
-   {
-    "id": "c2-u3-exam:8",
-    "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">teacher</span> <small style=\"opacity:.8\">مدرس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">man</span> <small style=\"opacity:.8\">راجل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">friend</span> <small style=\"opacity:.8\">صاحب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">woman</span> <small style=\"opacity:.8\">ست</small>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">friend</span>. friend يعني صاحب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">friend</span>. friend يعني صاحب.",
-     "صح. friend يعني صاحب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">friend</span>. friend يعني صاحب."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">friend</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
-   },
-   {
-    "id": "c2-u3-exam:9",
-    "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Two ___ (woman)</div><div class=\"ar-sub\">اختار الجمع الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">woman</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">womens</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">womans</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">women</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">womens</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">woman</span>"
     ],
     "a": 2,
     "ex": [
@@ -15654,74 +15418,196 @@ window.EXAMS=[
      "صح. جمع woman هو women.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">women</span>. جمع woman هو women."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">women</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Two ___ (woman)</div><div class=\"ar-sub\">اختار الجمع الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">women</span>"
+   },
+   {
+    "id": "c2-u3-exam:4",
+    "c": "basics",
+    "l": "c2-u3-l2",
+    "lt": "ناس People",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة معناها \"طالب\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which word means \"طالب\"?</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">child</span> <small style=\"opacity:.8\">طفل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">student</span> <small style=\"opacity:.8\">طالب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span> <small style=\"opacity:.8\">بنت صغيرة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">teacher</span> <small style=\"opacity:.8\">مدرس</small>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">student</span>. طالب بالإنجليزي student.",
+     "صح. طالب بالإنجليزي student.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">student</span>. طالب بالإنجليزي student.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">student</span>. طالب بالإنجليزي student."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">student</span>"
+   },
+   {
+    "id": "c2-u3-exam:5",
+    "c": "basics",
+    "l": "c2-u3-l1",
+    "lt": "العيلة Family",
+    "q": "<div style=\"text-align:center\"><img src=\"img/brother.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> <small style=\"opacity:.8\">أخ</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">teacher</span> <small style=\"opacity:.8\">مدرس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">man</span> <small style=\"opacity:.8\">راجل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">husband</span> <small style=\"opacity:.8\">جوز</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> معناها أخ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> معناها أخ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> معناها أخ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> معناها أخ"
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> معناها أخ"
+   },
+   {
+    "id": "c2-u3-exam:6",
+    "c": "basics",
+    "l": "c2-u3-l2",
+    "lt": "ناس People",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"طالب\" in English?</div><div class=\"ar-sub\">إزاي تقول «طالب» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> <small style=\"opacity:.8\">أخ</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">student</span> <small style=\"opacity:.8\">طالب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">child</span> <small style=\"opacity:.8\">طفل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">husband</span> <small style=\"opacity:.8\">جوز</small>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو student. «طالب» بالإنجليزي student.",
+     "صح. «طالب» بالإنجليزي student.",
+     "غلط. الصح هو student. «طالب» بالإنجليزي student.",
+     "غلط. الصح هو student. «طالب» بالإنجليزي student."
+    ],
+    "why": "«طالب» بالإنجليزي student"
+   },
+   {
+    "id": "c2-u3-exam:7",
+    "c": "basics",
+    "l": "c2-u3-l1",
+    "lt": "العيلة Family",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"أخت\" in English?</div><div class=\"ar-sub\">إزاي تقول «أخت» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">friend</span> <small style=\"opacity:.8\">صاحب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> <small style=\"opacity:.8\">أخ</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span> <small style=\"opacity:.8\">ظابط شرطة / رجل شرطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sister</span> <small style=\"opacity:.8\">أخت</small>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو sister. «أخت» بالإنجليزي sister.",
+     "غلط. الصح هو sister. «أخت» بالإنجليزي sister.",
+     "غلط. الصح هو sister. «أخت» بالإنجليزي sister.",
+     "صح. «أخت» بالإنجليزي sister."
+    ],
+    "why": "«أخت» بالإنجليزي sister"
+   },
+   {
+    "id": "c2-u3-exam:8",
+    "c": "basics",
+    "l": "c2-u3-l3",
+    "lt": "شغل Jobs",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"driver\" mean?</div><div class=\"ar-sub\">«driver» يعني إيه؟</div>",
+    "o": [
+     "صاحب",
+     "سواق",
+     "بنت صغيرة",
+     "أخت"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو سواق. «driver» يعني سواق.",
+     "صح. «driver» يعني سواق.",
+     "غلط. الصح هو سواق. «driver» يعني سواق.",
+     "غلط. الصح هو سواق. «driver» يعني سواق."
+    ],
+    "why": "«driver» يعني سواق"
+   },
+   {
+    "id": "c2-u3-exam:9",
+    "c": "basics",
+    "l": "c2-u3-l4",
+    "lt": "الجمع Plurals",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الجمع الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Two ___ (bus)</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">busies</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buss</span>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. bus بتنتهي بـ s فنزود es.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>. bus بتنتهي بـ s فنزود es.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>. bus بتنتهي بـ s فنزود es.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>. bus بتنتهي بـ s فنزود es."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>"
    },
    {
     "id": "c2-u3-exam:10",
     "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Two ___ (man)</div><div class=\"ar-sub\">اختار الجمع الصح</div>",
+    "l": "c2-u3-l2",
+    "lt": "ناس People",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"man\" mean?</div><div class=\"ar-sub\">«man» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">man</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mans</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">manes</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">men</span>"
+     "طفل",
+     "راجل",
+     "فلاح",
+     "مرات"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">men</span>. جمع man هو men.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">men</span>. جمع man هو men.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">men</span>. جمع man هو men.",
-     "صح. جمع man هو men."
+     "غلط. الصح هو راجل. «man» يعني راجل.",
+     "صح. «man» يعني راجل.",
+     "غلط. الصح هو راجل. «man» يعني راجل.",
+     "غلط. الصح هو راجل. «man» يعني راجل."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">men</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Two ___ (man)</div><div class=\"ar-sub\">اختار الجمع الصح</div>"
+    "why": "«man» يعني راجل"
    },
    {
     "id": "c2-u3-exam:11",
     "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"سواق\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"سواق\"؟</div>",
+    "l": "c2-u3-l3",
+    "lt": "شغل Jobs",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"فلاح\" in English?</div><div class=\"ar-sub\">إزاي تقول «فلاح» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cook</span> <small style=\"opacity:.8\">طباخ / طباخة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span> <small style=\"opacity:.8\">ظابط شرطة / رجل شرطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">driver</span> <small style=\"opacity:.8\">سواق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span> <small style=\"opacity:.8\">فلاح</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span> <small style=\"opacity:.8\">فلاح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">child</span> <small style=\"opacity:.8\">طفل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">boy</span> <small style=\"opacity:.8\">ولد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">friend</span> <small style=\"opacity:.8\">صاحب</small>"
     ],
-    "a": 2,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">driver</span>. سواق بالإنجليزي driver.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">driver</span>. سواق بالإنجليزي driver.",
-     "صح. سواق بالإنجليزي driver.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">driver</span>. سواق بالإنجليزي driver."
+     "صح. «فلاح» بالإنجليزي farmer.",
+     "غلط. الصح هو farmer. «فلاح» بالإنجليزي farmer.",
+     "غلط. الصح هو farmer. «فلاح» بالإنجليزي farmer.",
+     "غلط. الصح هو farmer. «فلاح» بالإنجليزي farmer."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">driver</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"سواق\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"سواق\"؟</div>"
+    "why": "«فلاح» بالإنجليزي farmer"
    },
    {
     "id": "c2-u3-exam:12",
     "c": "basics",
-    "l": "c2-u3-exam",
-    "lt": "امتحان الوحدة 3",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u3-l3",
+    "lt": "شغل Jobs",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"police officer\" mean?</div><div class=\"ar-sub\">«police officer» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sister</span> <small style=\"opacity:.8\">أخت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mother</span> <small style=\"opacity:.8\">أم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wife</span> <small style=\"opacity:.8\">مرات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> <small style=\"opacity:.8\">أخ</small>"
+     "راجل",
+     "صاحب",
+     "دكتور",
+     "ظابط شرطة / رجل شرطة"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. sister يعني أخت.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sister</span>. sister يعني أخت.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sister</span>. sister يعني أخت.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sister</span>. sister يعني أخت."
+     "غلط. الصح هو ظابط شرطة / رجل شرطة. «police officer» يعني ظابط شرطة / رجل شرطة.",
+     "غلط. الصح هو ظابط شرطة / رجل شرطة. «police officer» يعني ظابط شرطة / رجل شرطة.",
+     "غلط. الصح هو ظابط شرطة / رجل شرطة. «police officer» يعني ظابط شرطة / رجل شرطة.",
+     "صح. «police officer» يعني ظابط شرطة / رجل شرطة."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">sister</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "«police officer» يعني ظابط شرطة / رجل شرطة"
    }
   ]
  },
@@ -15739,163 +15625,72 @@ window.EXAMS=[
    {
     "id": "c2-u4-exam:1",
     "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>",
+    "l": "c2-u4-l3",
+    "lt": "العشرات Tens",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"عشرين\" in English?</div><div class=\"ar-sub\">إزاي تقول «عشرين» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">16</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">17</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">20</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">14</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">seventeen</span> <small style=\"opacity:.8\">سبعتاشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eleven</span> <small style=\"opacity:.8\">حداشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">twenty</span> <small style=\"opacity:.8\">عشرين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fourteen</span> <small style=\"opacity:.8\">أربعتاشر</small>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. sixteen هو 16.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">16</span>. sixteen هو 16.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">16</span>. sixteen هو 16.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">16</span>. sixteen هو 16."
+     "غلط. الصح هو twenty. «عشرين» بالإنجليزي twenty.",
+     "غلط. الصح هو twenty. «عشرين» بالإنجليزي twenty.",
+     "صح. «عشرين» بالإنجليزي twenty.",
+     "غلط. الصح هو twenty. «عشرين» بالإنجليزي twenty."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">16</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>"
+    "why": "«عشرين» بالإنجليزي twenty"
    },
    {
     "id": "c2-u4-exam:2",
     "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c2-u4-l2",
+    "lt": "الأرقام من 11 لـ 20 Numbers 11-20",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"اتناشر\" in English?</div><div class=\"ar-sub\">إزاي تقول «اتناشر» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Monday</span> <small style=\"opacity:.8\">الاتنين</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Sunday</span> <small style=\"opacity:.8\">الأحد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Tuesday</span> <small style=\"opacity:.8\">التلات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Friday</span> <small style=\"opacity:.8\">الجمعة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sixty</span> <small style=\"opacity:.8\">ستين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">October</span> <small style=\"opacity:.8\">أكتوبر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">twelve</span> <small style=\"opacity:.8\">اتناشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">December</span> <small style=\"opacity:.8\">ديسمبر</small>"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Tuesday</span>. الكلمة Tuesday يعني التلات.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Tuesday</span>. الكلمة Tuesday يعني التلات.",
-     "صح. الكلمة Tuesday يعني التلات.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Tuesday</span>. الكلمة Tuesday يعني التلات."
+     "غلط. الصح هو twelve. «اتناشر» بالإنجليزي twelve.",
+     "غلط. الصح هو twelve. «اتناشر» بالإنجليزي twelve.",
+     "صح. «اتناشر» بالإنجليزي twelve.",
+     "غلط. الصح هو twelve. «اتناشر» بالإنجليزي twelve."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Tuesday</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«اتناشر» بالإنجليزي twelve"
    },
    {
     "id": "c2-u4-exam:3",
     "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c2-u4-l1",
+    "lt": "الأرقام من 1 لـ 10 Numbers 1-10",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"nine\" mean?</div><div class=\"ar-sub\">«nine» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">August</span> <small style=\"opacity:.8\">أغسطس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">January</span> <small style=\"opacity:.8\">يناير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">October</span> <small style=\"opacity:.8\">أكتوبر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">May</span> <small style=\"opacity:.8\">مايو</small>"
+     "ديسمبر",
+     "سبتمبر",
+     "تسعة",
+     "مايو"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. الكلمة August يعني أغسطس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">August</span>. الكلمة August يعني أغسطس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">August</span>. الكلمة August يعني أغسطس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">August</span>. الكلمة August يعني أغسطس."
+     "غلط. الصح هو تسعة. «nine» يعني تسعة.",
+     "غلط. الصح هو تسعة. «nine» يعني تسعة.",
+     "صح. «nine» يعني تسعة.",
+     "غلط. الصح هو تسعة. «nine» يعني تسعة."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">August</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«nine» يعني تسعة"
    },
    {
     "id": "c2-u4-exam:4",
     "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">14</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">20</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">11</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">17</span>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">11</span>. eleven هو 11.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">11</span>. eleven هو 11.",
-     "صح. eleven هو 11.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">11</span>. eleven هو 11."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">11</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>"
-   },
-   {
-    "id": "c2-u4-exam:5",
-    "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">8</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">6</span>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. one هو 1.",
-     "صح. one هو 1.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. one هو 1.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. one هو 1."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>"
-   },
-   {
-    "id": "c2-u4-exam:6",
-    "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">90</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">100</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">60</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">20</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. ninety هو 90.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">90</span>. ninety هو 90.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">90</span>. ninety هو 90.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">90</span>. ninety هو 90."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">90</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>"
-   },
-   {
-    "id": "c2-u4-exam:7",
-    "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Wednesday</span> <small style=\"opacity:.8\">الأربع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Friday</span> <small style=\"opacity:.8\">الجمعة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Monday</span> <small style=\"opacity:.8\">الاتنين</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thursday</span> <small style=\"opacity:.8\">الخميس</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Thursday</span>. الكلمة Thursday يعني الخميس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Thursday</span>. الكلمة Thursday يعني الخميس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Thursday</span>. الكلمة Thursday يعني الخميس.",
-     "صح. الكلمة Thursday يعني الخميس."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thursday</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c2-u4-exam:8",
-    "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How much is this? (10 pounds)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u4-l6",
+    "lt": "الساعة والفلوس Time and money",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How much is this? (10 pounds)</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is ten o'clock.</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am ten.</span>",
@@ -15909,96 +15704,175 @@ window.EXAMS=[
      "صح. السؤال عن السعر، فنرد It is ... pounds.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is ten pounds.</span>. السؤال عن السعر، فنرد It is ... pounds."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is ten pounds.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How much is this? (10 pounds)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is ten pounds.</span>"
+   },
+   {
+    "id": "c2-u4-exam:5",
+    "c": "basics",
+    "l": "c2-u4-l5",
+    "lt": "شهور السنة Months",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"سبتمبر\" in English?</div><div class=\"ar-sub\">إزاي تقول «سبتمبر» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eight</span> <small style=\"opacity:.8\">تمانية</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">September</span> <small style=\"opacity:.8\">سبتمبر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">November</span> <small style=\"opacity:.8\">نوفمبر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">nine</span> <small style=\"opacity:.8\">تسعة</small>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو September. «سبتمبر» بالإنجليزي September.",
+     "صح. «سبتمبر» بالإنجليزي September.",
+     "غلط. الصح هو September. «سبتمبر» بالإنجليزي September.",
+     "غلط. الصح هو September. «سبتمبر» بالإنجليزي September."
+    ],
+    "why": "«سبتمبر» بالإنجليزي September"
+   },
+   {
+    "id": "c2-u4-exam:6",
+    "c": "basics",
+    "l": "c2-u4-l3",
+    "lt": "العشرات Tens",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"تلاتين\" in English?</div><div class=\"ar-sub\">إزاي تقول «تلاتين» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eleven</span> <small style=\"opacity:.8\">حداشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">February</span> <small style=\"opacity:.8\">فبراير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thirty</span> <small style=\"opacity:.8\">تلاتين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ten</span> <small style=\"opacity:.8\">عشرة</small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو thirty. «تلاتين» بالإنجليزي thirty.",
+     "غلط. الصح هو thirty. «تلاتين» بالإنجليزي thirty.",
+     "صح. «تلاتين» بالإنجليزي thirty.",
+     "غلط. الصح هو thirty. «تلاتين» بالإنجليزي thirty."
+    ],
+    "why": "«تلاتين» بالإنجليزي thirty"
+   },
+   {
+    "id": "c2-u4-exam:7",
+    "c": "basics",
+    "l": "c2-u4-l1",
+    "lt": "الأرقام من 1 لـ 10 Numbers 1-10",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"عشرة\" in English?</div><div class=\"ar-sub\">إزاي تقول «عشرة» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fifteen</span> <small style=\"opacity:.8\">خمستاشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">September</span> <small style=\"opacity:.8\">سبتمبر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">seven</span> <small style=\"opacity:.8\">سبعة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ten</span> <small style=\"opacity:.8\">عشرة</small>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو ten. «عشرة» بالإنجليزي ten.",
+     "غلط. الصح هو ten. «عشرة» بالإنجليزي ten.",
+     "غلط. الصح هو ten. «عشرة» بالإنجليزي ten.",
+     "صح. «عشرة» بالإنجليزي ten."
+    ],
+    "why": "«عشرة» بالإنجليزي ten"
+   },
+   {
+    "id": "c2-u4-exam:8",
+    "c": "basics",
+    "l": "c2-u4-l2",
+    "lt": "الأرقام من 11 لـ 20 Numbers 11-20",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"eleven\" mean?</div><div class=\"ar-sub\">«eleven» يعني إيه؟</div>",
+    "o": [
+     "سبعتاشر",
+     "حداشر",
+     "أربعتاشر",
+     "تلاتين"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو حداشر. «eleven» يعني حداشر.",
+     "صح. «eleven» يعني حداشر.",
+     "غلط. الصح هو حداشر. «eleven» يعني حداشر.",
+     "غلط. الصح هو حداشر. «eleven» يعني حداشر."
+    ],
+    "why": "«eleven» يعني حداشر"
    },
    {
     "id": "c2-u4-exam:9",
     "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>",
+    "l": "c2-u4-l4",
+    "lt": "أيام الأسبوع Days of the week",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"الخميس\" in English?</div><div class=\"ar-sub\">إزاي تقول «الخميس» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">13</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">30</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">8</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">twelve</span> <small style=\"opacity:.8\">اتناشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">five</span> <small style=\"opacity:.8\">خمسة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thursday</span> <small style=\"opacity:.8\">الخميس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sixty</span> <small style=\"opacity:.8\">ستين</small>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. thirteen هو 13 (teen)، مش 30 (ty).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">13</span>. thirteen هو 13 (teen)، مش 30 (ty).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">13</span>. thirteen هو 13 (teen)، مش 30 (ty).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">13</span>. thirteen هو 13 (teen)، مش 30 (ty)."
+     "غلط. الصح هو Thursday. «الخميس» بالإنجليزي Thursday.",
+     "غلط. الصح هو Thursday. «الخميس» بالإنجليزي Thursday.",
+     "صح. «الخميس» بالإنجليزي Thursday.",
+     "غلط. الصح هو Thursday. «الخميس» بالإنجليزي Thursday."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">13</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>"
+    "why": "«الخميس» بالإنجليزي Thursday"
    },
    {
     "id": "c2-u4-exam:10",
     "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What time is it? (8:00)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u4-l5",
+    "lt": "شهور السنة Months",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"February\" mean?</div><div class=\"ar-sub\">«February» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is eighteen pounds.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is Sunday.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is eight o'clock.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is May.</span>"
+     "مارس",
+     "تسعتاشر",
+     "تلاتة",
+     "فبراير"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is eight o'clock.</span>. eight o'clock يعني الساعة تمانية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is eight o'clock.</span>. eight o'clock يعني الساعة تمانية.",
-     "صح. eight o'clock يعني الساعة تمانية.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is eight o'clock.</span>. eight o'clock يعني الساعة تمانية."
+     "غلط. الصح هو فبراير. «February» يعني فبراير.",
+     "غلط. الصح هو فبراير. «February» يعني فبراير.",
+     "غلط. الصح هو فبراير. «February» يعني فبراير.",
+     "صح. «February» يعني فبراير."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is eight o'clock.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What time is it? (8:00)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "«February» يعني فبراير"
    },
    {
     "id": "c2-u4-exam:11",
     "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>",
+    "l": "c2-u4-l6",
+    "lt": "الساعة والفلوس Time and money",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">What time is it? (3:00)</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">8</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">6</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">9</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">10</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a door.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is five pounds.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is Monday.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is three o'clock.</span>"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">9</span>. nine هو 9.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">9</span>. nine هو 9.",
-     "صح. nine هو 9.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">9</span>. nine هو 9."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is three o'clock.</span>. السؤال عن الوقت، فنرد It is ... o'clock.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is three o'clock.</span>. السؤال عن الوقت، فنرد It is ... o'clock.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is three o'clock.</span>. السؤال عن الوقت، فنرد It is ... o'clock.",
+     "صح. السؤال عن الوقت، فنرد It is ... o'clock."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">9</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is three o'clock.</span>"
    },
    {
     "id": "c2-u4-exam:12",
     "c": "basics",
-    "l": "c2-u4-exam",
-    "lt": "امتحان الوحدة 4",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c2-u4-l4",
+    "lt": "أيام الأسبوع Days of the week",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"Sunday\" mean?</div><div class=\"ar-sub\">«Sunday» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">July</span> <small style=\"opacity:.8\">يوليو</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">June</span> <small style=\"opacity:.8\">يونيو</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">May</span> <small style=\"opacity:.8\">مايو</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">March</span> <small style=\"opacity:.8\">مارس</small>"
+     "واحد",
+     "الأحد",
+     "الأربع",
+     "السبت"
     ],
     "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">June</span>. June هو يونيو، و July هو يوليو.",
-     "صح. June هو يونيو، و July هو يوليو.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">June</span>. June هو يونيو، و July هو يوليو.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">June</span>. June هو يونيو، و July هو يوليو."
+     "غلط. الصح هو الأحد. «Sunday» يعني الأحد.",
+     "صح. «Sunday» يعني الأحد.",
+     "غلط. الصح هو الأحد. «Sunday» يعني الأحد.",
+     "غلط. الصح هو الأحد. «Sunday» يعني الأحد."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">June</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«Sunday» يعني الأحد"
    }
   ]
  },
@@ -16016,266 +15890,252 @@ window.EXAMS=[
    {
     "id": "c2-u5-exam:1",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u5-l3",
+    "lt": "عايز وبحب I want / I like",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Do you like tea? (yes)</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span> <small style=\"opacity:.8\">جبنة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span> <small style=\"opacity:.8\">سلطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chicken</span> <small style=\"opacity:.8\">فراخ</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, you do.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I am.</span>"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. salad يعني سلطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. salad يعني سلطة.",
-     "صح. salad يعني سلطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. salad يعني سلطة."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>. مع Do you نرد بـ I do.",
+     "صح. مع Do you نرد بـ I do.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>. مع Do you نرد بـ I do.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>. مع Do you نرد بـ I do."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>"
    },
    {
     "id": "c2-u5-exam:2",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I want ___ water.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u5-l1",
+    "lt": "أكل وشرب تاني More food and drink",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة معناها \"سلطة\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which word means \"سلطة\"?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salt</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sugar</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span>"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>. water مش بتتعد، فنقول some.",
-     "صح. water مش بتتعد، فنقول some.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>. water مش بتتعد، فنقول some.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>. water مش بتتعد، فنقول some."
+     "صح. سلطة بالإنجليزي salad.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. سلطة بالإنجليزي salad.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. سلطة بالإنجليزي salad.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. سلطة بالإنجليزي salad."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I want ___ water.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>"
    },
    {
     "id": "c2-u5-exam:3",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u5-l2",
+    "lt": "أماكن Places",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"سوق\" in English?</div><div class=\"ar-sub\">إزاي تقول «سوق» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shop</span> <small style=\"opacity:.8\">محل</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">market</span> <small style=\"opacity:.8\">سوق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">school</span> <small style=\"opacity:.8\">مدرسة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mosque</span> <small style=\"opacity:.8\">جامع</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mosque</span> <small style=\"opacity:.8\">جامع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span> <small style=\"opacity:.8\">جبنة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bank</span> <small style=\"opacity:.8\">بنك</small>"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">mosque</span>. mosque يعني جامع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">mosque</span>. mosque يعني جامع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">mosque</span>. mosque يعني جامع.",
-     "صح. mosque يعني جامع."
+     "صح. «سوق» بالإنجليزي market.",
+     "غلط. الصح هو market. «سوق» بالإنجليزي market.",
+     "غلط. الصح هو market. «سوق» بالإنجليزي market.",
+     "غلط. الصح هو market. «سوق» بالإنجليزي market."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">mosque</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "«سوق» بالإنجليزي market"
    },
    {
     "id": "c2-u5-exam:4",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u5-l1",
+    "lt": "أكل وشرب تاني More food and drink",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"لحمة\" in English?</div><div class=\"ar-sub\">إزاي تقول «لحمة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sugar</span> <small style=\"opacity:.8\">سكر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span> <small style=\"opacity:.8\">سلطة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span> <small style=\"opacity:.8\">جبنة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salt</span> <small style=\"opacity:.8\">ملح</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hospital</span> <small style=\"opacity:.8\">مستشفى</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">meat</span> <small style=\"opacity:.8\">لحمة</small>"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. sugar يعني سكر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sugar</span>. sugar يعني سكر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sugar</span>. sugar يعني سكر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sugar</span>. sugar يعني سكر."
+     "غلط. الصح هو meat. «لحمة» بالإنجليزي meat.",
+     "غلط. الصح هو meat. «لحمة» بالإنجليزي meat.",
+     "غلط. الصح هو meat. «لحمة» بالإنجليزي meat.",
+     "صح. «لحمة» بالإنجليزي meat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">sugar</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "«لحمة» بالإنجليزي meat"
    },
    {
     "id": "c2-u5-exam:5",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Ask for two apples politely.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u5-l5",
+    "lt": "في المحل At the shop",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Ask for two apples politely.</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want two apples, please.</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Apples I are.</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am two apples.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want two apples, please.</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Two apples is.</span>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want two apples, please.</span>. please بتخلي الطلب مؤدب.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want two apples, please.</span>. please بتخلي الطلب مؤدب.",
      "صح. please بتخلي الطلب مؤدب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want two apples, please.</span>. please بتخلي الطلب مؤدب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want two apples, please.</span>. please بتخلي الطلب مؤدب.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want two apples, please.</span>. please بتخلي الطلب مؤدب."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want two apples, please.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Ask for two apples politely.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want two apples, please.</span>"
    },
    {
     "id": "c2-u5-exam:6",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Say in English: \"أنا عايز مياه\"</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u5-l2",
+    "lt": "أماكن Places",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"home\" mean?</div><div class=\"ar-sub\">«home» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I water want.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am water.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I is water.</span>"
+     "جامع",
+     "شارع",
+     "فراخ",
+     "البيت (مكان سكنك)"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>. I want = أنا عايز.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>. I want = أنا عايز.",
-     "صح. I want = أنا عايز.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>. I want = أنا عايز."
+     "غلط. الصح هو البيت (مكان سكنك). «home» يعني البيت (مكان سكنك).",
+     "غلط. الصح هو البيت (مكان سكنك). «home» يعني البيت (مكان سكنك).",
+     "غلط. الصح هو البيت (مكان سكنك). «home» يعني البيت (مكان سكنك).",
+     "صح. «home» يعني البيت (مكان سكنك)."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Say in English: \"أنا عايز مياه\"</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "«home» يعني البيت (مكان سكنك)"
    },
    {
     "id": "c2-u5-exam:7",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u5-l2",
+    "lt": "أماكن Places",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"شارع\" in English?</div><div class=\"ar-sub\">إزاي تقول «شارع» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">school</span> <small style=\"opacity:.8\">مدرسة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">home</span> <small style=\"opacity:.8\">البيت (مكان سكنك)</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hospital</span> <small style=\"opacity:.8\">مستشفى</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bank</span> <small style=\"opacity:.8\">بنك</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">street</span> <small style=\"opacity:.8\">شارع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mosque</span> <small style=\"opacity:.8\">جامع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salt</span> <small style=\"opacity:.8\">ملح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span> <small style=\"opacity:.8\">سلطة</small>"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">home</span>. home يعني البيت (مكان سكنك).",
-     "صح. home يعني البيت (مكان سكنك).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">home</span>. home يعني البيت (مكان سكنك).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">home</span>. home يعني البيت (مكان سكنك)."
+     "صح. «شارع» بالإنجليزي street.",
+     "غلط. الصح هو street. «شارع» بالإنجليزي street.",
+     "غلط. الصح هو street. «شارع» بالإنجليزي street.",
+     "غلط. الصح هو street. «شارع» بالإنجليزي street."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">home</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "«شارع» بالإنجليزي street"
    },
    {
     "id": "c2-u5-exam:8",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">The shop says: \"Here you are.\" What does it mean?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u5-l4",
+    "lt": "a و the و some a, the, some",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">I want ___ water.</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">كام الحساب</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">أنا عايز</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">مع السلامة</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">اتفضل</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">اتفضل</span>. Here you are = اتفضل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">اتفضل</span>. Here you are = اتفضل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">اتفضل</span>. Here you are = اتفضل.",
-     "صح. Here you are = اتفضل."
+     "صح. water مش بتتعد، فنقول some.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>. water مش بتتعد، فنقول some.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>. water مش بتتعد، فنقول some.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>. water مش بتتعد، فنقول some."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">اتفضل</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">The shop says: \"Here you are.\" What does it mean?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>"
    },
    {
     "id": "c2-u5-exam:9",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u5-l1",
+    "lt": "أكل وشرب تاني More food and drink",
+    "q": "<div style=\"text-align:center\"><img src=\"img/salad.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">market</span> <small style=\"opacity:.8\">سوق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">school</span> <small style=\"opacity:.8\">مدرسة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mosque</span> <small style=\"opacity:.8\">جامع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">home</span> <small style=\"opacity:.8\">البيت (مكان سكنك)</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">hospital</span> <small style=\"opacity:.8\">مستشفى</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shop</span> <small style=\"opacity:.8\">محل</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span> <small style=\"opacity:.8\">سلطة</small>"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hospital</span>. hospital يعني مستشفى.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hospital</span>. hospital يعني مستشفى.",
-     "صح. hospital يعني مستشفى.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hospital</span>. hospital يعني مستشفى."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span> معناها سلطة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span> معناها سلطة",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span> معناها سلطة",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span> معناها سلطة"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">hospital</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span> معناها سلطة"
    },
    {
     "id": "c2-u5-exam:10",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Do you like tea? (yes)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u5-l4",
+    "lt": "a و the و some a, the, some",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">I have ___ bag. ___ bag is red. (the same bag)</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, you do.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I am.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an / A</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / Some</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The / a</span>"
     ],
-    "a": 3,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>. مع Do you نرد بـ I do.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>. مع Do you نرد بـ I do.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>. مع Do you نرد بـ I do.",
-     "صح. مع Do you نرد بـ I do."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>. أول مرة a، وبعدين The.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>. أول مرة a، وبعدين The.",
+     "صح. أول مرة a، وبعدين The.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>. أول مرة a، وبعدين The."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, I do.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Do you like tea? (yes)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>"
    },
    {
     "id": "c2-u5-exam:11",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Give me ___ key. (the key we both know)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u5-l5",
+    "lt": "في المحل At the shop",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">معنى \"Thank you\" إيه؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">What does \"Thank you\" mean?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">some</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = من فضلك</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = آسف</span>"
     ],
-    "a": 2,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>. مفتاح معروف للاتنين.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>. مفتاح معروف للاتنين.",
-     "صح. مفتاح معروف للاتنين.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>. مفتاح معروف للاتنين."
+     "صح. Thank you = شكرا.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>. Thank you = شكرا.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>. Thank you = شكرا."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Give me ___ key. (the key we both know)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>"
    },
    {
     "id": "c2-u5-exam:12",
     "c": "basics",
-    "l": "c2-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u5-l3",
+    "lt": "عايز وبحب I want / I like",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Say in English: \"أنا عايز مياه\"</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salt</span> <small style=\"opacity:.8\">ملح</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sugar</span> <small style=\"opacity:.8\">سكر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span> <small style=\"opacity:.8\">جبنة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am water.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I water want.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I is water.</span>"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span>. cheese يعني جبنة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span>. cheese يعني جبنة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span>. cheese يعني جبنة.",
-     "صح. cheese يعني جبنة."
+     "صح. I want = أنا عايز.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>. I want = أنا عايز.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>. I want = أنا عايز.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>. I want = أنا عايز."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want water.</span>"
    }
   ]
  },
@@ -16293,266 +16153,254 @@ window.EXAMS=[
    {
     "id": "c2-u6-exam:1",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which is correct?</div><div class=\"ar-sub\">اختار الصح</div>",
+    "l": "c2-u6-l2",
+    "lt": "عكس الكلمة Opposites",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"big\" mean?</div><div class=\"ar-sub\">«big» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">red a bag</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a bag red</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a red bag</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a red bags</span>"
+     "أصفر",
+     "وسخ",
+     "أسود",
+     "صغير"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a red bag</span>. الصفة قبل الاسم.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a red bag</span>. الصفة قبل الاسم.",
-     "صح. الصفة قبل الاسم.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a red bag</span>. الصفة قبل الاسم."
+     "غلط. الصح هو صغير. «big» يعني صغير.",
+     "غلط. الصح هو صغير. «big» يعني صغير.",
+     "غلط. الصح هو صغير. «big» يعني صغير.",
+     "صح. «big» يعني صغير."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a red bag</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which is correct?</div><div class=\"ar-sub\">اختار الصح</div>"
+    "why": "«big» يعني صغير"
    },
    {
     "id": "c2-u6-exam:2",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>",
+    "l": "c2-u6-l1",
+    "lt": "الألوان Colours",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"أسود\" in English?</div><div class=\"ar-sub\">إزاي تقول «أسود» بالإنجليزي؟</div>",
     "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">happy</span> <small style=\"opacity:.8\">زعلان</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pink</span> <small style=\"opacity:.8\">وردي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">orange</span> <small style=\"opacity:.8\">برتقالي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">red</span> <small style=\"opacity:.8\">أحمر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">long</span> <small style=\"opacity:.8\">قصير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a big house</span> <small style=\"opacity:.8\">بيت كبير</small>"
     ],
     "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pink</span>. pink يعني وردي.",
-     "صح. pink يعني وردي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pink</span>. pink يعني وردي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">pink</span>. pink يعني وردي."
+     "غلط. الصح هو black. «أسود» بالإنجليزي black.",
+     "صح. «أسود» بالإنجليزي black.",
+     "غلط. الصح هو black. «أسود» بالإنجليزي black.",
+     "غلط. الصح هو black. «أسود» بالإنجليزي black."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">pink</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>"
+    "why": "«أسود» بالإنجليزي black"
    },
    {
     "id": "c2-u6-exam:3",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which is correct?</div><div class=\"ar-sub\">اختار الصح</div>",
+    "l": "c2-u6-l3",
+    "lt": "الصفة قبل الاسم Adjective before noun",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"راجل كبير في السن\" in English?</div><div class=\"ar-sub\">إزاي تقول «راجل كبير في السن» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a house big</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a big house</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">big a house</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an big house</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">big</span> <small style=\"opacity:.8\">صغير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a big house</span> <small style=\"opacity:.8\">بيت كبير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a red bag</span> <small style=\"opacity:.8\">شنطة حمرا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an old man</span> <small style=\"opacity:.8\">راجل كبير في السن</small>"
     ],
-    "a": 1,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a big house</span>. الصفة قبل الاسم.",
-     "صح. الصفة قبل الاسم.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a big house</span>. الصفة قبل الاسم.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a big house</span>. الصفة قبل الاسم."
+     "غلط. الصح هو an old man. «راجل كبير في السن» بالإنجليزي an old man.",
+     "غلط. الصح هو an old man. «راجل كبير في السن» بالإنجليزي an old man.",
+     "غلط. الصح هو an old man. «راجل كبير في السن» بالإنجليزي an old man.",
+     "صح. «راجل كبير في السن» بالإنجليزي an old man."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a big house</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which is correct?</div><div class=\"ar-sub\">اختار الصح</div>"
+    "why": "«راجل كبير في السن» بالإنجليزي an old man"
    },
    {
     "id": "c2-u6-exam:4",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is the opposite of \"new\"?</div><div class=\"ar-sub\">إيه عكس \"new\"؟</div>",
+    "l": "c2-u6-l4",
+    "lt": "الوصف بـ is و are Describing with is / are",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Choose the correct sentence.</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">old</span> <small style=\"opacity:.8\">قديم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">happy</span> <small style=\"opacity:.8\">مبسوط</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cold</span> <small style=\"opacity:.8\">ساقع / بارد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dirty</span> <small style=\"opacity:.8\">وسخ</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The door are old.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The doors is old.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The doors old are.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. عكس new (جديد) هو old (قديم).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">old</span>. عكس new (جديد) هو old (قديم).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">old</span>. عكس new (جديد) هو old (قديم).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">old</span>. عكس new (جديد) هو old (قديم)."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>. doors جمع فنقول are.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>. doors جمع فنقول are.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>. doors جمع فنقول are.",
+     "صح. doors جمع فنقول are."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">old</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is the opposite of \"new\"?</div><div class=\"ar-sub\">إيه عكس \"new\"؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>"
    },
    {
     "id": "c2-u6-exam:5",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which is correct?</div><div class=\"ar-sub\">اختار الصح</div>",
+    "l": "c2-u6-l3",
+    "lt": "الصفة قبل الاسم Adjective before noun",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"شنطة حمرا\" in English?</div><div class=\"ar-sub\">إزاي تقول «شنطة حمرا» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an man old</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an old man</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a old man</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a man old</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an old man</span> <small style=\"opacity:.8\">راجل كبير في السن</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">happy</span> <small style=\"opacity:.8\">زعلان</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">clean</span> <small style=\"opacity:.8\">وسخ</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a red bag</span> <small style=\"opacity:.8\">شنطة حمرا</small>"
     ],
-    "a": 1,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">an old man</span>. old بتبدأ بحرف صوتي فنقول an.",
-     "صح. old بتبدأ بحرف صوتي فنقول an.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">an old man</span>. old بتبدأ بحرف صوتي فنقول an.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">an old man</span>. old بتبدأ بحرف صوتي فنقول an."
+     "غلط. الصح هو a red bag. «شنطة حمرا» بالإنجليزي a red bag.",
+     "غلط. الصح هو a red bag. «شنطة حمرا» بالإنجليزي a red bag.",
+     "غلط. الصح هو a red bag. «شنطة حمرا» بالإنجليزي a red bag.",
+     "صح. «شنطة حمرا» بالإنجليزي a red bag."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">an old man</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which is correct?</div><div class=\"ar-sub\">اختار الصح</div>"
+    "why": "«شنطة حمرا» بالإنجليزي a red bag"
    },
    {
     "id": "c2-u6-exam:6",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"الشنطة حمرا\"?</div><div class=\"ar-sub\">اختار الصح</div>",
+    "l": "c2-u6-l1",
+    "lt": "الألوان Colours",
+    "q": "<div style=\"text-align:center\"><img src=\"img/yellow.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The bag red is.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The bag are red.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The red is bag.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fast</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">clean</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> <small style=\"opacity:.8\">أصفر</small>"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. الاسم + is + الصفة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>. الاسم + is + الصفة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>. الاسم + is + الصفة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>. الاسم + is + الصفة."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> معناها أصفر",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> معناها أصفر",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> معناها أصفر",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> معناها أصفر"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"الشنطة حمرا\"?</div><div class=\"ar-sub\">اختار الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> معناها أصفر"
    },
    {
     "id": "c2-u6-exam:7",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">The tea ___ hot.</div><div class=\"ar-sub\">اختار الصح</div>",
+    "l": "c2-u6-l1",
+    "lt": "الألوان Colours",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"أزرق\" in English?</div><div class=\"ar-sub\">إزاي تقول «أزرق» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">be</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pink</span> <small style=\"opacity:.8\">وردي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> <small style=\"opacity:.8\">وحش</small>"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>. tea مفرد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>. tea مفرد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>. tea مفرد.",
-     "صح. tea مفرد."
+     "صح. «أزرق» بالإنجليزي blue.",
+     "غلط. الصح هو blue. «أزرق» بالإنجليزي blue.",
+     "غلط. الصح هو blue. «أزرق» بالإنجليزي blue.",
+     "غلط. الصح هو blue. «أزرق» بالإنجليزي blue."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">The tea ___ hot.</div><div class=\"ar-sub\">اختار الصح</div>"
+    "why": "«أزرق» بالإنجليزي blue"
    },
    {
     "id": "c2-u6-exam:8",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">The cups ___ clean.</div><div class=\"ar-sub\">اختار الصح</div>",
+    "l": "c2-u6-l4",
+    "lt": "الوصف بـ is و are Describing with is / are",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">The sun is ___. (opposite of cold)</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">be</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">new</span> <small style=\"opacity:.8\">جديد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sad</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">slow</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span>"
     ],
-    "a": 1,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. cups جمع.",
-     "صح. cups جمع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. cups جمع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. cups جمع."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span>. عكس cold هو hot.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span>. عكس cold هو hot.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span>. عكس cold هو hot.",
+     "صح. عكس cold هو hot."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">The cups ___ clean.</div><div class=\"ar-sub\">اختار الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span>"
    },
    {
     "id": "c2-u6-exam:9",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is the opposite of \"clean\"?</div><div class=\"ar-sub\">إيه عكس \"clean\"؟</div>",
+    "l": "c2-u6-l2",
+    "lt": "عكس الكلمة Opposites",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إيه عكس \"long\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">What is the opposite of \"long\"?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">big</span> <small style=\"opacity:.8\">كبير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dirty</span> <small style=\"opacity:.8\">وسخ</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bad</span> <small style=\"opacity:.8\">وحش</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">slow</span> <small style=\"opacity:.8\">بطيء</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cold</span> <small style=\"opacity:.8\">ساقع / بارد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">new</span> <small style=\"opacity:.8\">جديد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">short</span> <small style=\"opacity:.8\">قصير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">old</span> <small style=\"opacity:.8\">قديم</small>"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">dirty</span>. عكس clean (نضيف) هو dirty (وسخ).",
-     "صح. عكس clean (نضيف) هو dirty (وسخ).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">dirty</span>. عكس clean (نضيف) هو dirty (وسخ).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">dirty</span>. عكس clean (نضيف) هو dirty (وسخ)."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">short</span>. عكس long (طويل) هو short (قصير).",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">short</span>. عكس long (طويل) هو short (قصير).",
+     "صح. عكس long (طويل) هو short (قصير).",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">short</span>. عكس long (طويل) هو short (قصير)."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">dirty</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is the opposite of \"clean\"?</div><div class=\"ar-sub\">إيه عكس \"clean\"؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">short</span>"
    },
    {
     "id": "c2-u6-exam:10",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>",
+    "l": "c2-u6-l4",
+    "lt": "الوصف بـ is و are Describing with is / are",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"الشنطة حمرا\"?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">orange</span> <small style=\"opacity:.8\">برتقالي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> <small style=\"opacity:.8\">أصفر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The red is bag.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The bag red is.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The bag are red.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span>. blue يعني أزرق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span>. blue يعني أزرق.",
-     "صح. blue يعني أزرق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span>. blue يعني أزرق."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>. الاسم + is + الصفة.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>. الاسم + is + الصفة.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>. الاسم + is + الصفة.",
+     "صح. الاسم + is + الصفة."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">The bag is red.</span>"
    },
    {
     "id": "c2-u6-exam:11",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>",
+    "l": "c2-u6-l2",
+    "lt": "عكس الكلمة Opposites",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ساقع / بارد\" in English?</div><div class=\"ar-sub\">إزاي تقول «ساقع / بارد» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">white</span> <small style=\"opacity:.8\">أبيض</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">green</span> <small style=\"opacity:.8\">أخضر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">red</span> <small style=\"opacity:.8\">أحمر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span> <small style=\"opacity:.8\">ساقع / بارد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> <small style=\"opacity:.8\">وحش</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a big house</span> <small style=\"opacity:.8\">بيت كبير</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">new</span> <small style=\"opacity:.8\">قديم</small>"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">green</span>. green يعني أخضر.",
-     "صح. green يعني أخضر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">green</span>. green يعني أخضر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">green</span>. green يعني أخضر."
+     "صح. «ساقع / بارد» بالإنجليزي hot.",
+     "غلط. الصح هو hot. «ساقع / بارد» بالإنجليزي hot.",
+     "غلط. الصح هو hot. «ساقع / بارد» بالإنجليزي hot.",
+     "غلط. الصح هو hot. «ساقع / بارد» بالإنجليزي hot."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">green</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>"
+    "why": "«ساقع / بارد» بالإنجليزي hot"
    },
    {
     "id": "c2-u6-exam:12",
     "c": "basics",
-    "l": "c2-u6-exam",
-    "lt": "امتحان الوحدة 6",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is the opposite of \"fast\"?</div><div class=\"ar-sub\">إيه عكس \"fast\"؟</div>",
+    "l": "c2-u6-l3",
+    "lt": "الصفة قبل الاسم Adjective before noun",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which is correct?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">slow</span> <small style=\"opacity:.8\">بطيء</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dirty</span> <small style=\"opacity:.8\">وسخ</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">new</span> <small style=\"opacity:.8\">جديد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cold</span> <small style=\"opacity:.8\">ساقع / بارد</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two small cup</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two cups small</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a small cups</span>"
     ],
     "a": 0,
     "ex": [
-     "صح. عكس fast (سريع) هو slow (بطيء).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">slow</span>. عكس fast (سريع) هو slow (بطيء).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">slow</span>. عكس fast (سريع) هو slow (بطيء).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">slow</span>. عكس fast (سريع) هو slow (بطيء)."
+     "صح. الصفة ما بتتغيرش: small تفضل small حتى مع الجمع.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>. الصفة ما بتتغيرش: small تفضل small حتى مع الجمع.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>. الصفة ما بتتغيرش: small تفضل small حتى مع الجمع.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>. الصفة ما بتتغيرش: small تفضل small حتى مع الجمع."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">slow</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is the opposite of \"fast\"?</div><div class=\"ar-sub\">إيه عكس \"fast\"؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>"
    }
   ]
  },
@@ -16570,266 +16418,254 @@ window.EXAMS=[
    {
     "id": "c2-u7-exam:1",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Where ___ she work?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u7-l6",
+    "lt": "الأسئلة (Do / Does) Questions",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">___ she work?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">do</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">does</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Do</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Does</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Is</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Are</span>"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">does</span>. مع she بنقول Where does she...?",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">does</span>. مع she بنقول Where does she...?",
-     "صح. مع she بنقول Where does she...?",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">does</span>. مع she بنقول Where does she...?"
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Does</span>. مع she بنبدأ بـ Does.",
+     "صح. مع she بنبدأ بـ Does.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Does</span>. مع she بنبدأ بـ Does.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Does</span>. مع she بنبدأ بـ Does."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">does</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Where ___ she work?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Does</span>"
    },
    {
     "id": "c2-u7-exam:2",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c2-u7-l4",
+    "lt": "هو بيعمل... (إضافة s) He eats, she eats",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">My sister ___ bread.</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buy</span> <small style=\"opacity:.8\">يشتري</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sell</span> <small style=\"opacity:.8\">يبيع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">close</span> <small style=\"opacity:.8\">يقفل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">open</span> <small style=\"opacity:.8\">يفتح</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eating</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am eat</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">open</span>. open يعني يفتح.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">open</span>. open يعني يفتح.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">open</span>. open يعني يفتح.",
-     "صح. open يعني يفتح."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>. My sister يعني هي (واحدة) فنزود s: eats.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>. My sister يعني هي (واحدة) فنزود s: eats.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>. My sister يعني هي (واحدة) فنزود s: eats.",
+     "صح. My sister يعني هي (واحدة) فنزود s: eats."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">open</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>"
    },
    {
     "id": "c2-u7-exam:3",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"ياكل\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"ياكل\"؟</div>",
+    "l": "c2-u7-l2",
+    "lt": "أفعال يومية 2 Daily verbs 2",
+    "q": "<div style=\"text-align:center\"><img src=\"img/run.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">write</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">morning</span> <small style=\"opacity:.8\">الصبح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wake up</span> <small style=\"opacity:.8\">يصحى</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span> <small style=\"opacity:.8\">ياكل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">run</span> <small style=\"opacity:.8\">يجري</small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. ياكل بالإنجليزي eat.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. ياكل بالإنجليزي eat.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. ياكل بالإنجليزي eat.",
-     "صح. ياكل بالإنجليزي eat."
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">run</span> معناها يجري",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">run</span> معناها يجري",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">run</span> معناها يجري",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">run</span> معناها يجري"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"ياكل\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"ياكل\"؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">run</span> معناها يجري"
    },
    {
     "id": "c2-u7-exam:4",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c2-u7-l5",
+    "lt": "النفي (do not / does not) Negative",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"هما مش\" in English?</div><div class=\"ar-sub\">إزاي تقول «هما مش» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">breakfast</span> <small style=\"opacity:.8\">فطار</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">night</span> <small style=\"opacity:.8\">بالليل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wake up</span> <small style=\"opacity:.8\">يصحى</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sell</span> <small style=\"opacity:.8\">يبيع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">They don't</span> <small style=\"opacity:.8\">هما مش</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">stand</span> <small style=\"opacity:.8\">يقف</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">morning</span> <small style=\"opacity:.8\">الصبح</small>"
     ],
     "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">night</span>. night يعني بالليل.",
-     "صح. night يعني بالليل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">night</span>. night يعني بالليل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">night</span>. night يعني بالليل."
+     "غلط. الصح هو They don't. «هما مش» بالإنجليزي They don't.",
+     "صح. «هما مش» بالإنجليزي They don't.",
+     "غلط. الصح هو They don't. «هما مش» بالإنجليزي They don't.",
+     "غلط. الصح هو They don't. «هما مش» بالإنجليزي They don't."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">night</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«هما مش» بالإنجليزي They don't"
    },
    {
     "id": "c2-u7-exam:5",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">He ___ to work.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u7-l7",
+    "lt": "يومي My day",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"برجع البيت\" in English?</div><div class=\"ar-sub\">إزاي تقول «برجع البيت» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">going</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">doing</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">goes</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">go</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I come home</span> <small style=\"opacity:.8\">برجع البيت</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">run</span> <small style=\"opacity:.8\">يجري</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I eat dinner</span> <small style=\"opacity:.8\">باتعشى</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dinner</span> <small style=\"opacity:.8\">عشا</small>"
     ],
-    "a": 2,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">goes</span>. go بتنتهي بـ o فنزود es: goes.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">goes</span>. go بتنتهي بـ o فنزود es: goes.",
-     "صح. go بتنتهي بـ o فنزود es: goes.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">goes</span>. go بتنتهي بـ o فنزود es: goes."
+     "صح. «برجع البيت» بالإنجليزي I come home.",
+     "غلط. الصح هو I come home. «برجع البيت» بالإنجليزي I come home.",
+     "غلط. الصح هو I come home. «برجع البيت» بالإنجليزي I come home.",
+     "غلط. الصح هو I come home. «برجع البيت» بالإنجليزي I come home."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">goes</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">He ___ to work.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "«برجع البيت» بالإنجليزي I come home"
    },
    {
     "id": "c2-u7-exam:6",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"يقفل\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"يقفل\"؟</div>",
+    "l": "c2-u7-l3",
+    "lt": "أنا بعمل... (الحاضر البسيط) I eat, you eat",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which sentence is correct?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sell</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">run</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">close</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">walk</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am go home.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I goes home.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I go home.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I going home.</span>"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">close</span>. يقفل بالإنجليزي close.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">close</span>. يقفل بالإنجليزي close.",
-     "صح. يقفل بالإنجليزي close.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">close</span>. يقفل بالإنجليزي close."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I go home.</span>. مع I الفعل زي ما هو: I go.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I go home.</span>. مع I الفعل زي ما هو: I go.",
+     "صح. مع I الفعل زي ما هو: I go.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I go home.</span>. مع I الفعل زي ما هو: I go."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">close</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"يقفل\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"يقفل\"؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">I go home.</span>"
    },
    {
     "id": "c2-u7-exam:7",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">My sister ___ bread.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u7-l4",
+    "lt": "هو بيعمل... (إضافة s) He eats, she eats",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">My brother ___ in a shop.</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am eat</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eating</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">works</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">working</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">are work</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">work</span>"
     ],
     "a": 0,
     "ex": [
-     "صح. My sister يعني هي (واحدة) فنزود s: eats.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>. My sister يعني هي (واحدة) فنزود s: eats.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>. My sister يعني هي (واحدة) فنزود s: eats.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>. My sister يعني هي (واحدة) فنزود s: eats."
+     "صح. My brother يعني هو (شخص واحد) فنزود s: works.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">works</span>. My brother يعني هو (شخص واحد) فنزود s: works.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">works</span>. My brother يعني هو (شخص واحد) فنزود s: works.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">works</span>. My brother يعني هو (شخص واحد) فنزود s: works."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">My sister ___ bread.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">works</span>"
    },
    {
     "id": "c2-u7-exam:8",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which sentence is correct?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u7-l3",
+    "lt": "أنا بعمل... (الحاضر البسيط) I eat, you eat",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">They ___ at night.</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He does not goes.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He not go.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He do not go.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He does not go.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">are sleep</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleeps</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleeping</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">He does not go.</span>. بعد does not الفعل من غير s: go.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">He does not go.</span>. بعد does not الفعل من غير s: go.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">He does not go.</span>. بعد does not الفعل من غير s: go.",
-     "صح. بعد does not الفعل من غير s: go."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>. مع They الفعل من غير إضافة: They sleep.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>. مع They الفعل من غير إضافة: They sleep.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>. مع They الفعل من غير إضافة: They sleep.",
+     "صح. مع They الفعل من غير إضافة: They sleep."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">He does not go.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which sentence is correct?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>"
    },
    {
     "id": "c2-u7-exam:9",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c2-u7-l1",
+    "lt": "أفعال يومية 1 Daily verbs 1",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"drink\" mean?</div><div class=\"ar-sub\">«drink» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">write</span> <small style=\"opacity:.8\">يكتب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span> <small style=\"opacity:.8\">ياكل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span> <small style=\"opacity:.8\">ينام</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span> <small style=\"opacity:.8\">يشرب</small>"
+     "يشرب",
+     "يجي",
+     "فطار",
+     "يقفل"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. eat يعني ياكل.",
-     "صح. eat يعني ياكل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. eat يعني ياكل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. eat يعني ياكل."
+     "صح. «drink» يعني يشرب.",
+     "غلط. الصح هو يشرب. «drink» يعني يشرب.",
+     "غلط. الصح هو يشرب. «drink» يعني يشرب.",
+     "غلط. الصح هو يشرب. «drink» يعني يشرب."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«drink» يعني يشرب"
    },
    {
     "id": "c2-u7-exam:10",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I ___ bread.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u7-l5",
+    "lt": "النفي (do not / does not) Negative",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">He ___ eat fish.</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am eat</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eats</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eating</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">not</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">do not</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is not</span>"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. مع I بنقول الفعل زي ما هو: I eat.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. مع I بنقول الفعل زي ما هو: I eat.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. مع I بنقول الفعل زي ما هو: I eat.",
-     "صح. مع I بنقول الفعل زي ما هو: I eat."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>. مع He بنقول does not.",
+     "صح. مع He بنقول does not.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>. مع He بنقول does not.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>. مع He بنقول does not."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I ___ bread.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>"
    },
    {
     "id": "c2-u7-exam:11",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">You ___ tea.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u7-l1",
+    "lt": "أفعال يومية 1 Daily verbs 1",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة معناها \"ياكل\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which word means \"ياكل\"?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is drink</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drinking</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drinks</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">write</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>"
     ],
-    "a": 2,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>. مع You بنقول الفعل زي ما هو: You drink.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>. مع You بنقول الفعل زي ما هو: You drink.",
-     "صح. مع You بنقول الفعل زي ما هو: You drink.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>. مع You بنقول الفعل زي ما هو: You drink."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. ياكل بالإنجليزي eat.",
+     "صح. ياكل بالإنجليزي eat.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. ياكل بالإنجليزي eat.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. ياكل بالإنجليزي eat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">You ___ tea.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>"
    },
    {
     "id": "c2-u7-exam:12",
     "c": "basics",
-    "l": "c2-u7-exam",
-    "lt": "امتحان الوحدة 7",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">She does not ___ coffee.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u7-l2",
+    "lt": "أفعال يومية 2 Daily verbs 2",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يجري\" in English?</div><div class=\"ar-sub\">إزاي تقول «يجري» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drank</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drinking</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drinks</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">breakfast</span> <small style=\"opacity:.8\">فطار</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span> <small style=\"opacity:.8\">يشرب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">read</span> <small style=\"opacity:.8\">يقرا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">run</span> <small style=\"opacity:.8\">يجري</small>"
     ],
-    "a": 1,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>. بعد does not الفعل من غير s: drink.",
-     "صح. بعد does not الفعل من غير s: drink.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>. بعد does not الفعل من غير s: drink.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>. بعد does not الفعل من غير s: drink."
+     "غلط. الصح هو run. «يجري» بالإنجليزي run.",
+     "غلط. الصح هو run. «يجري» بالإنجليزي run.",
+     "غلط. الصح هو run. «يجري» بالإنجليزي run.",
+     "صح. «يجري» بالإنجليزي run."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">She does not ___ coffee.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "«يجري» بالإنجليزي run"
    }
   ]
  },
@@ -16847,57 +16683,34 @@ window.EXAMS=[
    {
     "id": "c2-u8-exam:1",
     "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c2-u8-l4",
+    "lt": "أسأل عن مكان Asking the way",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"امشي على طول\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"امشي على طول.\" in English?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span> <small style=\"opacity:.8\">اتفضل الفلوس.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span> <small style=\"opacity:.8\">اتفضل.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is ten pounds.</span> <small style=\"opacity:.8\">ده بعشرة جنيه.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">How much is this?</span> <small style=\"opacity:.8\">ده بكام؟</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Turn right.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is there.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Turn left.</span>"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span>. Here you are. يعني اتفضل.",
-     "صح. Here you are. يعني اتفضل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span>. Here you are. يعني اتفضل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span>. Here you are. يعني اتفضل."
+     "صح. \"امشي على طول\" بالإنجليزي: Go straight.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>. \"امشي على طول\" بالإنجليزي: Go straight.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>. \"امشي على طول\" بالإنجليزي: Go straight.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>. \"امشي على طول\" بالإنجليزي: Go straight."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>"
    },
    {
     "id": "c2-u8-exam:2",
     "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Excuse me.</span> <small style=\"opacity:.8\">لو سمحت (لفت انتباه)</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Can you help me?</span> <small style=\"opacity:.8\">ممكن تساعدني؟</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span> <small style=\"opacity:.8\">أيوه، طبعا.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">You are welcome.</span> <small style=\"opacity:.8\">العفو.</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Can you help me?</span>. Can you help me? يعني ممكن تساعدني؟.",
-     "صح. Can you help me? يعني ممكن تساعدني؟.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Can you help me?</span>. Can you help me? يعني ممكن تساعدني؟.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Can you help me?</span>. Can you help me? يعني ممكن تساعدني؟."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Can you help me?</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
-   },
-   {
-    "id": "c2-u8-exam:3",
-    "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">\"And you?\" means:</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u8-l7",
+    "lt": "أول مقابلة First meeting",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">\"And you?\" means:</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">وانت؟</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ليه؟</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">فين؟</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ليه؟</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">إيه ده؟</span>"
     ],
     "a": 0,
@@ -16907,108 +16720,19 @@ window.EXAMS=[
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">وانت؟</span>. And you? = وانت؟",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">وانت؟</span>. And you? = وانت؟"
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">وانت؟</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">\"And you?\" means:</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">وانت؟</span>"
    },
    {
-    "id": "c2-u8-exam:4",
+    "id": "c2-u8-exam:3",
     "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c2-u8-l1",
+    "lt": "التحيات Greetings",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"عامل إيه؟\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"عامل إيه؟\" in English?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is near.</span> <small style=\"opacity:.8\">هو قريب.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is there.</span> <small style=\"opacity:.8\">هو هناك (بعيد شوية).</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span> <small style=\"opacity:.8\">امشي على طول.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Where is the bank?</span> <small style=\"opacity:.8\">البنك فين؟</small>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>. Go straight. يعني امشي على طول.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>. Go straight. يعني امشي على طول.",
-     "صح. Go straight. يعني امشي على طول.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>. Go straight. يعني امشي على طول."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
-   },
-   {
-    "id": "c2-u8-exam:5",
-    "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Sorry.</span> <small style=\"opacity:.8\">آسف.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span> <small style=\"opacity:.8\">أيوه، طبعا.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">You are welcome.</span> <small style=\"opacity:.8\">العفو.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Can you help me?</span> <small style=\"opacity:.8\">ممكن تساعدني؟</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span>. Yes, of course. يعني أيوه، طبعا.",
-     "صح. Yes, of course. يعني أيوه، طبعا.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span>. Yes, of course. يعني أيوه، طبعا.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span>. Yes, of course. يعني أيوه، طبعا."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
-   },
-   {
-    "id": "c2-u8-exam:6",
-    "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Hello, who is this?</span> <small style=\"opacity:.8\">ألو، مين معايا؟</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Can I speak to Ali?</span> <small style=\"opacity:.8\">ممكن أكلم علي؟</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">This is Zayed.</span> <small style=\"opacity:.8\">أنا زايد.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">My number is here.</span> <small style=\"opacity:.8\">رقمي هنا.</small>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. Hello, who is this? يعني ألو، مين معايا؟.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Hello, who is this?</span>. Hello, who is this? يعني ألو، مين معايا؟.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Hello, who is this?</span>. Hello, who is this? يعني ألو، مين معايا؟.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Hello, who is this?</span>. Hello, who is this? يعني ألو، مين معايا؟."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Hello, who is this?</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
-   },
-   {
-    "id": "c2-u8-exam:7",
-    "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ممكن أكلم علي؟\" in English?</div><div class=\"ar-sub\">إزاي تقول \"ممكن أكلم علي؟\" بالإنجليزي؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Can I speak to Ali?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Hello, who is this?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Goodbye.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Call me later.</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. \"ممكن أكلم علي؟\" بالإنجليزي: Can I speak to Ali?.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Can I speak to Ali?</span>. \"ممكن أكلم علي؟\" بالإنجليزي: Can I speak to Ali?.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Can I speak to Ali?</span>. \"ممكن أكلم علي؟\" بالإنجليزي: Can I speak to Ali?.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Can I speak to Ali?</span>. \"ممكن أكلم علي؟\" بالإنجليزي: Can I speak to Ali?."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Can I speak to Ali?</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ممكن أكلم علي؟\" in English?</div><div class=\"ar-sub\">إزاي تقول \"ممكن أكلم علي؟\" بالإنجليزي؟</div>"
-   },
-   {
-    "id": "c2-u8-exam:8",
-    "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"عامل إيه؟\" in English?</div><div class=\"ar-sub\">إزاي تقول \"عامل إيه؟\" بالإنجليزي؟</div>",
-    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Nice to meet you.</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Good night.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Good evening.</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">How are you?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Nice to meet you.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Good evening.</span>"
     ],
     "a": 2,
     "ex": [
@@ -17017,96 +16741,196 @@ window.EXAMS=[
      "صح. \"عامل إيه؟\" بالإنجليزي: How are you?.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">How are you?</span>. \"عامل إيه؟\" بالإنجليزي: How are you?."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">How are you?</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"عامل إيه؟\" in English?</div><div class=\"ar-sub\">إزاي تقول \"عامل إيه؟\" بالإنجليزي؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">How are you?</span>"
+   },
+   {
+    "id": "c2-u8-exam:4",
+    "c": "basics",
+    "l": "c2-u8-l6",
+    "lt": "عند الدكتور At the doctor",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"head\" mean?</div><div class=\"ar-sub\">«head» يعني إيه؟</div>",
+    "o": [
+     "دوا",
+     "معدة",
+     "رجل",
+     "راس"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو راس. «head» يعني راس.",
+     "غلط. الصح هو راس. «head» يعني راس.",
+     "غلط. الصح هو راس. «head» يعني راس.",
+     "صح. «head» يعني راس."
+    ],
+    "why": "«head» يعني راس"
+   },
+   {
+    "id": "c2-u8-exam:5",
+    "c": "basics",
+    "l": "c2-u8-l2",
+    "lt": "أدب وكلام مؤدب Polite words",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"أيوه، طبعا\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"أيوه، طبعا.\" in English?</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I do not understand.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Can you help me?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Excuse me.</span>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span>. \"أيوه، طبعا\" بالإنجليزي: Yes, of course.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span>. \"أيوه، طبعا\" بالإنجليزي: Yes, of course.",
+     "صح. \"أيوه، طبعا\" بالإنجليزي: Yes, of course.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span>. \"أيوه، طبعا\" بالإنجليزي: Yes, of course."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, of course.</span>"
+   },
+   {
+    "id": "c2-u8-exam:6",
+    "c": "basics",
+    "l": "c2-u8-l5",
+    "lt": "في التليفون On the phone",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"Can I speak\" mean?</div><div class=\"ar-sub\">«Can I speak» يعني إيه؟</div>",
+    "o": [
+     "ممكن أكلم",
+     "لو سمحت (لفت انتباه)",
+     "راس",
+     "دوا"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «Can I speak» يعني ممكن أكلم.",
+     "غلط. الصح هو ممكن أكلم. «Can I speak» يعني ممكن أكلم.",
+     "غلط. الصح هو ممكن أكلم. «Can I speak» يعني ممكن أكلم.",
+     "غلط. الصح هو ممكن أكلم. «Can I speak» يعني ممكن أكلم."
+    ],
+    "why": "«Can I speak» يعني ممكن أكلم"
+   },
+   {
+    "id": "c2-u8-exam:7",
+    "c": "basics",
+    "l": "c2-u8-l3",
+    "lt": "في المحل Shopping",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"عندك مياه؟\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"عندك مياه؟\" in English?</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">How much is this?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is ten pounds.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is too expensive.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Do you have water?</span>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Do you have water?</span>. \"عندك مياه؟\" بالإنجليزي: Do you have water?.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Do you have water?</span>. \"عندك مياه؟\" بالإنجليزي: Do you have water?.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Do you have water?</span>. \"عندك مياه؟\" بالإنجليزي: Do you have water?.",
+     "صح. \"عندك مياه؟\" بالإنجليزي: Do you have water?."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Do you have water?</span>"
+   },
+   {
+    "id": "c2-u8-exam:8",
+    "c": "basics",
+    "l": "c2-u8-l1",
+    "lt": "التحيات Greetings",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"أنا كويس، الحمد لله، متشكر\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"أنا كويس، الحمد لله، متشكر.\" in English?</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Hello.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Good night.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">How are you?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span>. \"أنا كويس، الحمد لله، متشكر\" بالإنجليزي: I am fine, thank you.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span>. \"أنا كويس، الحمد لله، متشكر\" بالإنجليزي: I am fine, thank you.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span>. \"أنا كويس، الحمد لله، متشكر\" بالإنجليزي: I am fine, thank you.",
+     "صح. \"أنا كويس، الحمد لله، متشكر\" بالإنجليزي: I am fine, thank you."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span>"
    },
    {
     "id": "c2-u8-exam:9",
     "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"اتفضل.\" in English?</div><div class=\"ar-sub\">إزاي تقول \"اتفضل\" بالإنجليزي؟</div>",
+    "l": "c2-u8-l5",
+    "lt": "في التليفون On the phone",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ممكن أكلم\" in English?</div><div class=\"ar-sub\">إزاي تقول «ممكن أكلم» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want this.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Do you have water?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Can I have two, please?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Can I speak</span> <small style=\"opacity:.8\">ممكن أكلم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">head</span> <small style=\"opacity:.8\">راس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">medicine</span> <small style=\"opacity:.8\">دوا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Excuse me.</span> <small style=\"opacity:.8\">لو سمحت (لفت انتباه)</small>"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span>. \"اتفضل\" بالإنجليزي: Here you are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span>. \"اتفضل\" بالإنجليزي: Here you are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span>. \"اتفضل\" بالإنجليزي: Here you are.",
-     "صح. \"اتفضل\" بالإنجليزي: Here you are."
+     "صح. «ممكن أكلم» بالإنجليزي Can I speak.",
+     "غلط. الصح هو Can I speak. «ممكن أكلم» بالإنجليزي Can I speak.",
+     "غلط. الصح هو Can I speak. «ممكن أكلم» بالإنجليزي Can I speak.",
+     "غلط. الصح هو Can I speak. «ممكن أكلم» بالإنجليزي Can I speak."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"اتفضل.\" in English?</div><div class=\"ar-sub\">إزاي تقول \"اتفضل\" بالإنجليزي؟</div>"
+    "why": "«ممكن أكلم» بالإنجليزي Can I speak"
    },
    {
     "id": "c2-u8-exam:10",
     "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"امشي على طول.\" in English?</div><div class=\"ar-sub\">إزاي تقول \"امشي على طول\" بالإنجليزي؟</div>",
+    "l": "c2-u8-l3",
+    "lt": "في المحل Shopping",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"اتفضل الفلوس\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"اتفضل الفلوس.\" in English?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Turn right.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is there.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Turn left.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Do you have water?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want this.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">How much is this?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>. \"امشي على طول\" بالإنجليزي: Go straight.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>. \"امشي على طول\" بالإنجليزي: Go straight.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>. \"امشي على طول\" بالإنجليزي: Go straight.",
-     "صح. \"امشي على طول\" بالإنجليزي: Go straight."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>. \"اتفضل الفلوس\" بالإنجليزي: Here is the money.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>. \"اتفضل الفلوس\" بالإنجليزي: Here is the money.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>. \"اتفضل الفلوس\" بالإنجليزي: Here is the money.",
+     "صح. \"اتفضل الفلوس\" بالإنجليزي: Here is the money."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"امشي على طول.\" in English?</div><div class=\"ar-sub\">إزاي تقول \"امشي على طول\" بالإنجليزي؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>"
    },
    {
     "id": "c2-u8-exam:11",
     "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c2-u8-l4",
+    "lt": "أسأل عن مكان Asking the way",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"هو هنا\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"هو هنا.\" in English?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Goodbye.</span> <small style=\"opacity:.8\">مع السلامة.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">How are you?</span> <small style=\"opacity:.8\">عامل إيه؟</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Good evening.</span> <small style=\"opacity:.8\">مساء الخير.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span> <small style=\"opacity:.8\">أنا كويس، الحمد لله، متشكر.</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Turn right.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is here.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is near.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Where is the bank?</span>"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span>. I am fine, thank you. يعني أنا كويس، الحمد لله، متشكر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span>. I am fine, thank you. يعني أنا كويس، الحمد لله، متشكر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span>. I am fine, thank you. يعني أنا كويس، الحمد لله، متشكر.",
-     "صح. I am fine, thank you. يعني أنا كويس، الحمد لله، متشكر."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is here.</span>. \"هو هنا\" بالإنجليزي: It is here.",
+     "صح. \"هو هنا\" بالإنجليزي: It is here.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is here.</span>. \"هو هنا\" بالإنجليزي: It is here.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is here.</span>. \"هو هنا\" بالإنجليزي: It is here."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am fine, thank you.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is here.</span>"
    },
    {
     "id": "c2-u8-exam:12",
     "c": "basics",
-    "l": "c2-u8-exam",
-    "lt": "امتحان الوحدة 8",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c2-u8-l2",
+    "lt": "أدب وكلام مؤدب Polite words",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"آسف\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"آسف.\" in English?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">head</span> <small style=\"opacity:.8\">راس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">medicine</span> <small style=\"opacity:.8\">دوا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">stomach</span> <small style=\"opacity:.8\">معدة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hand</span> <small style=\"opacity:.8\">إيد</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">You are welcome.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I do not understand.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Sorry.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Please.</span>"
     ],
-    "a": 0,
+    "a": 2,
     "ex": [
-     "صح. head يعني راس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">head</span>. head يعني راس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">head</span>. head يعني راس.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">head</span>. head يعني راس."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Sorry.</span>. \"آسف\" بالإنجليزي: Sorry.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Sorry.</span>. \"آسف\" بالإنجليزي: Sorry.",
+     "صح. \"آسف\" بالإنجليزي: Sorry.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Sorry.</span>. \"آسف\" بالإنجليزي: Sorry."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">head</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Sorry.</span>"
    }
   ]
  },
@@ -17124,882 +16948,840 @@ window.EXAMS=[
    {
     "id": "c2-final-exam:1",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u5-l1",
+    "lt": "أكل وشرب تاني More food and drink",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"sugar\" mean?</div><div class=\"ar-sub\">«sugar» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span> <small style=\"opacity:.8\">شاي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span> <small style=\"opacity:.8\">بيضة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span> <small style=\"opacity:.8\">تفاحة</small>"
+     "مستشفى",
+     "مدرسة",
+     "شارع",
+     "سكر"
     ],
-    "a": 0,
+    "a": 3,
     "ex": [
-     "صح. tea يعني شاي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span>. tea يعني شاي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span>. tea يعني شاي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span>. tea يعني شاي."
+     "غلط. الصح هو سكر. «sugar» يعني سكر.",
+     "غلط. الصح هو سكر. «sugar» يعني سكر.",
+     "غلط. الصح هو سكر. «sugar» يعني سكر.",
+     "صح. «sugar» يعني سكر."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "«sugar» يعني سكر"
    },
    {
     "id": "c2-final-exam:2",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">She ___ my sister.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "l": "c2-u7-l1",
+    "lt": "أفعال يومية 1 Daily verbs 1",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"work\" mean?</div><div class=\"ar-sub\">«work» يعني إيه؟</div>",
+    "o": [
+     "فطار",
+     "يشتغل",
+     "يجري",
+     "باتعشى"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو يشتغل. «work» يعني يشتغل.",
+     "صح. «work» يعني يشتغل.",
+     "غلط. الصح هو يشتغل. «work» يعني يشتغل.",
+     "غلط. الصح هو يشتغل. «work» يعني يشتغل."
+    ],
+    "why": "«work» يعني يشتغل"
+   },
+   {
+    "id": "c2-final-exam:3",
+    "c": "basics",
+    "l": "c2-u6-l2",
+    "lt": "عكس الكلمة Opposites",
+    "q": "<div style=\"text-align:center\"><img src=\"img/good.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pink</span> <small style=\"opacity:.8\">وردي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">green</span> <small style=\"opacity:.8\">أخضر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">white</span> <small style=\"opacity:.8\">أبيض</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> <small style=\"opacity:.8\"></small>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> معناها ",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> معناها "
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> معناها "
+   },
+   {
+    "id": "c2-final-exam:4",
+    "c": "basics",
+    "l": "c2-u8-l3",
+    "lt": "في المحل Shopping",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"اتفضل الفلوس\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"اتفضل الفلوس.\" in English?</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Do you have water?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want this.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">How much is this?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>. \"اتفضل الفلوس\" بالإنجليزي: Here is the money.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>. \"اتفضل الفلوس\" بالإنجليزي: Here is the money.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>. \"اتفضل الفلوس\" بالإنجليزي: Here is the money.",
+     "صح. \"اتفضل الفلوس\" بالإنجليزي: Here is the money."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here is the money.</span>"
+   },
+   {
+    "id": "c2-final-exam:5",
+    "c": "basics",
+    "l": "c2-u3-l2",
+    "lt": "ناس People",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة معناها \"بنت\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which word means \"بنت\"?</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">child</span> <small style=\"opacity:.8\">طفل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span> <small style=\"opacity:.8\">بنت صغيرة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">boy</span> <small style=\"opacity:.8\">ولد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">student</span> <small style=\"opacity:.8\">طالب</small>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span>. بنت بالإنجليزي girl.",
+     "صح. بنت بالإنجليزي girl.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span>. بنت بالإنجليزي girl.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span>. بنت بالإنجليزي girl."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">girl</span>"
+   },
+   {
+    "id": "c2-final-exam:6",
+    "c": "basics",
+    "l": "c2-u1-l1",
+    "lt": "البيت The house",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"باب\" in English?</div><div class=\"ar-sub\">إزاي تقول «باب» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">door</span> <small style=\"opacity:.8\">باب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bag</span> <small style=\"opacity:.8\">شنطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bed</span> <small style=\"opacity:.8\">سرير</small>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو door. «باب» بالإنجليزي door.",
+     "صح. «باب» بالإنجليزي door.",
+     "غلط. الصح هو door. «باب» بالإنجليزي door.",
+     "غلط. الصح هو door. «باب» بالإنجليزي door."
+    ],
+    "why": "«باب» بالإنجليزي door"
+   },
+   {
+    "id": "c2-final-exam:7",
+    "c": "basics",
+    "l": "c2-u3-l1",
+    "lt": "العيلة Family",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"father\" mean?</div><div class=\"ar-sub\">«father» يعني إيه؟</div>",
+    "o": [
+     "ولد",
+     "أخت",
+     "أب",
+     "طفل"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو أب. «father» يعني أب.",
+     "غلط. الصح هو أب. «father» يعني أب.",
+     "صح. «father» يعني أب.",
+     "غلط. الصح هو أب. «father» يعني أب."
+    ],
+    "why": "«father» يعني أب"
+   },
+   {
+    "id": "c2-final-exam:8",
+    "c": "basics",
+    "l": "c2-u4-l3",
+    "lt": "العشرات Tens",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"twenty\" mean?</div><div class=\"ar-sub\">«twenty» يعني إيه؟</div>",
+    "o": [
+     "عشرين",
+     "سبعتاشر",
+     "حداشر",
+     "أربعتاشر"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «twenty» يعني عشرين.",
+     "غلط. الصح هو عشرين. «twenty» يعني عشرين.",
+     "غلط. الصح هو عشرين. «twenty» يعني عشرين.",
+     "غلط. الصح هو عشرين. «twenty» يعني عشرين."
+    ],
+    "why": "«twenty» يعني عشرين"
+   },
+   {
+    "id": "c2-final-exam:9",
+    "c": "basics",
+    "l": "c2-u4-l5",
+    "lt": "شهور السنة Months",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"October\" mean?</div><div class=\"ar-sub\">«October» يعني إيه؟</div>",
+    "o": [
+     "عشرة",
+     "خمستاشر",
+     "أربعتاشر",
+     "أكتوبر"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو أكتوبر. «October» يعني أكتوبر.",
+     "غلط. الصح هو أكتوبر. «October» يعني أكتوبر.",
+     "غلط. الصح هو أكتوبر. «October» يعني أكتوبر.",
+     "صح. «October» يعني أكتوبر."
+    ],
+    "why": "«October» يعني أكتوبر"
+   },
+   {
+    "id": "c2-final-exam:10",
+    "c": "basics",
+    "l": "c2-u1-l2",
+    "lt": "حاجات في إيدك Things in your hand",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"إزازة\" in English?</div><div class=\"ar-sub\">إزاي تقول «إزازة» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bottle</span> <small style=\"opacity:.8\">إزازة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">watch</span> <small style=\"opacity:.8\">ساعة إيد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">window</span> <small style=\"opacity:.8\">شباك</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">spoon</span> <small style=\"opacity:.8\">معلقة</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «إزازة» بالإنجليزي bottle.",
+     "غلط. الصح هو bottle. «إزازة» بالإنجليزي bottle.",
+     "غلط. الصح هو bottle. «إزازة» بالإنجليزي bottle.",
+     "غلط. الصح هو bottle. «إزازة» بالإنجليزي bottle."
+    ],
+    "why": "«إزازة» بالإنجليزي bottle"
+   },
+   {
+    "id": "c2-final-exam:11",
+    "c": "basics",
+    "l": "c2-u1-l3",
+    "lt": "الأكل والشرب Food and drink",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"عيش\" in English?</div><div class=\"ar-sub\">إزاي تقول «عيش» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">rice</span> <small style=\"opacity:.8\">رز</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bread</span> <small style=\"opacity:.8\">عيش</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bottle</span> <small style=\"opacity:.8\">إزازة</small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو bread. «عيش» بالإنجليزي bread.",
+     "غلط. الصح هو bread. «عيش» بالإنجليزي bread.",
+     "صح. «عيش» بالإنجليزي bread.",
+     "غلط. الصح هو bread. «عيش» بالإنجليزي bread."
+    ],
+    "why": "«عيش» بالإنجليزي bread"
+   },
+   {
+    "id": "c2-final-exam:12",
+    "c": "basics",
+    "l": "c2-u2-l5",
+    "lt": "اسمك وسنك وبلدك Name, age, country",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">\"My name is Ali\" means...</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">عندي 30 سنة</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">انا من مصر</span>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. My name is يعني اسمي، وAli هو الاسم.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>. My name is يعني اسمي، وAli هو الاسم.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>. My name is يعني اسمي، وAli هو الاسم."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>"
+   },
+   {
+    "id": "c2-final-exam:13",
+    "c": "basics",
+    "l": "c2-u4-l3",
+    "lt": "العشرات Tens",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"تسعين\" in English?</div><div class=\"ar-sub\">إزاي تقول «تسعين» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ninety</span> <small style=\"opacity:.8\">تسعين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">March</span> <small style=\"opacity:.8\">مارس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thirteen</span> <small style=\"opacity:.8\">تلتاشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thursday</span> <small style=\"opacity:.8\">الخميس</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «تسعين» بالإنجليزي ninety.",
+     "غلط. الصح هو ninety. «تسعين» بالإنجليزي ninety.",
+     "غلط. الصح هو ninety. «تسعين» بالإنجليزي ninety.",
+     "غلط. الصح هو ninety. «تسعين» بالإنجليزي ninety."
+    ],
+    "why": "«تسعين» بالإنجليزي ninety"
+   },
+   {
+    "id": "c2-final-exam:14",
+    "c": "basics",
+    "l": "c2-u4-l4",
+    "lt": "أيام الأسبوع Days of the week",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"Sunday\" mean?</div><div class=\"ar-sub\">«Sunday» يعني إيه؟</div>",
+    "o": [
+     "واحد",
+     "الأحد",
+     "الأربع",
+     "السبت"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو الأحد. «Sunday» يعني الأحد.",
+     "صح. «Sunday» يعني الأحد.",
+     "غلط. الصح هو الأحد. «Sunday» يعني الأحد.",
+     "غلط. الصح هو الأحد. «Sunday» يعني الأحد."
+    ],
+    "why": "«Sunday» يعني الأحد"
+   },
+   {
+    "id": "c2-final-exam:15",
+    "c": "basics",
+    "l": "c2-u7-l7",
+    "lt": "يومي My day",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">I eat ___ at seven in the morning.</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">breakfast</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">work</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">night</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. الأكل الصبح اسمه breakfast.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">breakfast</span>. الأكل الصبح اسمه breakfast.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">breakfast</span>. الأكل الصبح اسمه breakfast.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">breakfast</span>. الأكل الصبح اسمه breakfast."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">breakfast</span>"
+   },
+   {
+    "id": "c2-final-exam:16",
+    "c": "basics",
+    "l": "c2-u7-l2",
+    "lt": "أفعال يومية 2 Daily verbs 2",
+    "q": "<div style=\"text-align:center\"><img src=\"img/walk.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">walk</span> <small style=\"opacity:.8\">يمشي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lunch</span> <small style=\"opacity:.8\">الغدا (وجبة الضهر)</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wake up</span> <small style=\"opacity:.8\">يصحى</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span> <small style=\"opacity:.8\">ياكل</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">walk</span> معناها يمشي",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">walk</span> معناها يمشي",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">walk</span> معناها يمشي",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">walk</span> معناها يمشي"
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">walk</span> معناها يمشي"
+   },
+   {
+    "id": "c2-final-exam:17",
+    "c": "basics",
+    "l": "c2-u1-l5",
+    "lt": "هل ده...؟ نعم / لا Is this a...? Yes / No",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الرد الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Is this a door? (picture: a door)</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, a door.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">This is a door?</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">No, it is not.</span>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. السؤال عن الشيء ده بالظبط، فنرد Yes, it is.",
+     "صح. السؤال عن الشيء ده بالظبط، فنرد Yes, it is.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. السؤال عن الشيء ده بالظبط، فنرد Yes, it is.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. السؤال عن الشيء ده بالظبط، فنرد Yes, it is."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>"
+   },
+   {
+    "id": "c2-final-exam:18",
+    "c": "basics",
+    "l": "c2-u2-l3",
+    "lt": "احنا وهم (We / They) We are / They are",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">They ___ boys.</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">be</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. They معاها are.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. They معاها are.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. They معاها are.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. They معاها are."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>"
+   },
+   {
+    "id": "c2-final-exam:19",
+    "c": "basics",
+    "l": "c2-u4-l2",
+    "lt": "الأرقام من 11 لـ 20 Numbers 11-20",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"thirteen\" mean?</div><div class=\"ar-sub\">«thirteen» يعني إيه؟</div>",
+    "o": [
+     "حداشر",
+     "الأحد",
+     "عشرين",
+     "تلتاشر"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو تلتاشر. «thirteen» يعني تلتاشر.",
+     "غلط. الصح هو تلتاشر. «thirteen» يعني تلتاشر.",
+     "غلط. الصح هو تلتاشر. «thirteen» يعني تلتاشر.",
+     "صح. «thirteen» يعني تلتاشر."
+    ],
+    "why": "«thirteen» يعني تلتاشر"
+   },
+   {
+    "id": "c2-final-exam:20",
+    "c": "basics",
+    "l": "c2-u4-l5",
+    "lt": "شهور السنة Months",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ديسمبر\" in English?</div><div class=\"ar-sub\">إزاي تقول «ديسمبر» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">December</span> <small style=\"opacity:.8\">ديسمبر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Tuesday</span> <small style=\"opacity:.8\">التلات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">seventeen</span> <small style=\"opacity:.8\">سبعتاشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ninety</span> <small style=\"opacity:.8\">تسعين</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «ديسمبر» بالإنجليزي December.",
+     "غلط. الصح هو December. «ديسمبر» بالإنجليزي December.",
+     "غلط. الصح هو December. «ديسمبر» بالإنجليزي December.",
+     "غلط. الصح هو December. «ديسمبر» بالإنجليزي December."
+    ],
+    "why": "«ديسمبر» بالإنجليزي December"
+   },
+   {
+    "id": "c2-final-exam:21",
+    "c": "basics",
+    "l": "c2-u5-l1",
+    "lt": "أكل وشرب تاني More food and drink",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة معناها \"سلطة\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which word means \"سلطة\"?</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salt</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sugar</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. سلطة بالإنجليزي salad.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. سلطة بالإنجليزي salad.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. سلطة بالإنجليزي salad.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. سلطة بالإنجليزي salad."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>"
+   },
+   {
+    "id": "c2-final-exam:22",
+    "c": "basics",
+    "l": "c2-u7-l7",
+    "lt": "يومي My day",
+    "q": "<div style=\"text-align:center\"><img src=\"img/dinner.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">write</span> <small style=\"opacity:.8\">يكتب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">night</span> <small style=\"opacity:.8\">بالليل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dinner</span> <small style=\"opacity:.8\">عشا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span> <small style=\"opacity:.8\">يشرب</small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">dinner</span> معناها عشا",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">dinner</span> معناها عشا",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">dinner</span> معناها عشا",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">dinner</span> معناها عشا"
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">dinner</span> معناها عشا"
+   },
+   {
+    "id": "c2-final-exam:23",
+    "c": "basics",
+    "l": "c2-u3-l3",
+    "lt": "شغل Jobs",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"دكتور\" in English?</div><div class=\"ar-sub\">إزاي تقول «دكتور» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">doctor</span> <small style=\"opacity:.8\">دكتور</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">student</span> <small style=\"opacity:.8\">طالب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span> <small style=\"opacity:.8\">ظابط شرطة / رجل شرطة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cook</span> <small style=\"opacity:.8\">طباخ / طباخة</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «دكتور» بالإنجليزي doctor.",
+     "غلط. الصح هو doctor. «دكتور» بالإنجليزي doctor.",
+     "غلط. الصح هو doctor. «دكتور» بالإنجليزي doctor.",
+     "غلط. الصح هو doctor. «دكتور» بالإنجليزي doctor."
+    ],
+    "why": "«دكتور» بالإنجليزي doctor"
+   },
+   {
+    "id": "c2-final-exam:24",
+    "c": "basics",
+    "l": "c2-u8-l4",
+    "lt": "أسأل عن مكان Asking the way",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">إزاي تقول \"هو قريب\" بالإنجليزي؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">How do you say \"هو قريب.\" in English?</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is here.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is near.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Go straight.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Turn right.</span>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is near.</span>. \"هو قريب\" بالإنجليزي: It is near.",
+     "صح. \"هو قريب\" بالإنجليزي: It is near.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is near.</span>. \"هو قريب\" بالإنجليزي: It is near.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is near.</span>. \"هو قريب\" بالإنجليزي: It is near."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is near.</span>"
+   },
+   {
+    "id": "c2-final-exam:25",
+    "c": "basics",
+    "l": "c2-u7-l1",
+    "lt": "أفعال يومية 1 Daily verbs 1",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة معناها \"ياكل\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which word means \"ياكل\"?</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">write</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>"
+    ],
+    "a": 1,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. ياكل بالإنجليزي eat.",
+     "صح. ياكل بالإنجليزي eat.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. ياكل بالإنجليزي eat.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>. ياكل بالإنجليزي eat."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>"
+   },
+   {
+    "id": "c2-final-exam:26",
+    "c": "basics",
+    "l": "c2-u4-l5",
+    "lt": "شهور السنة Months",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"أبريل\" in English?</div><div class=\"ar-sub\">إزاي تقول «أبريل» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fifty</span> <small style=\"opacity:.8\">خمسين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Wednesday</span> <small style=\"opacity:.8\">الأربع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">September</span> <small style=\"opacity:.8\">سبتمبر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">April</span> <small style=\"opacity:.8\">أبريل</small>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو April. «أبريل» بالإنجليزي April.",
+     "غلط. الصح هو April. «أبريل» بالإنجليزي April.",
+     "غلط. الصح هو April. «أبريل» بالإنجليزي April.",
+     "صح. «أبريل» بالإنجليزي April."
+    ],
+    "why": "«أبريل» بالإنجليزي April"
+   },
+   {
+    "id": "c2-final-exam:27",
+    "c": "basics",
+    "l": "c2-u4-l5",
+    "lt": "شهور السنة Months",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"مارس\" in English?</div><div class=\"ar-sub\">إزاي تقول «مارس» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">November</span> <small style=\"opacity:.8\">نوفمبر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ten</span> <small style=\"opacity:.8\">عشرة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">March</span> <small style=\"opacity:.8\">مارس</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">nineteen</span> <small style=\"opacity:.8\">تسعتاشر</small>"
+    ],
+    "a": 2,
+    "ex": [
+     "غلط. الصح هو March. «مارس» بالإنجليزي March.",
+     "غلط. الصح هو March. «مارس» بالإنجليزي March.",
+     "صح. «مارس» بالإنجليزي March.",
+     "غلط. الصح هو March. «مارس» بالإنجليزي March."
+    ],
+    "why": "«مارس» بالإنجليزي March"
+   },
+   {
+    "id": "c2-final-exam:28",
+    "c": "basics",
+    "l": "c2-u3-l2",
+    "lt": "ناس People",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"child\" mean?</div><div class=\"ar-sub\">«child» يعني إيه؟</div>",
+    "o": [
+     "طفل",
+     "أم",
+     "راجل",
+     "ابن"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «child» يعني طفل.",
+     "غلط. الصح هو طفل. «child» يعني طفل.",
+     "غلط. الصح هو طفل. «child» يعني طفل.",
+     "غلط. الصح هو طفل. «child» يعني طفل."
+    ],
+    "why": "«child» يعني طفل"
+   },
+   {
+    "id": "c2-final-exam:29",
+    "c": "basics",
+    "l": "c2-u4-l2",
+    "lt": "الأرقام من 11 لـ 20 Numbers 11-20",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"حداشر\" in English?</div><div class=\"ar-sub\">إزاي تقول «حداشر» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thirty</span> <small style=\"opacity:.8\">تلاتين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fourteen</span> <small style=\"opacity:.8\">أربعتاشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">seventeen</span> <small style=\"opacity:.8\">سبعتاشر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eleven</span> <small style=\"opacity:.8\">حداشر</small>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو eleven. «حداشر» بالإنجليزي eleven.",
+     "غلط. الصح هو eleven. «حداشر» بالإنجليزي eleven.",
+     "غلط. الصح هو eleven. «حداشر» بالإنجليزي eleven.",
+     "صح. «حداشر» بالإنجليزي eleven."
+    ],
+    "why": "«حداشر» بالإنجليزي eleven"
+   },
+   {
+    "id": "c2-final-exam:30",
+    "c": "basics",
+    "l": "c2-u7-l5",
+    "lt": "النفي (do not / does not) Negative",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">She does not ___ coffee.</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drank</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drinks</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drinking</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>"
+    ],
+    "a": 3,
+    "ex": [
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>. بعد does not الفعل من غير s: drink.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>. بعد does not الفعل من غير s: drink.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>. بعد does not الفعل من غير s: drink.",
+     "صح. بعد does not الفعل من غير s: drink."
+    ],
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>"
+   },
+   {
+    "id": "c2-final-exam:31",
+    "c": "basics",
+    "l": "c2-u3-l3",
+    "lt": "شغل Jobs",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"فلاح\" in English?</div><div class=\"ar-sub\">إزاي تقول «فلاح» بالإنجليزي؟</div>",
+    "o": [
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">farmer</span> <small style=\"opacity:.8\">فلاح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">child</span> <small style=\"opacity:.8\">طفل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">boy</span> <small style=\"opacity:.8\">ولد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">friend</span> <small style=\"opacity:.8\">صاحب</small>"
+    ],
+    "a": 0,
+    "ex": [
+     "صح. «فلاح» بالإنجليزي farmer.",
+     "غلط. الصح هو farmer. «فلاح» بالإنجليزي farmer.",
+     "غلط. الصح هو farmer. «فلاح» بالإنجليزي farmer.",
+     "غلط. الصح هو farmer. «فلاح» بالإنجليزي farmer."
+    ],
+    "why": "«فلاح» بالإنجليزي farmer"
+   },
+   {
+    "id": "c2-final-exam:32",
+    "c": "basics",
+    "l": "c2-u2-l1",
+    "lt": "أنا وانت (I / You) I am / You are",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">You ___ my friend.</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">am</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">be</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>"
     ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>. مع She بنقول is مش are.",
-     "صح. مع She بنقول is مش are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>. مع She بنقول is مش are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>. مع She بنقول is مش are."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">She ___ my sister.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:3",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"راسي بتوجعني\"?</div><div class=\"ar-sub\">إزاي تقول \"راسي بتوجعني\"؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">My head hurts.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">My tooth is white.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">My hand is clean.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">My leg is big.</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. My head hurts = راسي بتوجعني.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">My head hurts.</span>. My head hurts = راسي بتوجعني.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">My head hurts.</span>. My head hurts = راسي بتوجعني.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">My head hurts.</span>. My head hurts = راسي بتوجعني."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">My head hurts.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"راسي بتوجعني\"?</div><div class=\"ar-sub\">إزاي تقول \"راسي بتوجعني\"؟</div>"
-   },
-   {
-    "id": "c2-final-exam:4",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I ___ eat meat.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am not</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">do not</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">not</span>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">do not</span>. مع I بنقول do not قبل الفعل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">do not</span>. مع I بنقول do not قبل الفعل.",
-     "صح. مع I بنقول do not قبل الفعل.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">do not</span>. مع I بنقول do not قبل الفعل."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">do not</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I ___ eat meat.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:5",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">9</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">8</span>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. three هو 3.",
-     "صح. three هو 3.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. three هو 3.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. three هو 3."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>"
-   },
-   {
-    "id": "c2-final-exam:6",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"سلطة\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"سلطة\"؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salt</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sugar</span>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. سلطة بالإنجليزي salad.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. سلطة بالإنجليزي salad.",
-     "صح. سلطة بالإنجليزي salad.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>. سلطة بالإنجليزي salad."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">salad</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"سلطة\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"سلطة\"؟</div>"
-   },
-   {
-    "id": "c2-final-exam:7",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I ___ tea.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">likes</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">like</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am</span>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">like</span>. مع I بنقول like من غير s.",
-     "صح. مع I بنقول like من غير s.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">like</span>. مع I بنقول like من غير s.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">like</span>. مع I بنقول like من غير s."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">like</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I ___ tea.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:8",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">We ___ in the shop.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is work</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">working</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">work</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">works</span>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">work</span>. مع We الفعل من غير إضافة: We work.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">work</span>. مع We الفعل من غير إضافة: We work.",
-     "صح. مع We الفعل من غير إضافة: We work.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">work</span>. مع We الفعل من غير إضافة: We work."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">work</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">We ___ in the shop.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:9",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">nurse</span> <small style=\"opacity:.8\">ممرض / ممرضة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">driver</span> <small style=\"opacity:.8\">سواق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span> <small style=\"opacity:.8\">ظابط شرطة / رجل شرطة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">worker</span> <small style=\"opacity:.8\">عامل</small>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span>. police officer يعني ظابط شرطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span>. police officer يعني ظابط شرطة.",
-     "صح. police officer يعني ظابط شرطة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span>. police officer يعني ظابط شرطة."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">police officer</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
-   },
-   {
-    "id": "c2-final-exam:10",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I want this.</span> <small style=\"opacity:.8\">أنا عايز ده.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is ten pounds.</span> <small style=\"opacity:.8\">ده بعشرة جنيه.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">How much is this?</span> <small style=\"opacity:.8\">ده بكام؟</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Here you are.</span> <small style=\"opacity:.8\">اتفضل.</small>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">How much is this?</span>. How much is this? يعني ده بكام؟.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">How much is this?</span>. How much is this? يعني ده بكام؟.",
-     "صح. How much is this? يعني ده بكام؟.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">How much is this?</span>. How much is this? يعني ده بكام؟."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">How much is this?</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
-   },
-   {
-    "id": "c2-final-exam:11",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Choose the correct reply to \"Thank you.\"</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">You are welcome.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Nice to meet you.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am sorry.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Good morning.</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. الرد على شكرا هو You are welcome.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">You are welcome.</span>. الرد على شكرا هو You are welcome.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">You are welcome.</span>. الرد على شكرا هو You are welcome.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">You are welcome.</span>. الرد على شكرا هو You are welcome."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">You are welcome.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Choose the correct reply to \"Thank you.\"</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:12",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"أخ\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"أخ\"؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">father</span> <small style=\"opacity:.8\">أب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span> <small style=\"opacity:.8\">أخ</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mother</span> <small style=\"opacity:.8\">أم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">husband</span> <small style=\"opacity:.8\">جوز</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span>. أخ بالإنجليزي brother.",
-     "صح. أخ بالإنجليزي brother.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span>. أخ بالإنجليزي brother.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span>. أخ بالإنجليزي brother."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">brother</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"أخ\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"أخ\"؟</div>"
-   },
-   {
-    "id": "c2-final-exam:13",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Friday</span> <small style=\"opacity:.8\">الجمعة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Monday</span> <small style=\"opacity:.8\">الاتنين</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Sunday</span> <small style=\"opacity:.8\">الأحد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Wednesday</span> <small style=\"opacity:.8\">الأربع</small>"
-    ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Wednesday</span>. الكلمة Wednesday يعني الأربع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Wednesday</span>. الكلمة Wednesday يعني الأربع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Wednesday</span>. الكلمة Wednesday يعني الأربع.",
-     "صح. الكلمة Wednesday يعني الأربع."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. مع You بنقول are: You are.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. مع You بنقول are: You are.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. مع You بنقول are: You are.",
+     "صح. مع You بنقول are: You are."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Wednesday</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c2-final-exam:14",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">___ are a student.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">You</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">He</span>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">You</span>. are بتيجي مع You: You are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">You</span>. are بتيجي مع You: You are.",
-     "صح. are بتيجي مع You: You are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">You</span>. are بتيجي مع You: You are."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">You</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">___ are a student.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:15",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">husband</span> <small style=\"opacity:.8\">جوز</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wife</span> <small style=\"opacity:.8\">مرات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sister</span> <small style=\"opacity:.8\">أخت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span> <small style=\"opacity:.8\">بنت (ابنة)</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span>. daughter يعني بنت (ابنة).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span>. daughter يعني بنت (ابنة).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span>. daughter يعني بنت (ابنة).",
-     "صح. daughter يعني بنت (ابنة)."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">daughter</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
-   },
-   {
-    "id": "c2-final-exam:16",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Hello, who is this?</span> <small style=\"opacity:.8\">ألو، مين معايا؟</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Goodbye.</span> <small style=\"opacity:.8\">مع السلامة.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I cannot hear you.</span> <small style=\"opacity:.8\">أنا مش سامعك.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">This is Zayed.</span> <small style=\"opacity:.8\">أنا زايد.</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Goodbye.</span>. Goodbye. يعني مع السلامة.",
-     "صح. Goodbye. يعني مع السلامة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Goodbye.</span>. Goodbye. يعني مع السلامة.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Goodbye.</span>. Goodbye. يعني مع السلامة."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Goodbye.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
-   },
-   {
-    "id": "c2-final-exam:17",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">teacher</span> <small style=\"opacity:.8\">مدرس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">woman</span> <small style=\"opacity:.8\">ست</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">man</span> <small style=\"opacity:.8\">راجل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">boy</span> <small style=\"opacity:.8\">ولد</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">woman</span>. woman يعني ست.",
-     "صح. woman يعني ست.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">woman</span>. woman يعني ست.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">woman</span>. woman يعني ست."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">woman</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
-   },
-   {
-    "id": "c2-final-exam:18",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I have ___ bag. ___ bag is red. (the same bag)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an / A</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / Some</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The / a</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>. أول مرة a، وبعدين The.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>. أول مرة a، وبعدين The.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>. أول مرة a، وبعدين The.",
-     "صح. أول مرة a، وبعدين The."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I have ___ bag. ___ bag is red. (the same bag)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:19",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Fill the gap: This is ___ table.</div><div class=\"ar-sub\">كمل الفراغ</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>. table كلمة مفردة ومش بتبدأ بحرف صوتي، فنقول a table.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>. table كلمة مفردة ومش بتبدأ بحرف صوتي، فنقول a table.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>. table كلمة مفردة ومش بتبدأ بحرف صوتي، فنقول a table.",
-     "صح. table كلمة مفردة ومش بتبدأ بحرف صوتي، فنقول a table."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Fill the gap: This is ___ table.</div><div class=\"ar-sub\">كمل الفراغ</div>"
-   },
-   {
-    "id": "c2-final-exam:20",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">She ___ tea.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drinks</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drink</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">drinking</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am drink</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. مع She بنزود s: She drinks.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drinks</span>. مع She بنزود s: She drinks.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drinks</span>. مع She بنزود s: She drinks.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">drinks</span>. مع She بنزود s: She drinks."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">drinks</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">She ___ tea.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:21",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">table</span> <small style=\"opacity:.8\">ترابيزة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">door</span> <small style=\"opacity:.8\">باب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lamp</span> <small style=\"opacity:.8\">لمبة</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">door</span>. door يعني باب.",
-     "صح. door يعني باب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">door</span>. door يعني باب.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">door</span>. door يعني باب."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">door</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
-   },
-   {
-    "id": "c2-final-exam:22",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">They ___ boys.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">be</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am</span>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. They معاها are.",
-     "صح. They معاها are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. They معاها are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>. They معاها are."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">They ___ boys.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:23",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">orange</span> <small style=\"opacity:.8\">برتقالي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">red</span> <small style=\"opacity:.8\">أحمر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> <small style=\"opacity:.8\">أصفر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">red</span>. red يعني أحمر.",
-     "صح. red يعني أحمر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">red</span>. red يعني أحمر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">red</span>. red يعني أحمر."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">red</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>"
-   },
-   {
-    "id": "c2-final-exam:24",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ phone. (it is hers)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">your</span>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>. الموبايل بتاع هي، يبقى her phone.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>. الموبايل بتاع هي، يبقى her phone.",
-     "صح. الموبايل بتاع هي، يبقى her phone.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>. الموبايل بتاع هي، يبقى her phone."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ phone. (it is hers)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:25",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shop</span> <small style=\"opacity:.8\">محل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">street</span> <small style=\"opacity:.8\">شارع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">mosque</span> <small style=\"opacity:.8\">جامع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hospital</span> <small style=\"opacity:.8\">مستشفى</small>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">street</span>. street يعني شارع.",
-     "صح. street يعني شارع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">street</span>. street يعني شارع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">street</span>. street يعني شارع."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">street</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
-   },
-   {
-    "id": "c2-final-exam:26",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is this? (picture: a key)</div><div class=\"ar-sub\">اختار الرد الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a door.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Is this a key?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. What is this? يعني ده إيه؟ فنرد بالاسم: It is a key.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>. What is this? يعني ده إيه؟ فنرد بالاسم: It is a key.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>. What is this? يعني ده إيه؟ فنرد بالاسم: It is a key.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>. What is this? يعني ده إيه؟ فنرد بالاسم: It is a key."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a key.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is this? (picture: a key)</div><div class=\"ar-sub\">اختار الرد الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:27",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">open</span> <small style=\"opacity:.8\">يفتح</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">walk</span> <small style=\"opacity:.8\">يمشي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span> <small style=\"opacity:.8\">يقعد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">stand</span> <small style=\"opacity:.8\">يقف</small>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span>. sit يعني يقعد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span>. sit يعني يقعد.",
-     "صح. sit يعني يقعد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span>. sit يعني يقعد."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
-   },
-   {
-    "id": "c2-final-exam:28",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Ask the price of the bread.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">What time is the bread?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Where is the bread from?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Do you bread?</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">How much is the bread?</span>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">How much is the bread?</span>. How much = بكام.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">How much is the bread?</span>. How much = بكام.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">How much is the bread?</span>. How much = بكام.",
-     "صح. How much = بكام."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">How much is the bread?</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Ask the price of the bread.</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:29",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">90</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">20</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">80</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">70</span>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">70</span>. seventy هو 70.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">70</span>. seventy هو 70.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">70</span>. seventy هو 70.",
-     "صح. seventy هو 70."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">70</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>"
-   },
-   {
-    "id": "c2-final-exam:30",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is the opposite of \"big\"?</div><div class=\"ar-sub\">إيه عكس \"big\"؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bad</span> <small style=\"opacity:.8\">وحش</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">long</span> <small style=\"opacity:.8\">طويل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">slow</span> <small style=\"opacity:.8\">بطيء</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">small</span> <small style=\"opacity:.8\">صغير</small>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">small</span>. عكس big (كبير) هو small (صغير).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">small</span>. عكس big (كبير) هو small (صغير).",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">small</span>. عكس big (كبير) هو small (صغير).",
-     "صح. عكس big (كبير) هو small (صغير)."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">small</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What is the opposite of \"big\"?</div><div class=\"ar-sub\">إيه عكس \"big\"؟</div>"
-   },
-   {
-    "id": "c2-final-exam:31",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How old are you?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is a door.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am from Egypt.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">My name is Ali.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am forty years old.</span>"
-    ],
-    "a": 3,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I am forty years old.</span>. السؤال عن السن، فنرد I am ... years old.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I am forty years old.</span>. السؤال عن السن، فنرد I am ... years old.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">I am forty years old.</span>. السؤال عن السن، فنرد I am ... years old.",
-     "صح. السؤال عن السن، فنرد I am ... years old."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am forty years old.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How old are you?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
-   },
-   {
-    "id": "c2-final-exam:32",
-    "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">white</span> <small style=\"opacity:.8\">أبيض</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pink</span> <small style=\"opacity:.8\">وردي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">orange</span> <small style=\"opacity:.8\">برتقالي</small>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. white يعني أبيض.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">white</span>. white يعني أبيض.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">white</span>. white يعني أبيض.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">white</span>. white يعني أبيض."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">white</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which colour?</div><div class=\"ar-sub\">اسمع. أنهي لون؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">are</span>"
    },
    {
     "id": "c2-final-exam:33",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"يكتب\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"يكتب\"؟</div>",
+    "l": "c2-u1-l3",
+    "lt": "الأكل والشرب Food and drink",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة معناها \"تفاحة\"؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Which word means \"تفاحة\"?</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">write</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">work</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sleep</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span> <small style=\"opacity:.8\">تفاحة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea</span> <small style=\"opacity:.8\">شاي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bread</span> <small style=\"opacity:.8\">عيش</small>"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">write</span>. يكتب بالإنجليزي write.",
-     "صح. يكتب بالإنجليزي write.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">write</span>. يكتب بالإنجليزي write.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">write</span>. يكتب بالإنجليزي write."
+     "صح. تفاحة بالإنجليزي apple.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span>. تفاحة بالإنجليزي apple.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span>. تفاحة بالإنجليزي apple.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span>. تفاحة بالإنجليزي apple."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">write</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word means \"يكتب\"?</div><div class=\"ar-sub\">أنهي كلمة معناها \"يكتب\"؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span>"
    },
    {
     "id": "c2-final-exam:34",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Two ___ (bus)</div><div class=\"ar-sub\">اختار الجمع الصح</div>",
+    "l": "c2-u7-l2",
+    "lt": "أفعال يومية 2 Daily verbs 2",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"sell\" mean?</div><div class=\"ar-sub\">«sell» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">busies</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buss</span>"
+     "يبيع",
+     "يجري",
+     "أنا مش",
+     "يشتغل"
     ],
-    "a": 1,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>. bus بتنتهي بـ s فنزود es.",
-     "صح. bus بتنتهي بـ s فنزود es.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>. bus بتنتهي بـ s فنزود es.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>. bus بتنتهي بـ s فنزود es."
+     "صح. «sell» يعني يبيع.",
+     "غلط. الصح هو يبيع. «sell» يعني يبيع.",
+     "غلط. الصح هو يبيع. «sell» يعني يبيع.",
+     "غلط. الصح هو يبيع. «sell» يعني يبيع."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Two ___ (bus)</div><div class=\"ar-sub\">اختار الجمع الصح</div>"
+    "why": "«sell» يعني يبيع"
    },
    {
     "id": "c2-final-exam:35",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>",
+    "l": "c2-u7-l5",
+    "lt": "النفي (do not / does not) Negative",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">He ___ eat fish.</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">19</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">12</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">13</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">18</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">not</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">do not</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">is not</span>"
     ],
-    "a": 3,
+    "a": 1,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">18</span>. eighteen هو 18.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">18</span>. eighteen هو 18.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">18</span>. eighteen هو 18.",
-     "صح. eighteen هو 18."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>. مع He بنقول does not.",
+     "صح. مع He بنقول does not.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>. مع He بنقول does not.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>. مع He بنقول does not."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">18</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which number do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي رقم؟</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">does not</span>"
    },
    {
     "id": "c2-final-exam:36",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
+    "l": "c2-u4-l5",
+    "lt": "شهور السنة Months",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"August\" mean?</div><div class=\"ar-sub\">«August» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">November</span> <small style=\"opacity:.8\">نوفمبر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">June</span> <small style=\"opacity:.8\">يونيو</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">February</span> <small style=\"opacity:.8\">فبراير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">April</span> <small style=\"opacity:.8\">أبريل</small>"
+     "يونيو",
+     "أربعتاشر",
+     "مارس",
+     "أغسطس"
     ],
-    "a": 2,
+    "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">February</span>. الكلمة February يعني فبراير.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">February</span>. الكلمة February يعني فبراير.",
-     "صح. الكلمة February يعني فبراير.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">February</span>. الكلمة February يعني فبراير."
+     "غلط. الصح هو أغسطس. «August» يعني أغسطس.",
+     "غلط. الصح هو أغسطس. «August» يعني أغسطس.",
+     "غلط. الصح هو أغسطس. «August» يعني أغسطس.",
+     "صح. «August» يعني أغسطس."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">February</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
+    "why": "«August» يعني أغسطس"
    },
    {
     "id": "c2-final-exam:37",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Choose the correct sentence.</div><div class=\"ar-sub\">اختار الصح</div>",
+    "l": "c2-u1-l4",
+    "lt": "ده... (This is) This is a...",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">كمل الفراغ</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Fill the gap: This is ___ key.</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The door are old.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The doors is old.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The doors old are.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">these</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">am</span>"
     ],
-    "a": 1,
+    "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>. doors جمع فنقول are.",
-     "صح. doors جمع فنقول are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>. doors جمع فنقول are.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>. doors جمع فنقول are."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>. key كلمة مفردة، فنقول a key.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>. key كلمة مفردة، فنقول a key.",
+     "صح. key كلمة مفردة، فنقول a key.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>. key كلمة مفردة، فنقول a key."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">The doors are old.</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Choose the correct sentence.</div><div class=\"ar-sub\">اختار الصح</div>"
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>"
    },
    {
     "id": "c2-final-exam:38",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>",
+    "l": "c2-u6-l2",
+    "lt": "عكس الكلمة Opposites",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"clean\" mean?</div><div class=\"ar-sub\">«clean» يعني إيه؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">phone</span> <small style=\"opacity:.8\">تليفون / موبايل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bottle</span> <small style=\"opacity:.8\">إزازة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">plate</span> <small style=\"opacity:.8\">طبق</small>"
+     "وسخ",
+     "زعلان",
+     "راجل كبير في السن",
+     "بطيء"
     ],
-    "a": 3,
+    "a": 0,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">plate</span>. plate يعني طبق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">plate</span>. plate يعني طبق.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">plate</span>. plate يعني طبق.",
-     "صح. plate يعني طبق."
+     "صح. «clean» يعني وسخ.",
+     "غلط. الصح هو وسخ. «clean» يعني وسخ.",
+     "غلط. الصح هو وسخ. «clean» يعني وسخ.",
+     "غلط. الصح هو وسخ. «clean» يعني وسخ."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">plate</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. What is the word?</div><div class=\"ar-sub\">اسمع. إيه الكلمة؟</div>"
+    "why": "«clean» يعني وسخ"
    },
    {
     "id": "c2-final-exam:39",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
+    "l": "c2-u7-l1",
+    "lt": "أفعال يومية 1 Daily verbs 1",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ياكل\" in English?</div><div class=\"ar-sub\">إزاي تقول «ياكل» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is there.</span> <small style=\"opacity:.8\">هو هناك (بعيد شوية).</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is near.</span> <small style=\"opacity:.8\">هو قريب.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is here.</span> <small style=\"opacity:.8\">هو هنا.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Where is the bank?</span> <small style=\"opacity:.8\">البنك فين؟</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">open</span> <small style=\"opacity:.8\">يفتح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">dinner</span> <small style=\"opacity:.8\">عشا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sell</span> <small style=\"opacity:.8\">يبيع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span> <small style=\"opacity:.8\">ياكل</small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Where is the bank?</span>. Where is the bank? يعني البنك فين؟.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Where is the bank?</span>. Where is the bank? يعني البنك فين؟.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Where is the bank?</span>. Where is the bank? يعني البنك فين؟.",
-     "صح. Where is the bank? يعني البنك فين؟."
+     "غلط. الصح هو eat. «ياكل» بالإنجليزي eat.",
+     "غلط. الصح هو eat. «ياكل» بالإنجليزي eat.",
+     "غلط. الصح هو eat. «ياكل» بالإنجليزي eat.",
+     "صح. «ياكل» بالإنجليزي eat."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Where is the bank?</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
+    "why": "«ياكل» بالإنجليزي eat"
    },
    {
     "id": "c2-final-exam:40",
     "c": "basics",
-    "l": "c2-final-exam",
-    "lt": "الامتحان النهائي: الأساسيات",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which is correct?</div><div class=\"ar-sub\">اختار الصح</div>",
+    "l": "c2-u4-l4",
+    "lt": "أيام الأسبوع Days of the week",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"التلات\" in English?</div><div class=\"ar-sub\">إزاي تقول «التلات» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two cups small</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a small cups</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two small cup</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">two</span> <small style=\"opacity:.8\">اتنين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Tuesday</span> <small style=\"opacity:.8\">التلات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Monday</span> <small style=\"opacity:.8\">الاتنين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">March</span> <small style=\"opacity:.8\">مارس</small>"
     ],
-    "a": 0,
+    "a": 1,
     "ex": [
-     "صح. الصفة ما بتتغيرش: small تفضل small حتى مع الجمع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>. الصفة ما بتتغيرش: small تفضل small حتى مع الجمع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>. الصفة ما بتتغيرش: small تفضل small حتى مع الجمع.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>. الصفة ما بتتغيرش: small تفضل small حتى مع الجمع."
+     "غلط. الصح هو Tuesday. «التلات» بالإنجليزي Tuesday.",
+     "صح. «التلات» بالإنجليزي Tuesday.",
+     "غلط. الصح هو Tuesday. «التلات» بالإنجليزي Tuesday.",
+     "غلط. الصح هو Tuesday. «التلات» بالإنجليزي Tuesday."
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">two small cups</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which is correct?</div><div class=\"ar-sub\">اختار الصح</div>"
+    "why": "«التلات» بالإنجليزي Tuesday"
    }
   ]
  },
