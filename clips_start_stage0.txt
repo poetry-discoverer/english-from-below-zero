@@ -1,0 +1,72 @@
+c3-u1-l1-intro|ar|هنبدأ بكلمات بسيطة جدا. اسمع الكلمة وقلّدها. مفيش كتابة ولا قراءة دلوقتي.
+c3-u1-l1-hello|en|hello
+c3-u1-l1-hi|en|hi
+c3-u1-l1-bye|en|bye
+c3-u1-l1-good-morning|en|good morning
+c3-u1-l1-good-night|en|good night
+c3-u1-l2-intro|ar|كلمات صغيرة بنقولها كل يوم. اسمع وقلّد.
+c3-u1-l2-yes|en|yes
+c3-u1-l2-no|en|no
+c3-u1-l2-ok|en|OK
+c3-u1-l2-please|en|please
+c3-u1-l2-thanks|en|thank you
+c3-u1-l3-intro|ar|كلمات بتشاور على الناس. شاور على نفسك وقول I.
+c3-u1-l3-i|en|I
+c3-u1-l3-you|en|you
+c3-u1-l3-he|en|he
+c3-u1-l3-she|en|she
+c3-u1-l3-we|en|we
+c3-u1-l4-intro|ar|عُد على صوابعك واسمع الأرقام.
+c3-u1-l4-one|en|one
+c3-u1-l4-two|en|two
+c3-u1-l4-three|en|three
+c3-u1-l4-four|en|four
+c3-u1-l4-five|en|five
+c3-u1-l5-intro|ar|كمّل العد على إيدك التانية.
+c3-u1-l5-six|en|six
+c3-u1-l5-seven|en|seven
+c3-u1-l5-eight|en|eight
+c3-u1-l5-nine|en|nine
+c3-u1-l5-ten|en|ten
+c3-u1-l6-intro|ar|بُص على اللون واسمع اسمه.
+c3-u1-l6-red|en|red
+c3-u1-l6-blue|en|blue
+c3-u1-l6-green|en|green
+c3-u1-l6-yellow|en|yellow
+c3-u1-l6-black|en|black
+c3-u1-l6-white|en|white
+c3-u1-l7-intro|ar|ناس العيلة. اسمع الكلمة وفكّر في حد من عيلتك.
+c3-u1-l7-mom|en|mom
+c3-u1-l7-dad|en|dad
+c3-u1-l7-boy|en|boy
+c3-u1-l7-girl|en|girl
+c3-u1-l7-baby|en|baby
+c3-u1-l8-intro|ar|حاجات بناكلها ونشربها كل يوم.
+c3-u1-l8-water|en|water
+c3-u1-l8-bread|en|bread
+c3-u1-l8-apple|en|apple
+c3-u1-l8-milk|en|milk
+c3-u1-l8-egg|en|egg
+c3-u1-l8-tea|en|tea
+c3-u1-l9-intro|ar|حيوانات بنشوفها. اسمع الاسم وقلّد الصوت لو عايز.
+c3-u1-l9-cat|en|cat
+c3-u1-l9-dog|en|dog
+c3-u1-l9-bird|en|bird
+c3-u1-l9-fish|en|fish
+c3-u1-l9-cow|en|cow
+c3-u1-l9-horse|en|horse
+c3-u1-l10-intro|ar|شاور على الجزء وقول اسمه.
+c3-u1-l10-eye|en|eye
+c3-u1-l10-ear|en|ear
+c3-u1-l10-nose|en|nose
+c3-u1-l10-mouth|en|mouth
+c3-u1-l10-hand|en|hand
+c3-u1-l10-foot|en|foot
+c3-u1-l11-intro|ar|اعمل الحركة وإنت بتقول الكلمة. ده بيخلي الكلمة تثبت.
+c3-u1-l11-sit|en|sit
+c3-u1-l11-stand|en|stand
+c3-u1-l11-eat|en|eat
+c3-u1-l11-drink|en|drink
+c3-u1-l11-sleep|en|sleep
+c3-u1-l11-run|en|run
+c3-u1-l12-intro|ar|مراجعة على كل اللي اتعلمناه. اسمع كويس وفكّر.
