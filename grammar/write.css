@@ -2,7 +2,7 @@
 
 /* ---------- map ---------- */
 .wmap-head{padding:18px 16px 8px;text-align:center}
-.wmap-head .big-pen{font-size:46px;line-height:1;animation:bob 3s ease-in-out infinite}
+.wmap-head .big-pen{font-size:46px;line-height:1;animation:bobp 3s ease-in-out infinite;display:inline-block}
 .wmap-head h1{font-size:25px;margin-top:6px}
 .wmap-head p{color:#9A7B5F;font-size:15px;margin-top:4px}
 .wlevel{margin:18px 0 6px}
@@ -105,3 +105,7 @@
 
 /* ---------- tiny english prompt ---------- */
 .tinyen{font-size:13px;color:#B8A88F;margin-top:6px}
+
+@keyframes bobp{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.topbar .chip{min-height:44px;min-width:44px;display:inline-flex;align-items:center;justify-content:center}
+html,body{overflow-x:hidden;max-width:100%}

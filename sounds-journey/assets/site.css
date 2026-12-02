@@ -165,3 +165,6 @@ html body .xp-val,html body .pill,html body .zbtn,html body .pc,html body .lvn,h
 html body .xp-val,html body .pill,html body .zbtn,html body .pc,html body .lvx,html body .lvb,html body small,html body .btn,html body .footer,html body .footer *,html body .ring b{font-size:13px!important}
 html body .lvn,html body .h1-en,html body .pl-next{font-size:max(13.5px,1em)!important}
 html body p.sub,html body .card p{font-size:max(13px,1em)}
+
+/* r10: 44px tap targets, no sideways scroll at 320px */
+html body button.pl-next.pl-next.pl-next,html body .btn.btn.btn,html body .zbtn.zbtn.zbtn,html body .pill.pill.pill{min-height:44px!important}

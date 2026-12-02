@@ -1838,3 +1838,10 @@ html body header.topbar .stats .pill,html body header.topbar .stats #zbtn,html b
 html body:not(.v5-quiz) header.topbar #lvstrip .wrap,html body header.topbar #lvstrip .wrap{height:44px!important}
 html body main.wrap #lhead.lesson-head{grid-template-columns:38px 1fr auto auto}
 html body .pl-ar{min-height:44px!important}
+
+/* r10: narrow-screen header (<=400px): wrap stats pills instead of overflowing off-screen */
+@media (max-width:400px){
+html body header.topbar .stats.stats{flex-wrap:wrap!important;gap:4px!important;max-width:100%!important;min-width:0!important;justify-content:center!important}
+html body header.topbar .stats .pill{padding-inline:8px!important}
+html body header.topbar .stats.stats,html body header.topbar .wrap.wrap{height:auto!important;min-height:44px}
+}

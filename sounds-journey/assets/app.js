@@ -808,7 +808,7 @@ if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(
     var l = document.createElement('link');
     l.id = 'ui-v10-css';
     l.rel = 'stylesheet';
-    l.href = B + 'ui.css?v=16';
+    l.href = B + 'ui.css?v=17';
     document.head.appendChild(l);
   }
 
@@ -1038,7 +1038,7 @@ if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(
     var l = document.createElement('link');
     l.id = 'ui-v11-css';
     l.rel = 'stylesheet';
-    l.href = B + 'ui.css?v=16';
+    l.href = B + 'ui.css?v=17';
     document.head.appendChild(l);
   }
 
@@ -1476,6 +1476,6 @@ new MutationObserver(function(){if(!T)T=setTimeout(run,60)}).observe(document.do
 ;(function(){try{var s=document.currentScript||[].slice.call(document.scripts).filter(function(x){return /assets\/app\.js/.test(x.src)})[0];if(!s)return;var b=s.src.replace(/app\.js.*$/,'');var l=document.createElement('link');l.rel='stylesheet';l.href=b+'search.css';document.head.appendChild(l);var j=document.createElement('script');j.src=b+'search.js';document.head.appendChild(j)}catch(e){}})();
 
 /* readability floor: no visible text under 13px (JS because shared chrome rules out-rank plain CSS) */
-;(function(){var T=0;function fl(){T=0;try{var a=document.body.getElementsByTagName('*');for(var i=0;i<a.length;i++){var e=a[i];if(e.__fl||e.tagName==='SCRIPT'||e.tagName==='STYLE'||e.tagName==='svg'||e.closest&&e.closest('svg'))continue;var h=false;for(var c=e.firstChild;c;c=c.nextSibling){if(c.nodeType===3&&c.textContent.trim()){h=true;break}}if(!h)continue;var f=parseFloat(getComputedStyle(e).fontSize);if(f&&f<13){e.style.setProperty('font-size','13px','important')}e.__fl=1}}catch(x){}}
+;(function(){var T=0;function fl(){T=0;try{var a=document.body.getElementsByTagName('*');for(var i=0;i<a.length;i++){var e=a[i];if(e.__fl||e.tagName==='SCRIPT'||e.tagName==='STYLE'||e.tagName==='svg'||e.closest&&e.closest('svg'))continue;var h=false;for(var c=e.firstChild;c;c=c.nextSibling){if(c.nodeType===3&&c.textContent.trim()){h=true;break}}if(!h)continue;var f=parseFloat(getComputedStyle(e).fontSize);if(f&&f<13){e.style.setProperty('font-size','13px','important')}e.__fl=1}var tg=document.querySelectorAll('button.pl-next,a.btn,.pill,.zbtn');for(var j=0;j<tg.length;j++){var b=tg[j];if(b.offsetParent&&b.getBoundingClientRect().height<44){b.style.setProperty('min-height','44px','important')}}}catch(x){}}
 function s(){if(!T)T=setTimeout(fl,250)}
 if(document.body){new MutationObserver(s).observe(document.body,{childList:true,subtree:true,characterData:true});s()}else document.addEventListener('DOMContentLoaded',function(){new MutationObserver(s).observe(document.body,{childList:true,subtree:true});s()})})();

@@ -808,7 +808,7 @@ if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(
     var l = document.createElement('link');
     l.id = 'ui-v10-css';
     l.rel = 'stylesheet';
-    l.href = B + 'ui.css?v=16';
+    l.href = B + 'ui.css?v=17';
     document.head.appendChild(l);
   }
 
@@ -1038,7 +1038,7 @@ if(document.readyState==='loading')addEventListener('DOMContentLoaded',function(
     var l = document.createElement('link');
     l.id = 'ui-v11-css';
     l.rel = 'stylesheet';
-    l.href = B + 'ui.css?v=16';
+    l.href = B + 'ui.css?v=17';
     document.head.appendChild(l);
   }
 
