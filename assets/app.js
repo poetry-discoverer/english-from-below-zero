@@ -69,7 +69,7 @@ function refreshHeader(){
     if(!st){ const h=document.querySelector('header.topbar'); if(h){ st=document.createElement('div'); st.id='lvstrip'; st.className='lvstrip'; h.appendChild(st); } }
     if(st){ const g=s.goal||200, dx=(s.daily&&s.daily.d===dayKey())?s.daily.xp:0, dp=Math.min(1,dx/g), C=2*Math.PI*11, bp=(location.pathname.indexOf('/lessons/')>-1?'../':'')+'settings.html#badges', nb=Object.keys(s.badges||{}).length;
       const ring='<svg class="ring" width="30" height="30" viewBox="0 0 28 28" role="img" aria-label="الهدف اليومي: '+Math.min(dx,g)+' من '+g+' نقطة"><circle cx="14" cy="14" r="11" fill="none" stroke="#eaded8" stroke-width="4"/><circle cx="14" cy="14" r="11" fill="none" stroke="'+(dp>=1?'#ab410a':'#ab410a')+'" stroke-width="4" stroke-linecap="round" stroke-dasharray="'+(C*dp).toFixed(1)+' '+C.toFixed(1)+'" transform="rotate(-90 14 14)"/>'+(dp>=1?'<text x="14" y="18.5" text-anchor="middle" font-size="12" fill="#ab410a" font-weight="900">✓</text>':'')+'</svg>';
-      st.innerHTML='<div class="wrap">'+ring+'<span class="lvn">مستوى '+lv.L+'</span><span class="lvbar" role="progressbar" aria-label="التقدم للمستوى التالي" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+lv.pct+'"><i style="width:'+lv.pct+'%"></i></span><span class="lvx">'+(s.xp||0)+' / '+lv.hi+'</span><a class="lvb" href="'+bp+'" aria-label="أوسمتي: '+nb+'">🏅 '+nb+'</a></div>'; } }
+      st.innerHTML='<div class="wrap">'+ring+'<span class="lvn">مستوى '+lv.L+'</span><span class="lvbar" role="progressbar" aria-label="التقدم للمستوى التالي" aria-valuemin="0" aria-valuemax="100" aria-valuenow="'+lv.pct+'"><i style="width:'+lv.pct+'%"></i></span><span class="lvx">نقاطك <bdi dir="ltr">'+(s.xp||0)+' / '+lv.hi+'</bdi></span><a class="lvb" href="'+bp+'" aria-label="أوسمتي: '+nb+'">🏅 '+nb+'</a></div>'; } }
   flushToasts(); renderBadges(); a11y();
   document.querySelectorAll('[data-overall]').forEach(el=>{
     const ids = (el.getAttribute('data-overall')||'').split(',').filter(Boolean);
@@ -1246,7 +1246,7 @@ function ap(){document.documentElement.style.zoom=z===1?'':String(z)}
 ap();
 function init(){var p=location.pathname,home=/\/(index\.html)?$/.test(p)&&!/\/lessons\//.test(p);
 var tb=document.querySelector('.topbar .wrap');if(!tb||document.getElementById('zbtn'))return;
-var b=document.createElement('button');b.id='zbtn';b.type='button';b.textContent='\u2699\uFE0F Aa';b.className='pill';b.setAttribute('aria-label','\u0627\u0644\u0625\u0639\u062F\u0627\u062F\u0627\u062A');
+var b=document.createElement('button');b.id='zbtn';b.type='button';b.textContent='\u2699\uFE0F \u062D\u062C\u0645 \u0627\u0644\u062E\u0637';b.className='pill';b.setAttribute('aria-label','\u0627\u0644\u0625\u0639\u062F\u0627\u062F\u0627\u062A');
 b.setAttribute('style','white-space:nowrap;flex:none;cursor:pointer;font:inherit;font-weight:800;font-size:.9rem');
 var pn=document.createElement('div');pn.id='zpanel';pn.hidden=true;
 pn.setAttribute('style','flex:1 1 100%;order:9;display:none;gap:8px;align-items:center;justify-content:center;padding:8px 0;flex-wrap:wrap');
