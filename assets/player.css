@@ -153,3 +153,6 @@ html body #plrail i.c{background:#2fa56e!important;box-shadow:0 0 0 3px rgba(47,
 @keyframes plspin{to{transform:rotate(360deg)}}
 /* keep the loading state in view: lesson-head reserves space, so center it fixed until first render */
 .pl-loading{position:fixed;left:0;right:0;top:34vh;z-index:60;margin:0 auto;max-width:320px}
+
+.pl-opt.hint{outline:5px solid #2e9e6b!important;outline-offset:2px;animation:khint .8s ease-in-out infinite}
+@keyframes khint{50%{transform:scale(1.03)}}
