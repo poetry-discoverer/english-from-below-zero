@@ -108,6 +108,7 @@ function playClip(id,card){
   A.onended=()=>{ if(card) card.classList.remove('playing'); if(btn) btn.textContent='▶'; listenAdv(); };
   A.ontimeupdate=()=>{ uiTime(card); autoTab(card); }; A.onloadedmetadata=()=>uiTime(card); A.ondurationchange=()=>uiTime(card);
   A.onerror=()=>{ if(failed) return; failed=true; playWA(id,card); };
+  setTimeout(()=>{ try{ if(card&&card.classList.contains('loading')&&A.paused&&A._id===id){ card.classList.remove('loading'); if(btn&&btn.textContent==='\u23f3') btn.textContent='\u25b6'; } }catch(e){} },6000);
   const pr=A.play();
   if(pr&&pr.catch) pr.catch(er=>{
     if(er&&er.name==='NotAllowedError'){ softHint(card); const bb=card&&card.querySelector('.pl-play'); if(bb) bb.classList.add('pulse'); unlocked=false; }
