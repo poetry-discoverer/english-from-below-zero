@@ -1,5 +1,5 @@
 window.lsk=window.lsk||function(k){return 'efbz_'+k};
-const SITE={ls:'efbz_state',cn:'english-from-below-zero-offline',sets:['sounds','basics','all']};
+const SITE={ls:'efbz_state',cn:'english-from-below-zero-offline',sets:['sounds','basics','start','all']};
 // English from Below Zero: progress + gamification (local only, no accounts, no server)
 const LS_KEY = SITE.ls;
 function state(){ try{return JSON.parse(localStorage.getItem(LS_KEY))||{done:{},xp:0,answers:{}}}catch(e){return{done:{},xp:0,answers:{}}} }

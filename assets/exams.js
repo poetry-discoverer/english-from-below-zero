@@ -127,7 +127,7 @@ window.EXAMS=[
   "scope": "lesson",
   "ref": "c1-u1-l2",
   "model": "A",
-  "title": "امتحان الدرس: الحروف A–C",
+  "title": "امتحان الدرس: الحروف ⁦A–C⁩",
   "minutes": 8,
   "pass_percent": 70,
   "items": [
@@ -135,7 +135,7 @@ window.EXAMS=[
     "id": "c1-u1-l2:10",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C · Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ · Letters A-C",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter A?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف A؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> <small style=\"opacity:.8\">أصفر</small>",
@@ -157,7 +157,7 @@ window.EXAMS=[
     "id": "c1-u1-l2:11",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C · Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ · Letters A-C",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">C</span>",
@@ -179,7 +179,7 @@ window.EXAMS=[
     "id": "c1-u1-l2:12",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C · Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ · Letters A-C",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter B?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف B؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span> <small style=\"opacity:.8\">كتاب</small>",
@@ -201,7 +201,7 @@ window.EXAMS=[
     "id": "c1-u1-l2:13",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C · Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ · Letters A-C",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>",
@@ -223,7 +223,7 @@ window.EXAMS=[
     "id": "c1-u1-l2:14",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C · Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ · Letters A-C",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter C?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف C؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cat</span> <small style=\"opacity:.8\">قطة</small>",
@@ -245,7 +245,7 @@ window.EXAMS=[
     "id": "c1-u1-l2:15",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C · Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ · Letters A-C",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">W</span>",
@@ -271,7 +271,7 @@ window.EXAMS=[
   "scope": "lesson",
   "ref": "c1-u1-l3",
   "model": "A",
-  "title": "امتحان الدرس: الحروف D–F",
+  "title": "امتحان الدرس: الحروف ⁦D–F⁩",
   "minutes": 8,
   "pass_percent": 70,
   "items": [
@@ -279,7 +279,7 @@ window.EXAMS=[
     "id": "c1-u1-l3:10",
     "c": "sounds",
     "l": "c1-u1-l3",
-    "lt": "الحروف D–F · Letters D-F",
+    "lt": "الحروف ⁦D–F⁩ · Letters D-F",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter D?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف D؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>",
@@ -301,7 +301,7 @@ window.EXAMS=[
     "id": "c1-u1-l3:11",
     "c": "sounds",
     "l": "c1-u1-l3",
-    "lt": "الحروف D–F · Letters D-F",
+    "lt": "الحروف ⁦D–F⁩ · Letters D-F",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">D</span>",
@@ -323,7 +323,7 @@ window.EXAMS=[
     "id": "c1-u1-l3:12",
     "c": "sounds",
     "l": "c1-u1-l3",
-    "lt": "الحروف D–F · Letters D-F",
+    "lt": "الحروف ⁦D–F⁩ · Letters D-F",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter E?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف E؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">egg</span> <small style=\"opacity:.8\">بيضة</small>",
@@ -345,7 +345,7 @@ window.EXAMS=[
     "id": "c1-u1-l3:13",
     "c": "sounds",
     "l": "c1-u1-l3",
-    "lt": "الحروف D–F · Letters D-F",
+    "lt": "الحروف ⁦D–F⁩ · Letters D-F",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">L</span>",
@@ -367,7 +367,7 @@ window.EXAMS=[
     "id": "c1-u1-l3:14",
     "c": "sounds",
     "l": "c1-u1-l3",
-    "lt": "الحروف D–F · Letters D-F",
+    "lt": "الحروف ⁦D–F⁩ · Letters D-F",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter F?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف F؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">lemon</span> <small style=\"opacity:.8\">ليمون</small>",
@@ -389,7 +389,7 @@ window.EXAMS=[
     "id": "c1-u1-l3:15",
     "c": "sounds",
     "l": "c1-u1-l3",
-    "lt": "الحروف D–F · Letters D-F",
+    "lt": "الحروف ⁦D–F⁩ · Letters D-F",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>",
@@ -415,7 +415,7 @@ window.EXAMS=[
   "scope": "lesson",
   "ref": "c1-u1-l4",
   "model": "A",
-  "title": "امتحان الدرس: الحروف G–I",
+  "title": "امتحان الدرس: الحروف ⁦G–I⁩",
   "minutes": 8,
   "pass_percent": 70,
   "items": [
@@ -423,7 +423,7 @@ window.EXAMS=[
     "id": "c1-u1-l4:10",
     "c": "sounds",
     "l": "c1-u1-l4",
-    "lt": "الحروف G–I · Letters G-I",
+    "lt": "الحروف ⁦G–I⁩ · Letters G-I",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter G?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف G؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
@@ -445,7 +445,7 @@ window.EXAMS=[
     "id": "c1-u1-l4:11",
     "c": "sounds",
     "l": "c1-u1-l4",
-    "lt": "الحروف G–I · Letters G-I",
+    "lt": "الحروف ⁦G–I⁩ · Letters G-I",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>",
@@ -467,7 +467,7 @@ window.EXAMS=[
     "id": "c1-u1-l4:12",
     "c": "sounds",
     "l": "c1-u1-l4",
-    "lt": "الحروف G–I · Letters G-I",
+    "lt": "الحروف ⁦G–I⁩ · Letters G-I",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter H?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف H؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span> <small style=\"opacity:.8\">تفاحة</small>",
@@ -489,7 +489,7 @@ window.EXAMS=[
     "id": "c1-u1-l4:13",
     "c": "sounds",
     "l": "c1-u1-l4",
-    "lt": "الحروف G–I · Letters G-I",
+    "lt": "الحروف ⁦G–I⁩ · Letters G-I",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Q</span>",
@@ -511,7 +511,7 @@ window.EXAMS=[
     "id": "c1-u1-l4:14",
     "c": "sounds",
     "l": "c1-u1-l4",
-    "lt": "الحروف G–I · Letters G-I",
+    "lt": "الحروف ⁦G–I⁩ · Letters G-I",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter I?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف I؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>",
@@ -533,7 +533,7 @@ window.EXAMS=[
     "id": "c1-u1-l4:15",
     "c": "sounds",
     "l": "c1-u1-l4",
-    "lt": "الحروف G–I · Letters G-I",
+    "lt": "الحروف ⁦G–I⁩ · Letters G-I",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">I</span>",
@@ -559,7 +559,7 @@ window.EXAMS=[
   "scope": "lesson",
   "ref": "c1-u1-l5",
   "model": "A",
-  "title": "امتحان الدرس: الحروف J–L",
+  "title": "امتحان الدرس: الحروف ⁦J–L⁩",
   "minutes": 8,
   "pass_percent": 70,
   "items": [
@@ -567,7 +567,7 @@ window.EXAMS=[
     "id": "c1-u1-l5:10",
     "c": "sounds",
     "l": "c1-u1-l5",
-    "lt": "الحروف J–L · Letters J-L",
+    "lt": "الحروف ⁦J–L⁩ · Letters J-L",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter J?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف J؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
@@ -589,7 +589,7 @@ window.EXAMS=[
     "id": "c1-u1-l5:11",
     "c": "sounds",
     "l": "c1-u1-l5",
-    "lt": "الحروف J–L · Letters J-L",
+    "lt": "الحروف ⁦J–L⁩ · Letters J-L",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">J</span>",
@@ -611,7 +611,7 @@ window.EXAMS=[
     "id": "c1-u1-l5:12",
     "c": "sounds",
     "l": "c1-u1-l5",
-    "lt": "الحروف J–L · Letters J-L",
+    "lt": "الحروف ⁦J–L⁩ · Letters J-L",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter K?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف K؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">nose</span> <small style=\"opacity:.8\">مناخير</small>",
@@ -633,7 +633,7 @@ window.EXAMS=[
     "id": "c1-u1-l5:13",
     "c": "sounds",
     "l": "c1-u1-l5",
-    "lt": "الحروف J–L · Letters J-L",
+    "lt": "الحروف ⁦J–L⁩ · Letters J-L",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">U</span>",
@@ -655,7 +655,7 @@ window.EXAMS=[
     "id": "c1-u1-l5:14",
     "c": "sounds",
     "l": "c1-u1-l5",
-    "lt": "الحروف J–L · Letters J-L",
+    "lt": "الحروف ⁦J–L⁩ · Letters J-L",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter L?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف L؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span> <small style=\"opacity:.8\">ملكة</small>",
@@ -677,7 +677,7 @@ window.EXAMS=[
     "id": "c1-u1-l5:15",
     "c": "sounds",
     "l": "c1-u1-l5",
-    "lt": "الحروف J–L · Letters J-L",
+    "lt": "الحروف ⁦J–L⁩ · Letters J-L",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">O</span>",
@@ -703,7 +703,7 @@ window.EXAMS=[
   "scope": "lesson",
   "ref": "c1-u1-l6",
   "model": "A",
-  "title": "امتحان الدرس: الحروف M–O",
+  "title": "امتحان الدرس: الحروف ⁦M–O⁩",
   "minutes": 8,
   "pass_percent": 70,
   "items": [
@@ -711,7 +711,7 @@ window.EXAMS=[
     "id": "c1-u1-l6:10",
     "c": "sounds",
     "l": "c1-u1-l6",
-    "lt": "الحروف M–O · Letters M-O",
+    "lt": "الحروف ⁦M–O⁩ · Letters M-O",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter M?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف M؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">box</span> <small style=\"opacity:.8\">صندوق</small>",
@@ -733,7 +733,7 @@ window.EXAMS=[
     "id": "c1-u1-l6:11",
     "c": "sounds",
     "l": "c1-u1-l6",
-    "lt": "الحروف M–O · Letters M-O",
+    "lt": "الحروف ⁦M–O⁩ · Letters M-O",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">M</span>",
@@ -755,7 +755,7 @@ window.EXAMS=[
     "id": "c1-u1-l6:12",
     "c": "sounds",
     "l": "c1-u1-l6",
-    "lt": "الحروف M–O · Letters M-O",
+    "lt": "الحروف ⁦M–O⁩ · Letters M-O",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter N?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف N؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>",
@@ -777,7 +777,7 @@ window.EXAMS=[
     "id": "c1-u1-l6:13",
     "c": "sounds",
     "l": "c1-u1-l6",
-    "lt": "الحروف M–O · Letters M-O",
+    "lt": "الحروف ⁦M–O⁩ · Letters M-O",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">O</span>",
@@ -799,7 +799,7 @@ window.EXAMS=[
     "id": "c1-u1-l6:14",
     "c": "sounds",
     "l": "c1-u1-l6",
-    "lt": "الحروف M–O · Letters M-O",
+    "lt": "الحروف ⁦M–O⁩ · Letters M-O",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter O?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف O؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">dog</span> <small style=\"opacity:.8\">كلب</small>",
@@ -821,7 +821,7 @@ window.EXAMS=[
     "id": "c1-u1-l6:15",
     "c": "sounds",
     "l": "c1-u1-l6",
-    "lt": "الحروف M–O · Letters M-O",
+    "lt": "الحروف ⁦M–O⁩ · Letters M-O",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">K</span>",
@@ -847,7 +847,7 @@ window.EXAMS=[
   "scope": "lesson",
   "ref": "c1-u1-l7",
   "model": "A",
-  "title": "امتحان الدرس: الحروف P–R",
+  "title": "امتحان الدرس: الحروف ⁦P–R⁩",
   "minutes": 8,
   "pass_percent": 70,
   "items": [
@@ -855,7 +855,7 @@ window.EXAMS=[
     "id": "c1-u1-l7:10",
     "c": "sounds",
     "l": "c1-u1-l7",
-    "lt": "الحروف P–R · Letters P-R",
+    "lt": "الحروف ⁦P–R⁩ · Letters P-R",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter P?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف P؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
@@ -877,7 +877,7 @@ window.EXAMS=[
     "id": "c1-u1-l7:11",
     "c": "sounds",
     "l": "c1-u1-l7",
-    "lt": "الحروف P–R · Letters P-R",
+    "lt": "الحروف ⁦P–R⁩ · Letters P-R",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">P</span>",
@@ -899,7 +899,7 @@ window.EXAMS=[
     "id": "c1-u1-l7:12",
     "c": "sounds",
     "l": "c1-u1-l7",
-    "lt": "الحروف P–R · Letters P-R",
+    "lt": "الحروف ⁦P–R⁩ · Letters P-R",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter Q?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف Q؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">key</span> <small style=\"opacity:.8\">مفتاح</small>",
@@ -921,7 +921,7 @@ window.EXAMS=[
     "id": "c1-u1-l7:13",
     "c": "sounds",
     "l": "c1-u1-l7",
-    "lt": "الحروف P–R · Letters P-R",
+    "lt": "الحروف ⁦P–R⁩ · Letters P-R",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">D</span>",
@@ -943,7 +943,7 @@ window.EXAMS=[
     "id": "c1-u1-l7:14",
     "c": "sounds",
     "l": "c1-u1-l7",
-    "lt": "الحروف P–R · Letters P-R",
+    "lt": "الحروف ⁦P–R⁩ · Letters P-R",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter R?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف R؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">key</span> <small style=\"opacity:.8\">مفتاح</small>",
@@ -965,7 +965,7 @@ window.EXAMS=[
     "id": "c1-u1-l7:15",
     "c": "sounds",
     "l": "c1-u1-l7",
-    "lt": "الحروف P–R · Letters P-R",
+    "lt": "الحروف ⁦P–R⁩ · Letters P-R",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">V</span>",
@@ -991,7 +991,7 @@ window.EXAMS=[
   "scope": "lesson",
   "ref": "c1-u1-l8",
   "model": "A",
-  "title": "امتحان الدرس: الحروف S–U",
+  "title": "امتحان الدرس: الحروف ⁦S–U⁩",
   "minutes": 8,
   "pass_percent": 70,
   "items": [
@@ -999,7 +999,7 @@ window.EXAMS=[
     "id": "c1-u1-l8:10",
     "c": "sounds",
     "l": "c1-u1-l8",
-    "lt": "الحروف S–U · Letters S-U",
+    "lt": "الحروف ⁦S–U⁩ · Letters S-U",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter S?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف S؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">قبعة</small>",
@@ -1021,7 +1021,7 @@ window.EXAMS=[
     "id": "c1-u1-l8:11",
     "c": "sounds",
     "l": "c1-u1-l8",
-    "lt": "الحروف S–U · Letters S-U",
+    "lt": "الحروف ⁦S–U⁩ · Letters S-U",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">B</span>",
@@ -1043,7 +1043,7 @@ window.EXAMS=[
     "id": "c1-u1-l8:12",
     "c": "sounds",
     "l": "c1-u1-l8",
-    "lt": "الحروف S–U · Letters S-U",
+    "lt": "الحروف ⁦S–U⁩ · Letters S-U",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter T?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف T؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">nose</span> <small style=\"opacity:.8\">مناخير</small>",
@@ -1065,7 +1065,7 @@ window.EXAMS=[
     "id": "c1-u1-l8:13",
     "c": "sounds",
     "l": "c1-u1-l8",
-    "lt": "الحروف S–U · Letters S-U",
+    "lt": "الحروف ⁦S–U⁩ · Letters S-U",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Y</span>",
@@ -1087,7 +1087,7 @@ window.EXAMS=[
     "id": "c1-u1-l8:14",
     "c": "sounds",
     "l": "c1-u1-l8",
-    "lt": "الحروف S–U · Letters S-U",
+    "lt": "الحروف ⁦S–U⁩ · Letters S-U",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter U?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف U؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">key</span> <small style=\"opacity:.8\">مفتاح</small>",
@@ -1109,7 +1109,7 @@ window.EXAMS=[
     "id": "c1-u1-l8:15",
     "c": "sounds",
     "l": "c1-u1-l8",
-    "lt": "الحروف S–U · Letters S-U",
+    "lt": "الحروف ⁦S–U⁩ · Letters S-U",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">B</span>",
@@ -1135,7 +1135,7 @@ window.EXAMS=[
   "scope": "lesson",
   "ref": "c1-u1-l9",
   "model": "A",
-  "title": "امتحان الدرس: الحروف V–Z",
+  "title": "امتحان الدرس: الحروف ⁦V–Z⁩",
   "minutes": 8,
   "pass_percent": 70,
   "items": [
@@ -1143,7 +1143,7 @@ window.EXAMS=[
     "id": "c1-u1-l9:16",
     "c": "sounds",
     "l": "c1-u1-l9",
-    "lt": "الحروف V–Z · Letters V-Z",
+    "lt": "الحروف ⁦V–Z⁩ · Letters V-Z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter V?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف V؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
@@ -1165,7 +1165,7 @@ window.EXAMS=[
     "id": "c1-u1-l9:17",
     "c": "sounds",
     "l": "c1-u1-l9",
-    "lt": "الحروف V–Z · Letters V-Z",
+    "lt": "الحروف ⁦V–Z⁩ · Letters V-Z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">C</span>",
@@ -1187,7 +1187,7 @@ window.EXAMS=[
     "id": "c1-u1-l9:18",
     "c": "sounds",
     "l": "c1-u1-l9",
-    "lt": "الحروف V–Z · Letters V-Z",
+    "lt": "الحروف ⁦V–Z⁩ · Letters V-Z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter W?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف W؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>",
@@ -1209,7 +1209,7 @@ window.EXAMS=[
     "id": "c1-u1-l9:19",
     "c": "sounds",
     "l": "c1-u1-l9",
-    "lt": "الحروف V–Z · Letters V-Z",
+    "lt": "الحروف ⁦V–Z⁩ · Letters V-Z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">W</span>",
@@ -1231,7 +1231,7 @@ window.EXAMS=[
     "id": "c1-u1-l9:20",
     "c": "sounds",
     "l": "c1-u1-l9",
-    "lt": "الحروف V–Z · Letters V-Z",
+    "lt": "الحروف ⁦V–Z⁩ · Letters V-Z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word ends with this sound: ks, as in \"box\"?</div><div class=\"ar-sub\">اسمع. أنهي كلمة بتنتهي بالصوت ده؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">fox</span> <small style=\"opacity:.8\">ثعلب</small>",
@@ -1253,7 +1253,7 @@ window.EXAMS=[
     "id": "c1-u1-l9:21",
     "c": "sounds",
     "l": "c1-u1-l9",
-    "lt": "الحروف V–Z · Letters V-Z",
+    "lt": "الحروف ⁦V–Z⁩ · Letters V-Z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter Y?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف Y؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">yellow</span> <small style=\"opacity:.8\">أصفر</small>",
@@ -1275,7 +1275,7 @@ window.EXAMS=[
     "id": "c1-u1-l9:22",
     "c": "sounds",
     "l": "c1-u1-l9",
-    "lt": "الحروف V–Z · Letters V-Z",
+    "lt": "الحروف ⁦V–Z⁩ · Letters V-Z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">X</span>",
@@ -1297,7 +1297,7 @@ window.EXAMS=[
     "id": "c1-u1-l9:23",
     "c": "sounds",
     "l": "c1-u1-l9",
-    "lt": "الحروف V–Z · Letters V-Z",
+    "lt": "الحروف ⁦V–Z⁩ · Letters V-Z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Which word starts with the letter Z?</div><div class=\"ar-sub\">أنهي كلمة بتبدأ بالحرف Z؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">apple</span> <small style=\"opacity:.8\">تفاحة</small>",
@@ -12376,7 +12376,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:1",
     "c": "sounds",
     "l": "c1-u1-l3",
-    "lt": "الحروف D–F Letters D-F",
+    "lt": "الحروف ⁦D–F⁩ Letters D-F",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"سمكة\" in English?</div><div class=\"ar-sub\">إزاي تقول «سمكة» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">water</span> <small style=\"opacity:.8\">مياه</small>",
@@ -12397,7 +12397,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:2",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ Letters A-C",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"book\" mean?</div><div class=\"ar-sub\">«book» يعني إيه؟</div>",
     "o": [
      "كتاب",
@@ -12418,7 +12418,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:3",
     "c": "sounds",
     "l": "c1-u1-l8",
-    "lt": "الحروف S–U Letters S-U",
+    "lt": "الحروف ⁦S–U⁩ Letters S-U",
     "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف S؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find S</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">قبعة</small>",
@@ -12460,7 +12460,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:5",
     "c": "sounds",
     "l": "c1-u1-l7",
-    "lt": "الحروف P–R Letters P-R",
+    "lt": "الحروف ⁦P–R⁩ Letters P-R",
     "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف Q؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find Q</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">key</span> <small style=\"opacity:.8\">مفتاح</small>",
@@ -12481,7 +12481,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:6",
     "c": "sounds",
     "l": "c1-u1-l3",
-    "lt": "الحروف D–F Letters D-F",
+    "lt": "الحروف ⁦D–F⁩ Letters D-F",
     "q": "<div style=\"text-align:center\"><img src=\"img/dog.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cat</span> <small style=\"opacity:.8\">قطة</small>",
@@ -12502,7 +12502,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:7",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ Letters A-C",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قطة\" in English?</div><div class=\"ar-sub\">إزاي تقول «قطة» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">octopus</span> <small style=\"opacity:.8\">أخطبوط</small>",
@@ -12523,7 +12523,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:8",
     "c": "sounds",
     "l": "c1-u1-l4",
-    "lt": "الحروف G–I Letters G-I",
+    "lt": "الحروف ⁦G–I⁩ Letters G-I",
     "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف I؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find I</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">pen</span> <small style=\"opacity:.8\">قلم</small>",
@@ -12544,7 +12544,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:9",
     "c": "sounds",
     "l": "c1-u1-l9",
-    "lt": "الحروف V–Z Letters V-Z",
+    "lt": "الحروف ⁦V–Z⁩ Letters V-Z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"أصفر\" in English?</div><div class=\"ar-sub\">إزاي تقول «أصفر» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span> <small style=\"opacity:.8\">قمر</small>",
@@ -12565,7 +12565,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:10",
     "c": "sounds",
     "l": "c1-u1-l4",
-    "lt": "الحروف G–I Letters G-I",
+    "lt": "الحروف ⁦G–I⁩ Letters G-I",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قبعة\" in English?</div><div class=\"ar-sub\">إزاي تقول «قبعة» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
@@ -12586,7 +12586,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:11",
     "c": "sounds",
     "l": "c1-u1-l5",
-    "lt": "الحروف J–L Letters J-L",
+    "lt": "الحروف ⁦J–L⁩ Letters J-L",
     "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف J؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find J</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">sun</span> <small style=\"opacity:.8\">شمس</small>",
@@ -12607,7 +12607,7 @@ window.EXAMS=[
     "id": "c1-u1-exam:12",
     "c": "sounds",
     "l": "c1-u1-l6",
-    "lt": "الحروف M–O Letters M-O",
+    "lt": "الحروف ⁦M–O⁩ Letters M-O",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"مناخير\" in English?</div><div class=\"ar-sub\">إزاي تقول «مناخير» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">queen</span> <small style=\"opacity:.8\">ملكة</small>",
@@ -14155,7 +14155,7 @@ window.EXAMS=[
     "id": "c1-final-exam:10",
     "c": "sounds",
     "l": "c1-u1-l7",
-    "lt": "الحروف P–R Letters P-R",
+    "lt": "الحروف ⁦P–R⁩ Letters P-R",
     "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف P؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find P</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">juice</span> <small style=\"opacity:.8\">عصير</small>",
@@ -14197,7 +14197,7 @@ window.EXAMS=[
     "id": "c1-final-exam:12",
     "c": "sounds",
     "l": "c1-u1-l5",
-    "lt": "الحروف J–L Letters J-L",
+    "lt": "الحروف ⁦J–L⁩ Letters J-L",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"key\" mean?</div><div class=\"ar-sub\">«key» يعني إيه؟</div>",
     "o": [
      "عصير",
@@ -14386,7 +14386,7 @@ window.EXAMS=[
     "id": "c1-final-exam:21",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ Letters A-C",
     "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">أنهي كلمة بتبدأ بالحرف B؟</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Find B</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span> <small style=\"opacity:.8\">كتاب</small>",
@@ -14428,7 +14428,7 @@ window.EXAMS=[
     "id": "c1-final-exam:23",
     "c": "sounds",
     "l": "c1-u1-l2",
-    "lt": "الحروف A–C Letters A-C",
+    "lt": "الحروف ⁦A–C⁩ Letters A-C",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"cat\" mean?</div><div class=\"ar-sub\">«cat» يعني إيه؟</div>",
     "o": [
      "مياه",
@@ -14512,7 +14512,7 @@ window.EXAMS=[
     "id": "c1-final-exam:27",
     "c": "sounds",
     "l": "c1-u1-l6",
-    "lt": "الحروف M–O Letters M-O",
+    "lt": "الحروف ⁦M–O⁩ Letters M-O",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"octopus\" mean?</div><div class=\"ar-sub\">«octopus» يعني إيه؟</div>",
     "o": [
      "أخطبوط",
