@@ -1823,3 +1823,18 @@ html body main.wrap #lhead.lesson-head>.emoji,html body main.wrap #lhead.lesson-
 html body main.wrap #lhead.lesson-head>h1{grid-column:1/-1;grid-row:1}
 html body main.wrap #lhead.lesson-head>.lh-att{justify-self:end}}
 @media(max-width:430px){html body main.wrap #lhead.lesson-head>h1{white-space:normal!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-overflow:ellipsis;min-width:0}}
+
+/* hard-pass r8: 44px tap targets, no sideways clipping of the card-jump grid */
+html body header.topbar .pill,html body header.topbar #zbtn,html body header.topbar #sfxp{min-height:44px!important;height:44px!important;min-width:44px!important;box-sizing:border-box!important;justify-content:center!important}
+html body header.topbar #srq{height:44px!important;min-height:44px!important}
+html body .lvstrip .wrap a.lvb,html body #lvstrip a.lvb{min-height:44px!important;height:44px!important;min-width:44px!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important}
+html body .pl-mute,html body #plmute{min-width:44px!important;min-height:44px!important;width:44px!important;height:44px!important}
+html body #lhead .lh-att{min-height:44px!important;height:44px!important;min-width:44px!important}
+html body #azg summary{min-height:44px;display:flex;align-items:center}
+html body #azg .azs{grid-auto-flow:row!important;grid-template-rows:none!important;grid-template-columns:repeat(auto-fill,minmax(44px,1fr))!important;grid-auto-columns:auto!important;overflow-x:visible!important;direction:ltr}
+html body #azg .azs button{width:100%!important;height:44px!important;min-width:44px}
+html body header.topbar .stats{height:44px!important}
+html body header.topbar .stats .pill,html body header.topbar .stats #zbtn,html body header.topbar .stats #sfxp{height:44px!important;min-height:44px!important;min-width:44px!important}
+html body:not(.v5-quiz) header.topbar #lvstrip .wrap,html body header.topbar #lvstrip .wrap{height:44px!important}
+html body main.wrap #lhead.lesson-head{grid-template-columns:38px 1fr auto auto}
+html body .pl-ar{min-height:44px!important}

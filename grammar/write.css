@@ -103,3 +103,9 @@
 
 /* ---------- tiny english prompt ---------- */
 .tinyen{font-size:13px;color:#B8A88F;margin-top:6px}
+
+/* hard-pass r8: no sideways scroll, 44px header controls */
+@keyframes bobv{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.wmap-head .big-pen{animation:bobv 3s ease-in-out infinite}
+html,body{overflow-x:hidden;max-width:100%}
+.topbar .chip{min-height:44px;min-width:44px;justify-content:center;box-sizing:border-box}

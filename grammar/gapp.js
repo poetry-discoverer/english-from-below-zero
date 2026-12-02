@@ -26,7 +26,7 @@ function guide(text,clip,pose,en){
   <div class="bubble" ${hasA(clip)?`data-a="play" data-clip="${clip}"`:''}>${esc(text)}${en?`<div class="tinyen" dir="ltr" lang="en">${esc(en)}</div>`:''}
   ${hasA(clip)?`<button class="say" data-a="play" data-clip="${clip}">🔊 اسمع المعلّم</button>`:''}</div></div>`;
 }
-function topbar(title){return `<div class="topbar"><button class="chip" data-a="home">🏠</button><div class="unit">${esc(title)}</div><a class="chip" href="../index.html" style="text-decoration:none;color:inherit" aria-label="الرئيسية">🏠 الرئيسية</a><div class="chip xp">⭐ <span class="n">${S.xp}</span></div></div>`}
+function topbar(title,isMap){return `<div class="topbar">${isMap?'<a class="chip" href="../index.html" style="text-decoration:none;color:inherit" aria-label="الرئيسية">🏠</a>':'<button class="chip" data-a="home" aria-label="قائمة الدروس">🏠</button>'}<div class="unit">${esc(title)}</div><div class="chip xp">⭐ <span class="n">${S.xp}</span></div></div>`}
 function confetti(){const c=$('#confetti');const cols=['#58CC02','#1CB0F6','#FF7A1A','#FFC800','#FF5A5A'];for(let i=0;i<60;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.background=cols[i%5];e.style.animationDuration=(1.5+Math.random()*1.5)+'s';e.style.transform='rotate('+(Math.random()*360)+'deg)';c.appendChild(e);setTimeout(()=>e.remove(),3200)}}
 function addXP(n){S.xp+=n;save();const el=$('.chip.xp .n');if(el){el.textContent=S.xp;el.classList.add('bump');setTimeout(()=>el.classList.remove('bump'),250)}}
 function playTone(ok){try{const C=window.AudioContext||window.webkitAudioContext;const x=playTone._x||(playTone._x=new C());const o=x.createOscillator(),g=x.createGain();o.connect(g);g.connect(x.destination);o.frequency.value=ok?660:220;g.gain.setValueAtTime(.15,x.currentTime);g.gain.exponentialRampToValueAtTime(.001,x.currentTime+.25);o.start();o.stop(x.currentTime+.26)}catch(e){}}
@@ -36,7 +36,7 @@ const shuf=(a,seed)=>{a=a.slice();let s=seed||1;for(let i=a.length-1;i>0;i--){s=
 function unlocked(n){return true} /* all lessons open; progress still tracked (Omar, Dec 1) */
 function renderMap(){
   stopAudio();G=null;
-  let h=topbar('قواعد من تحت الصفر')+`<div class="stage"><div class="wmap-head"><div class="big-pen">🗣️</div><h1>قواعد من تحت الصفر</h1><p>القواعد بالمصري، خطوة خطوة. مناسب من سن ٦ سنين (الشرح بالعربي).</p></div>`;
+  let h=topbar('قواعد من تحت الصفر',true)+`<div class="stage"><div class="wmap-head"><div class="big-pen">🗣️</div><h1>قواعد من تحت الصفر</h1><p>القواعد بالمصري، خطوة خطوة. مناسب من سن ٦ سنين (الشرح بالعربي).</p></div>`;
   D.levels.forEach(lv=>{
     const ls=D.lessons.filter(l=>l.level===lv.n);const done=ls.filter(l=>S.done[l.id]).length;
     h+=`<div class="wlevel"><div class="wlv-head"><div class="wlv-n">${lv.n}</div><div><div class="wlv-t">${esc(lv.title)}</div><div class="wlv-s">${esc(lv.sub)} · ${done}/${ls.length}</div></div></div><div class="wnodes">`;

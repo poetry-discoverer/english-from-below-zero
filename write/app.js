@@ -209,7 +209,7 @@ function guide(text,clip,pose,en){
   <div class="bubble" ${hasA(clip)?`data-a="play" data-clip="${clip}"`:''}>${esc(text)}${en?`<div class="tinyen" dir="ltr" lang="en">${esc(en)}</div>`:''}
   ${hasA(clip)?`<button class="say" data-a="play" data-clip="${clip}">🔊 اسمع المعلّم</button>`:''}</div></div>`;
 }
-function topbar(t){return `<div class="topbar"><div class="chip xp">★ <span class="n" id="xpN">${S.xp}</span></div><div class="unit">${esc(t||'الكتابة من تحت الصفر')}</div><div class="chip streak"><a href="../" style="color:inherit;text-decoration:none">🏠</a></div></div>`}
+function topbar(t){return `<div class="topbar"><div class="chip xp">★ <span class="n" id="xpN">${S.xp}</span></div><div class="unit">${esc(t||'الكتابة من تحت الصفر')}</div><a class="chip streak" href="../" aria-label="الرئيسية" style="text-decoration:none">🏠</a></div>`}
 function prog(steps,idx){return `<div class="prog">`+steps.map((s,i)=>`<i class="${i<idx?'on':''}"></i>`).join('')+`</div>`}
 function addXP(n){S.xp+=n;save();const el=$('#xpN');if(el)el.textContent=S.xp}
 function confetti(){const c=$('#confetti');c.innerHTML='';const cols=['#FF7A1A','#58CC02','#1CB0F6','#FFC800','#A560FF','#FF4B4B'];for(let i=0;i<30;i++){const p=document.createElement('i');p.style.left=Math.random()*100+'%';p.style.background=cols[i%cols.length];p.style.animationDuration=(1.6+Math.random()*1.4)+'s';c.appendChild(p)}setTimeout(()=>c.innerHTML='',3200)}
