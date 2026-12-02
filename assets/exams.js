@@ -39,17 +39,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">When we read a word, we use...</div><div class=\"ar-sub\">لما نقرا كلمة بنستخدم...</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the name</span> <small style=\"opacity:.8\">الاسم</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">the shape</span> <small style=\"opacity:.8\">الشكل</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">the colour</span> <small style=\"opacity:.8\">اللون</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the name</span> <small style=\"opacity:.8\">الاسم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the shape</span> <small style=\"opacity:.8\">الشكل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the colour</span> <small style=\"opacity:.8\">اللون</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t."],
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">When we read a word, we use...</div><div class=\"ar-sub\">لما نقرا كلمة بنستخدم...</div>"
    },
@@ -249,7 +249,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">W</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">S</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">D</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">C</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">V</span>"
     ],
@@ -595,7 +595,7 @@ window.EXAMS=[
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">J</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">R</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">K</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">G</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">H</span>"
     ],
     "a": 0,
     "ex": [
@@ -924,7 +924,7 @@ window.EXAMS=[
     "lt": "الحروف P–R · Letters P-R",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which letter does this word start with?</div><div class=\"ar-sub\">اسمع. الكلمة دي بتبدأ بأنهي حرف؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">C</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">D</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Q</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">M</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">W</span>"
@@ -4260,50 +4260,6 @@ window.EXAMS=[
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
    },
    {
-    "id": "c1-u5-l1:13",
-    "c": "sounds",
-    "l": "c1-u5-l1",
-    "lt": "المقاطع · Syllables",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
-   },
-   {
-    "id": "c1-u5-l1:14",
-    "c": "sounds",
-    "l": "c1-u5-l1",
-    "lt": "المقاطع · Syllables",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>"
-    ],
-    "a": 0,
-    "ex": [
-     "صح. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
-   },
-   {
     "id": "c1-u5-l1:15",
     "c": "sounds",
     "l": "c1-u5-l1",
@@ -4321,50 +4277,6 @@ window.EXAMS=[
      "صح. table فيها مقطعين: ta-ble.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. table فيها مقطعين: ta-ble.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. table فيها مقطعين: ta-ble."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
-   },
-   {
-    "id": "c1-u5-l1:16",
-    "c": "sounds",
-    "l": "c1-u5-l1",
-    "lt": "المقاطع · Syllables",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. apple فيها مقطعين: ap-ple.",
-     "صح. apple فيها مقطعين: ap-ple.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. apple فيها مقطعين: ap-ple.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. apple فيها مقطعين: ap-ple."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
-   },
-   {
-    "id": "c1-u5-l1:17",
-    "c": "sounds",
-    "l": "c1-u5-l1",
-    "lt": "المقاطع · Syllables",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. window فيها مقطعين: win-dow.",
-     "صح. window فيها مقطعين: win-dow.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. window فيها مقطعين: win-dow.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>. window فيها مقطعين: win-dow."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
@@ -4390,28 +4302,6 @@ window.EXAMS=[
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
-   },
-   {
-    "id": "c1-u5-l1:19",
-    "c": "sounds",
-    "l": "c1-u5-l1",
-    "lt": "المقاطع · Syllables",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>"
-    ],
-    "a": 2,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. tomato فيها 3 مقاطع: to-ma-to.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. tomato فيها 3 مقاطع: to-ma-to.",
-     "صح. tomato فيها 3 مقاطع: to-ma-to.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>. tomato فيها 3 مقاطع: to-ma-to."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
    }
   ]
  },
@@ -4433,17 +4323,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ta-BLE</span> <small style=\"opacity:.8\">التاني</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ta-BLE</span> <small style=\"opacity:.8\">التاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر على المقطع الأول: TA-ble.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span>. النبر على المقطع الأول: TA-ble."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble."],
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span>. النبر على المقطع الأول: TA-ble.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -4455,17 +4345,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">AP-ple</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ap-PLE</span> <small style=\"opacity:.8\">التاني</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ap-PLE</span> <small style=\"opacity:.8\">التاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر على المقطع الأول: AP-ple.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">AP-ple</span>. النبر على المقطع الأول: AP-ple."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">AP-ple</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: AP-ple.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">AP-ple</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: AP-ple."],
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">AP-ple</span>. النبر على المقطع الأول: AP-ple.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">AP-ple</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: AP-ple.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">AP-ple</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: AP-ple."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">AP-ple</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -4477,17 +4367,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">win-DOW</span> <small style=\"opacity:.8\">التاني</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">win-DOW</span> <small style=\"opacity:.8\">التاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر على المقطع الأول: WIN-dow.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span>. النبر على المقطع الأول: WIN-dow."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow."],
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span>. النبر على المقطع الأول: WIN-dow.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -4499,17 +4389,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">DOC-tor</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">doc-TOR</span> <small style=\"opacity:.8\">التاني</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">doc-TOR</span> <small style=\"opacity:.8\">التاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر على المقطع الأول: DOC-tor.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">DOC-tor</span>. النبر على المقطع الأول: DOC-tor."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">DOC-tor</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: DOC-tor.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">DOC-tor</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: DOC-tor."],
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">DOC-tor</span>. النبر على المقطع الأول: DOC-tor.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">DOC-tor</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: DOC-tor.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">DOC-tor</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: DOC-tor."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">DOC-tor</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -4521,17 +4411,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">A-gain</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a-GAIN</span> <small style=\"opacity:.8\">التاني</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">a-GAIN</span> <small style=\"opacity:.8\">التاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-GAIN</span>. النبر على المقطع التاني: a-GAIN.",
-     "صح. النبر على المقطع التاني: a-GAIN."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-GAIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: a-GAIN.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-GAIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: a-GAIN."],
+     "صح. النبر على المقطع التاني: a-GAIN.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-GAIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: a-GAIN.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-GAIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: a-GAIN."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a-GAIN</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -4543,17 +4433,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">BE-gin</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span>. النبر على المقطع التاني: be-GIN.",
-     "صح. النبر على المقطع التاني: be-GIN."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN."],
+     "صح. النبر على المقطع التاني: be-GIN.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -4565,17 +4455,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">TO-day</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">to-DAY</span> <small style=\"opacity:.8\">التاني</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">to-DAY</span> <small style=\"opacity:.8\">التاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">to-DAY</span>. النبر على المقطع التاني: to-DAY.",
-     "صح. النبر على المقطع التاني: to-DAY."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">to-DAY</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: to-DAY.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">to-DAY</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: to-DAY."],
+     "صح. النبر على المقطع التاني: to-DAY.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">to-DAY</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: to-DAY.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">to-DAY</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: to-DAY."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">to-DAY</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -4587,17 +4477,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">HO-tel</span> <small style=\"opacity:.8\">الأول</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span>. النبر على المقطع التاني: ho-TEL.",
-     "صح. النبر على المقطع التاني: ho-TEL."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL."],
+     "صح. النبر على المقطع التاني: ho-TEL.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    }
@@ -4622,16 +4512,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">BA-na-na</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">ba-NA-na</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ba-na-NA</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ba-na-NA</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ba-NA-na</span>. النبر في ba-NA-na.",
      "صح. النبر في ba-NA-na.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ba-NA-na</span>. النبر في ba-NA-na.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ba-NA-na</span>. النبر في ba-NA-na."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ba-NA-na</span>. النبر في ba-NA-na."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">ba-NA-na</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
    },
@@ -4644,16 +4534,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">A-bout</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ab-OUT</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ab-OUT</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT.",
      "صح. النبر في a-BOUT.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
    },
@@ -4666,16 +4556,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">fa-MI-ly</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fa-mi-LY</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fa-mi-LY</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر في FA-mi-ly.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
    },
@@ -4688,16 +4578,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea-CHER</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea-cher (الاتنين بنفس القوة)</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea-cher (الاتنين بنفس القوة)</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر في TEA-cher.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
    },
@@ -4710,16 +4600,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">COM-pu-ter</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-pu-TER</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-pu-TER</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter.",
      "صح. النبر في com-PU-ter.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
    }
@@ -4876,16 +4766,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">pick it up</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">turn it up</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">take it off</span>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">take it off</span>"
+    ],
     "a": 2,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>. العبارة هي: turn it off.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>. العبارة هي: turn it off.",
-     "صح. العبارة هي: turn it off."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>. العبارة هي: turn it off."],
+     "صح. العبارة هي: turn it off.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>. العبارة هي: turn it off."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">turn it off</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
    },
@@ -4898,16 +4788,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">is it a cat</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">what is this</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">who is it</span>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">what is this</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">who is it</span>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>. العبارة هي: what is it.",
      "صح. العبارة هي: what is it.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>. العبارة هي: what is it.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>. العبارة هي: what is it."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>. العبارة هي: what is it."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">what is it</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which phrase do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
    }
@@ -5329,12 +5219,16 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 1: Is the van hot?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">No, it is not.</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is cold.</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">It is wet.</span>"
     ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. Yes. The van is hot.",
-     "صح. Yes. The van is hot."
+     "صح. Yes. The van is hot.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. Yes. The van is hot.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>. Yes. The van is hot."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">Yes, it is.</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Story 1: Is the van hot?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
@@ -6510,16 +6404,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">I am = أنا ...</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">he is = هو ...</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">you are = انت ...</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">she is = هي ...</span>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">you are = انت ...</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">she is = هي ...</span>"
+    ],
     "a": 2,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">you are = انت ...</span>. You are يعني انت ...، مش أنا.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">you are = انت ...</span>. You are يعني انت ...، مش أنا.",
-     "صح. You are يعني انت ...، مش أنا."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">you are = انت ...</span>. You are يعني انت ...، مش أنا."],
+     "صح. You are يعني انت ...، مش أنا.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">you are = انت ...</span>. You are يعني انت ...، مش أنا."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">you are = انت ...</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"You are\" mean?</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
@@ -6998,16 +6892,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">عندي 30 سنة</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">انا من مصر</span>"
-    ,
-    "صباح الخير"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">انا من مصر</span>",
+     "صباح الخير"
+    ],
     "a": 0,
     "ex": [
      "صح. My name is يعني اسمي، وAli هو الاسم.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>. My name is يعني اسمي، وAli هو الاسم.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>. My name is يعني اسمي، وAli هو الاسم.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>. My name is يعني اسمي، وAli هو الاسم."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>. My name is يعني اسمي، وAli هو الاسم."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">اسمي علي</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">\"My name is Ali\" means...</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
@@ -7020,16 +6914,16 @@ window.EXAMS=[
     "o": [
      "أنا من مصر",
      "اسمي زايد",
-     "عندي أربعين سنة"
-    ,
-    "أنا بحب مصر"],
+     "عندي أربعين سنة",
+     "أنا بحب مصر"
+    ],
     "a": 0,
     "ex": [
      "صح. I am from ... يعني أنا من ... فـ I am from Egypt يعني أنا من مصر.",
      "غلط. الصح هو أنا من مصر. I am from ... يعني أنا من ... فـ I am from Egypt يعني أنا من مصر.",
+     "غلط. الصح هو أنا من مصر. I am from ... يعني أنا من ... فـ I am from Egypt يعني أنا من مصر.",
      "غلط. الصح هو أنا من مصر. I am from ... يعني أنا من ... فـ I am from Egypt يعني أنا من مصر."
-    ,
-    "غلط. الصح هو أنا من مصر. I am from ... يعني أنا من ... فـ I am from Egypt يعني أنا من مصر."],
+    ],
     "why": "أنا من مصر",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">\"I am from Egypt\" means...</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    }
@@ -9510,16 +9404,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = من فضلك</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = آسف</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = صباح الخير</span>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = آسف</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = صباح الخير</span>"
+    ],
     "a": 0,
     "ex": [
      "صح. Thank you = شكرا.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>. Thank you = شكرا.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>. Thank you = شكرا.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>. Thank you = شكرا."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>. Thank you = شكرا."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Thank you\" = شكرا</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"Thank you\" mean?</div><div class=\"ar-sub\">معنى \"Thank you\" إيه؟</div>"
    },
@@ -9532,16 +9426,16 @@ window.EXAMS=[
     "o": [
      "<span dir=\"auto\">\"Goodbye\" = شكرا</span>",
      "<span dir=\"auto\">\"Goodbye\" = اتفضل</span>",
-     "<span dir=\"auto\">\"Goodbye\" = مع السلامة</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Goodbye\" = أهلًا</span>"],
+     "<span dir=\"auto\">\"Goodbye\" = مع السلامة</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">\"Goodbye\" = أهلًا</span>"
+    ],
     "a": 2,
     "ex": [
      "غلط. الصح هو \"Goodbye\" = مع السلامة. Goodbye يعني مع السلامة.",
      "غلط. الصح هو \"Goodbye\" = مع السلامة. Goodbye يعني مع السلامة.",
-     "صح. Goodbye يعني مع السلامة."
-    ,
-    "غلط. الصح هو <span dir=\"auto\">\"Goodbye\" = مع السلامة</span>. Goodbye يعني مع السلامة."],
+     "صح. Goodbye يعني مع السلامة.",
+     "غلط. الصح هو <span dir=\"auto\">\"Goodbye\" = مع السلامة</span>. Goodbye يعني مع السلامة."
+    ],
     "why": "\"Goodbye\" = مع السلامة",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"Goodbye\" mean?</div><div class=\"ar-sub\">معنى \"Goodbye\" إيه؟</div>"
    }
@@ -11426,13 +11320,11 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Please.</span> <small style=\"opacity:.8\">لو سمحت / من فضلك.</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you.</span> <small style=\"opacity:.8\">شكرا.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I do not understand.</span> <small style=\"opacity:.8\">أنا مش فاهم.</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">Excuse me.</span> <small style=\"opacity:.8\">لو سمحت (لفت انتباه)</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">I do not understand.</span> <small style=\"opacity:.8\">أنا مش فاهم.</small>"
     ],
     "a": 0,
     "ex": [
      "صح. Please. يعني لو سمحت / من فضلك.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Please.</span>. Please. يعني لو سمحت / من فضلك.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Please.</span>. Please. يعني لو سمحت / من فضلك.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">Please.</span>. Please. يعني لو سمحت / من فضلك."
     ],
@@ -12488,17 +12380,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">When we read a word, we use...</div><div class=\"ar-sub\">لما نقرا كلمة بنستخدم...</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">the name</span> <small style=\"opacity:.8\">الاسم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">the shape</span> <small style=\"opacity:.8\">الشكل</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">the colour</span> <small style=\"opacity:.8\">اللون</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the shape</span> <small style=\"opacity:.8\">الشكل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">the colour</span> <small style=\"opacity:.8\">اللون</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
-     "صح. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t."],
+     "صح. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span> <small style=\"opacity:.8\">الصوت</small>. بنقرا بالصوت، مش بالاسم. في كلمة cat الصوت هو k-a-t."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">the sound</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">When we read a word, we use...</div><div class=\"ar-sub\">لما نقرا كلمة بنستخدم...</div>"
    },
@@ -13596,17 +13488,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">PO-lice</span> <small style=\"opacity:.8\">الأول</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">PO-lice</span> <small style=\"opacity:.8\">الأول</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر على المقطع التاني: po-LICE.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span>. النبر على المقطع التاني: po-LICE."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: po-LICE.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: po-LICE."],
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span>. النبر على المقطع التاني: po-LICE.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: po-LICE.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: po-LICE."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">po-LICE</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -13619,16 +13511,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">fa-mi-LY</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fa-MI-ly</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fa-MI-ly</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly.",
      "صح. النبر في FA-mi-ly.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>. النبر في FA-mi-ly."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">FA-mi-ly</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
    },
@@ -13663,16 +13555,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea-cher (الاتنين بنفس القوة)</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea-CHER</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tea-CHER</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher.",
      "صح. النبر في TEA-cher.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>. النبر في TEA-cher."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">TEA-cher</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
    },
@@ -13750,41 +13642,19 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">HO-tel</span> <small style=\"opacity:.8\">الأول</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">HO-tel</span> <small style=\"opacity:.8\">الأول</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر على المقطع التاني: ho-TEL.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span>. النبر على المقطع التاني: ho-TEL."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL."],
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span>. النبر على المقطع التاني: ho-TEL.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: ho-TEL."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">ho-TEL</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
-   },
-   {
-    "id": "c1-u5-exam:9",
-    "c": "sounds",
-    "l": "c1-u5-exam",
-    "lt": "امتحان الوحدة 5",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>",
-    "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">3</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">4</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">2</span>"
-    ],
-    "a": 1,
-    "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد.",
-     "صح. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>. مقطع واحد."
-    ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">1</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. How many parts does the word have?</div><div class=\"ar-sub\">اسمع. الكلمة فيها كام مقطع؟</div>"
    },
    {
     "id": "c1-u5-exam:10",
@@ -13795,16 +13665,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-pu-TER</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">COM-pu-ter</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+    ],
     "a": 2,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter.",
-     "صح. النبر في com-PU-ter."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter."],
+     "صح. النبر في com-PU-ter.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>. النبر في com-PU-ter."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">com-PU-ter</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
    },
@@ -13816,17 +13686,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">BE-gin</span> <small style=\"opacity:.8\">الأول</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">BE-gin</span> <small style=\"opacity:.8\">الأول</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر على المقطع التاني: be-GIN.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span>. النبر على المقطع التاني: be-GIN."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN."],
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span>. النبر على المقطع التاني: be-GIN.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span> <small style=\"opacity:.8\">التاني</small>. النبر على المقطع التاني: be-GIN."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">be-GIN</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -14458,17 +14328,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">ta-BLE</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span>. النبر على المقطع الأول: TA-ble.",
-     "صح. النبر على المقطع الأول: TA-ble."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble."],
+     "صح. النبر على المقطع الأول: TA-ble.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: TA-ble."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">TA-ble</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
@@ -14921,16 +14791,16 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">ab-OUT</span>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A-bout</span>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">A-bout</span>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">all equal</span> <small style=\"opacity:.8\">كلهم بنفس القوة</small>"
+    ],
     "a": 0,
     "ex": [
      "صح. النبر في a-BOUT.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT.",
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>. النبر في a-BOUT."],
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a-BOUT</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Where is the loud part?</div><div class=\"ar-sub\">اسمع. فين المقطع العالي؟</div>"
    },
@@ -14986,17 +14856,17 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">win-DOW</span> <small style=\"opacity:.8\">التاني</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>"
-    ,
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
-    "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"],
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">equal</span> <small style=\"opacity:.8\">الاتنين بنفس القوة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">no stress</span> <small style=\"opacity:.8\">مفيش مقطع أعلى</small>"
+    ],
     "a": 1,
     "ex": [
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span>. النبر على المقطع الأول: WIN-dow.",
-     "صح. النبر على المقطع الأول: WIN-dow."
-    ,
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow.",
-    "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow."],
+     "صح. النبر على المقطع الأول: WIN-dow.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span> <small style=\"opacity:.8\">الأول</small>. النبر على المقطع الأول: WIN-dow."
+    ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">WIN-dow</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which part is loud?</div><div class=\"ar-sub\">اسمع. أنهي مقطع صوته أعلى؟</div>"
    },
