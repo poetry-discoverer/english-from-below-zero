@@ -1,0 +1,39 @@
+c3-u2-l1-intro|ar|كلمتين آخرهم صوته زي بعض بنقول عليهم قافية. اسمع: cat و hat. الصوت الأخير واحد.
+c3-u2-l1-cat|en|cat
+c3-u2-l1-hat|en|hat
+c3-u2-l1-bee|en|bee
+c3-u2-l1-tree|en|tree
+c3-u2-l1-car|en|car
+c3-u2-l1-star|en|star
+c3-u2-l2-intro|ar|كلمتين تانيين آخرهم زي بعض. اسمع وقلّد.
+c3-u2-l2-boat|en|boat
+c3-u2-l2-goat|en|goat
+c3-u2-l2-cake|en|cake
+c3-u2-l2-snake|en|snake
+c3-u2-l2-fox|en|fox
+c3-u2-l2-box|en|box
+c3-u2-l3-intro|ar|كمان قوافي. اسمع آخر الكلمة.
+c3-u2-l3-mouse|en|mouse
+c3-u2-l3-house|en|house
+c3-u2-l3-ring|en|ring
+c3-u2-l3-king|en|king
+c3-u2-l3-clock|en|clock
+c3-u2-l3-sock|en|sock
+c3-u2-l4-intro|ar|الكلمات دي كلها بتبدأ بنفس الصوت. اسمع أول الكلمة: b, b, ball. شفايفك بتتقفل وبعدين بتتفتح بنفخة.
+c3-u2-l4-ball|en|ball
+c3-u2-l4-bus|en|bus
+c3-u2-l4-bed|en|bed
+c3-u2-l4-bird|en|bird
+c3-u2-l4-baby|en|baby
+c3-u2-l5-intro|ar|الكلمات دي كلها بتبدأ بصوت m. شفايفك مقفولة والصوت بيطلع من مناخيرك: mmm.
+c3-u2-l5-moon|en|moon
+c3-u2-l5-milk|en|milk
+c3-u2-l5-mouth|en|mouth
+c3-u2-l5-mouse|en|mouse
+c3-u2-l5-map|en|map
+c3-u2-l6-intro|ar|الكلمات دي كلها بتبدأ بصوت s. هوا طالع بين السنان من غير صوت: sss.
+c3-u2-l6-sun|en|sun
+c3-u2-l6-sock|en|sock
+c3-u2-l6-star|en|star
+c3-u2-l6-snake|en|snake
+c3-u2-l6-spoon|en|spoon
