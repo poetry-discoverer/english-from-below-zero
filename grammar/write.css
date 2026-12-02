@@ -72,7 +72,9 @@
 
 /* ---------- tiles ---------- */
 .wtarget{min-height:52px;background:#FFFBF4;border:2px dashed #E0CFB8;border-radius:14px;padding:10px;
-  font-size:20px;font-weight:800;text-align:center;line-height:1.6}
+  font-size:20px;font-weight:800;text-align:center;line-height:1.6;display:flex;flex-wrap:wrap;gap:8px 8px;justify-content:center;align-items:center;direction:ltr}
+.wtarget .wtile{display:inline-block;box-sizing:border-box;line-height:1.3;margin:0}
+.wtarget .wph{flex:1 1 100%;text-align:center}
 .wph{color:#C4B49C;font-size:15px;font-weight:400}
 .wtiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
 .wtile{background:#fff;border:2px solid #F1E3D0;border-radius:12px;padding:9px 14px;font-size:18px;font-weight:800;
@@ -103,9 +105,3 @@
 
 /* ---------- tiny english prompt ---------- */
 .tinyen{font-size:13px;color:#B8A88F;margin-top:6px}
-
-/* hard-pass r8: no sideways scroll, 44px header controls */
-@keyframes bobv{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
-.wmap-head .big-pen{animation:bobv 3s ease-in-out infinite}
-html,body{overflow-x:hidden;max-width:100%}
-.topbar .chip{min-height:44px;min-width:44px;justify-content:center;box-sizing:border-box}
