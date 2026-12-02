@@ -1845,3 +1845,7 @@ html body header.topbar .stats.stats{flex-wrap:wrap!important;gap:4px!important;
 html body header.topbar .stats .pill{padding-inline:8px!important}
 html body header.topbar .stats.stats,html body header.topbar .wrap.wrap{height:auto!important;min-height:44px}
 }
+
+/* start track home card: keep the big orange CTA look against the generic .card rules */
+.card.start-card{display:block!important;background:#f26b21!important;color:#fff!important;text-align:center!important;font-weight:900;font-size:1.4em;padding:18px!important;border:0!important;min-height:0!important;box-shadow:0 4px 0 #d14e0e!important}
+.card.start-card small{display:block;font-weight:600;font-size:.6em;margin-top:6px;opacity:.95;color:#fff!important}
