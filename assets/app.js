@@ -1481,3 +1481,18 @@ new MutationObserver(function(){if(!T)T=setTimeout(run,60)}).observe(document.do
 ;(function(){var T=0;function fl(){T=0;try{var a=document.body.getElementsByTagName('*');for(var i=0;i<a.length;i++){var e=a[i];if(e.__fl||e.tagName==='SCRIPT'||e.tagName==='STYLE'||e.tagName==='svg'||e.closest&&e.closest('svg'))continue;var h=false;for(var c=e.firstChild;c;c=c.nextSibling){if(c.nodeType===3&&c.textContent.trim()){h=true;break}}if(!h)continue;var f=parseFloat(getComputedStyle(e).fontSize);if(f&&f<13){e.style.setProperty('font-size','13px','important')}e.__fl=1}var tg=document.querySelectorAll('button.pl-next,a.btn,.pill,.zbtn');for(var j=0;j<tg.length;j++){var b=tg[j];if(b.offsetParent&&b.getBoundingClientRect().height<44){b.style.setProperty('min-height','44px','important')}}}catch(x){}}
 function s(){if(!T)T=setTimeout(fl,250)}
 if(document.body){new MutationObserver(s).observe(document.body,{childList:true,subtree:true,characterData:true});s()}else document.addEventListener('DOMContentLoaded',function(){new MutationObserver(s).observe(document.body,{childList:true,subtree:true});s()})})();
+
+/* level strip order (RTL, right to left): medals, points, bar, level */
+(function(){
+  try{
+    var h=document.querySelector('header.topbar'); if(!h)return;
+    function fix(){var st=document.getElementById('lvstrip');if(!st)return;var w=st.querySelector('.wrap');if(!w)return;
+      var b=w.querySelector('.lvb'),x=w.querySelector('.lvx'),bar=w.querySelector('.lvbar'),n=w.querySelector('.lvn'),r=w.querySelector('.ring');
+      if(!b||!x||!bar||!n||w.firstElementChild===b)return;
+      [b,x,bar,n,r].forEach(function(e){if(e)w.appendChild(e)})}
+    fix(); new MutationObserver(fix).observe(h,{childList:true,subtree:true});
+  }catch(e){}
+})();
+
+/* footer emoji credit: tiny but readable */
+(function(){try{var s=document.querySelector('footer.footer span[lang="en"]');if(s){s.style.opacity='1';s.style.fontSize='.7em';s.style.color='#4a3a32'}}catch(e){}})();
