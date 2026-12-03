@@ -1857,3 +1857,7 @@ html body header.topbar .stats.stats,html body header.topbar .wrap.wrap{height:a
 html body header.topbar .pill .tgt{color:#fff!important}
 #lvstrip a.lvb,header.topbar .pill{background:rgba(0,0,0,.16)!important;color:#fff!important}
 .sec.cur,button.cur,.pl-seg.cur{background:#1f7d52!important;border-color:#1f7d52!important;color:#fff!important}
+
+/* v122: disabled-next hint floats above the fixed nav instead of spilling under it */
+html body .pl-nxwrap{position:relative}
+html body .pl-hint-dis{position:absolute;bottom:calc(100% + 8px);left:0;right:0;margin:0 auto!important;width:max-content;max-width:100%;background:#fff;border:1px solid #e6d9cc;border-radius:999px;padding:3px 12px;color:#6f5f50!important;font-size:13px}

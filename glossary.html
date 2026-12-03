@@ -24,6 +24,6 @@
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.gl-play');if(!b)return;var id=b.parentNode.getAttribute('data-a');var was=btn===b;stop();[].forEach.call(document.querySelectorAll('audio'),function(x){try{x.pause()}catch(e){}});if(was)return;var a=new Audio('audio/'+id+'.mp3');cur=a;btn=b;b.classList.add('on');a.onended=function(){if(cur===a)stop()};a.play().catch(function(){stop()})});
 window.addEventListener('pagehide',stop)})();</script></main>
 <div style="text-align:center"><a class="btn ghost homebtn" href="index.html">الرئيسية <span class="em">→</span></a></div>
-<footer class="footer"><span dir="ltr" lang="en" style="display:block;font-size:.8em;opacity:.8;margin-bottom:6px">Emoji: Noto Emoji, Google, Apache 2.0</span>دروس جديدة بتتضاف باستمرار <span class="em">💚</span> · <a href="settings.html">الإعدادات</a></footer>
+<footer class="footer">دروس جديدة بتتضاف باستمرار <span class="em">💚</span> · <a href="settings.html">الإعدادات</a></footer>
 <script src="assets/app.js"></script>
 </body></html>
