@@ -1,0 +1,13 @@
+/* Kids mode (flag: state().kids). Additive, only active under body.zkids */
+body.zkids .pl-skip,body.zkids .pl-spds,body.zkids .pl-spcap,body.zkids .pl-ar,body.zkids .pl-en,
+body.zkids #lvstrip,body.zkids .pill.streak,body.zkids .pl-count{display:none!important}
+body.zkids .pl-yt .pl-play{width:92px!important;height:92px!important;font-size:38px!important}
+body.zkids .pl-opt{min-height:84px!important;font-size:22px!important}
+body.zkids .pl-opt.kpic{display:flex!important;align-items:center;justify-content:center;gap:10px;padding:8px!important}
+body.zkids .pl-opt.kpic img{width:96px;height:96px;object-fit:contain;pointer-events:none}
+body.zkids .pl-opt.kpic .ktxt{display:none!important}
+body.zkids .kpicwrap{text-align:center;margin:6px 0}
+body.zkids .kpicwrap img{width:140px;height:140px;object-fit:contain}
+.kidsbadge{position:fixed;top:6px;left:6px;z-index:50;background:#ffd24d;color:#5b3200;border-radius:999px;padding:2px 10px;font-weight:800;font-size:.8rem}
+
+body.zkids header.topbar .pill.streak,body.zkids header.topbar .pill.xp{display:none!important}

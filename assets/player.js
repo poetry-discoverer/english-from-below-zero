@@ -19,7 +19,7 @@ function micInit(key){ const bar=document.getElementById('plmicbar'); if(!bar) r
     const mr=_mr; mr.onstop=()=>{ const b=new Blob(chunks,{type:mr.mimeType||'audio/webm'}); if(b.size){ _saveRec(key,b); _showAudio(b); _st('اتحفظ التسجيل على جهازك.'); } };
     mr.start(); rec.textContent='⏹ وقّف التسجيل'; rec.classList.add('on'); _st('بيسجّل…'); }; }
 const root=document.getElementById('player'); if(!root||!window.STEPS) return;
-const S=window.STEPS.filter(s=>!s.hide&&!(st().kidsU6===true&&(s.t==='spell'||s.t==='say'))), LID=window.LESSON_ID, M=window.AUDIO_MANIFEST||{audio:{},pdf:{}};
+const S=window.STEPS.filter(s=>!s.hide&&!(st().kidsU6===true&&(s.t==='spell'||s.t==='say'))&&!(st().kids===true&&(s.t==='spell'||s.t==='mc'))), LID=window.LESSON_ID, M=window.AUDIO_MANIFEST||{audio:{},pdf:{}};
 function st(){ const s=state(); s.steps=s.steps||{}; s.sx=s.sx||{}; s.combo=s.combo||0; return s; }
 function sv(s){ save(s); refreshHeader(); }
 let idx=Math.min((st().steps[LID]||0),S.length-1); if(idx>=S.length-1) idx=0; // finished lessons restart
@@ -388,3 +388,25 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 ;(function(){ function fix(b){ try{ const t=(b.textContent||'').trim(); b.setAttribute('aria-label', t==='⏸'||t==='⏹'||t==='‖'||t==='■'?'إيقاف':'تشغيل'); }catch(e){} }
  function all(){ document.querySelectorAll('.pl-play').forEach(fix); }
  const mo=new MutationObserver(all); document.addEventListener('DOMContentLoaded',()=>{ all(); mo.observe(document.body,{subtree:true,childList:true,characterData:true}); }); if(document.readyState!=='loading'){ all(); mo.observe(document.body,{subtree:true,childList:true,characterData:true}); } })();
+
+/* ---- Kids mode (prototype): flag state().kids, or ?kids=1 / ?kids=0 ---- */
+;(function(){ try{
+  var q=location.search.match(/[?&]kids=([01])/); if(q){ var s0=state(); s0.kids=(q[1]==='1'); save(s0); }
+  var on=(state().kids===true); window.__zk=on; if(!on) return;
+  var addc=function(){ document.body.classList.add('zkids'); }; if(document.body) addc(); else document.addEventListener('DOMContentLoaded',addc);
+  var base=(document.querySelector('script[src*="player.js"]')||{}).src||''; var lk=document.createElement('link'); lk.rel='stylesheet'; lk.href=base.replace(/player\.js.*$/,'kids.css'); document.head.appendChild(lk);
+  var IMG={a:'apple',b:'book',c:'cat',d:'dog',e:'egg',f:'fish',g:'girl',h:'hat',i:'ink',j:'juice',k:'key',l:'lemon',m:'moon',o:'octopus',p:'pen',q:'queen',r:'rain',s:'sun',t:'tree',u:'umbrella',v:'van',w:'water',y:'yellow',z:'zoo'};
+  var ip=(location.pathname.indexOf('/lessons/')>-1?'../':'')+'img/';
+  function addImg(box,w,cls){ var im=new Image(); im.alt=''; im.onerror=function(){ if(im.parentNode&&cls==='opt'){ im.parentNode.classList.remove('kpic'); } im.remove(); }; im.src=ip+w+'.png'; box.insertBefore(im,box.firstChild); return im; }
+  function dress(){ var c=document.getElementById('plc'); if(!c||c.__kd===c.innerHTML.length+':'+(document.querySelector('.pl-count')||{}).textContent) return; c.__kd=c.innerHTML.length+':'+(document.querySelector('.pl-count')||{}).textContent;
+    // picture on letter intro cards (big "Bb" and no picture yet)
+    var big=c.querySelector('.u[lang=en]'); if(big&&!c.querySelector('img')){ var m=big.textContent.trim().match(/^([A-Za-z])[a-z]?\b/); if(m&&IMG[m[1].toLowerCase()]){ var d=document.createElement('div'); d.className='kpicwrap'; big.parentNode.insertBefore(d,big.nextSibling); addImg(d,IMG[m[1].toLowerCase()]); } }
+    var m2=c.textContent.match(/^\s*a, a, apple/); if(m2&&!c.querySelector('img')){ var d2=document.createElement('div'); d2.className='kpicwrap'; c.appendChild(d2); addImg(d2,'apple'); }
+    // picture-only options when every option word has a picture file
+    var opts=[].slice.call(c.querySelectorAll('.pl-opt')); if(opts.length&&/🎧/.test((c.querySelector('.pl-q')||c).textContent)){
+      opts.forEach(function(o){ if(o.querySelector('img')) return; var en=o.querySelector('.en'); if(!en) return; var w=en.textContent.trim().toLowerCase(); if(!/^[a-z]+$/.test(w)) return; var t=document.createElement('span'); t.className='ktxt'; while(o.firstChild) t.appendChild(o.firstChild); o.appendChild(t); o.classList.add('kpic'); addImg(o,w,'opt'); });
+    }
+  }
+  var host=document.getElementById('plc')?document.getElementById('plc').parentNode:document.body;
+  var go2=function(){ new MutationObserver(function(){ dress(); }).observe(document.body,{childList:true,subtree:true}); dress(); }; if(document.body) go2(); else document.addEventListener('DOMContentLoaded',go2);
+}catch(e){ window.__zkerr=String(e); } })();
