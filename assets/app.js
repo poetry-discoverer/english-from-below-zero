@@ -1195,8 +1195,7 @@ function fixNav(){ var n=document.querySelector('.navrow'); if(!n||n.getAttribut
   var hasPrev=links.some(function(x){return /قبله/.test(x.textContent);}), hasNext=links.some(function(x){return /بعده/.test(x.textContent);});
   function dis(t,arrow,first){ var s=document.createElement('a'); s.className='btn ghost nv-dis'; s.setAttribute('aria-disabled','true'); s.tabIndex=-1; s.innerHTML=first?'<span class="em">→</span> '+t:t+' <span class="em">←</span>'; return s; }
   [].forEach.call(n.querySelectorAll(':scope>span:empty'),function(x){ x.remove(); });
-  if(!hasPrev) n.insertBefore(dis('الدرس اللي قبله',null,true),n.firstChild);
-  if(!hasNext) n.appendChild(dis('الدرس اللي بعده',null,false));
+  /* first/last lesson: no dead placeholder button (nothing to click) */
   [].forEach.call(n.querySelectorAll('a.btn'),function(x){ if(!x.textContent.trim()) x.textContent='كل دروس الكورس'; }); }
 if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',fixNav); else fixNav(); window.addEventListener('load',fixNav); })();
 
