@@ -35,7 +35,7 @@ Games.hub=function(){stopAudio();
  const s=gs(),kid=GAMES.filter(g=>g.id!=='board'),bd=GAMES.find(g=>g.id==='board');
  const card=g=>`<button class="gx-card" data-g="play" data-game="${g.id}"><div class="ic">${g.ic}</div><div class="t">${g.t}</div><div class="d">${g.d}</div>${s.best[g.id]?`<div class="b">أحسن نتيجة ${s.best[g.id]}</div>`:''}</button>`;
  const d=D(),cur=Games.ctx&&Games.ctx.lesson&&d.lessons&&d.lessons[Games.ctx.lesson]?Games.ctx.lesson:null;
- const les=Object.entries(d.lessons||{}).map(([id,l])=>{const set=new Set(l.words);return{id,title:l.title,n:d.words.filter(w=>w.img&&set.has(w.en)).length}}).filter(x=>x.n>=4);
+ const les=Object.entries(d.lessons||{}).map(([id,l])=>{const set=new Set(l.words);return{id,title:l.title,n:d.words.filter(w=>w.img&&set.has(w.en)).length}}).filter(x=>x.n>=2);
  const ch=chalGet(),picks=chalPicks();
  const chCard=`<div class="gx-chal"><b>🏆 تحدي النهارده</b><span>${ch.bonus?'خلصت التحدي! برافو عليك 🌟':'العب الألعاب دي النهارده وخد +5 نجوم'}</span><div class="gx-chips">${picks.map(id=>{const g=GAMES.find(x=>x.id===id);const dn=ch.done.indexOf(id)>-1;return `<button class="gx-lc${dn?' on':''}" data-g="play" data-game="${id}"><b>${dn?'✅ ':''}${g.ic} ${g.t}</b></button>`}).join('')}</div></div>`;
  A.innerHTML=top('ألعاب')+`<div class="stage">`+ins('hub')+chCard+`<div class="gx-grid">`+kid.map(card).join('')+`</div>
@@ -61,7 +61,7 @@ function finish(game,score,max,extra){
  <button class="btn ghost" data-g="${lesson?'map':'hub'}">${lesson?'كمل للخريطة ⬅':'كل الألعاب'}</button></div></div>`;
  if(window.confetti)window.confetti();say(D().teacher.win);
 }
-function pool(){const c=Games.ctx||{};const d=D();if(c.lesson&&d.lessons&&d.lessons[c.lesson]){const set=new Set(d.lessons[c.lesson].words);const w=d.words.filter(x=>x.img&&set.has(x.en));if(w.length>=4)return w}return d.words.filter(x=>x.img)}
+function pool(){const c=Games.ctx||{};const d=D();if(c.lesson&&d.lessons&&d.lessons[c.lesson]){const set=new Set(d.lessons[c.lesson].words);const w=d.words.filter(x=>x.img&&set.has(x.en));if(w.length>=2)return w}return d.words.filter(x=>x.img)}
 function wordOpts(target,n,P){const others=pick(P.filter(w=>w.en!==target.en),n-1);return shuf([target,...others])}
 /* ---------- speed listen (Kahoot style) ---------- */
 function speed(){
@@ -147,7 +147,7 @@ function pop(){
 }
 /* ---------- build the word ---------- */
 function build(){
- const P=pool().filter(w=>/^[a-z]{3,5}$/.test(w.en)),N=5,qs=pick(P,N);let i=0,sc=0;
+ const PL=pool().filter(w=>/^[a-z]{3,5}$/.test(w.en)),P=PL.length?PL:D().words.filter(w=>w.img&&/^[a-z]{3,5}$/.test(w.en)),N=5,qs=pick(P,N);let i=0,sc=0;
  function q(){
   if(i>=N)return finish('build',sc,N,`${sc} من ${N} من غير غلط`);
   const w=qs[i],ch=w.en.split(''),tiles=shuf(ch.map((c,k)=>({c,k})));let got=[],err=0;

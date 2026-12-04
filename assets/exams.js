@@ -6788,7 +6788,7 @@ window.EXAMS=[
     "c": "basics",
     "l": "c2-u2-l4",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ cup. (الشنطة بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ cup. (الكوباية بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">your</span>",
@@ -6803,7 +6803,7 @@ window.EXAMS=[
      "صح. my يعني بتاعي، فنقول my cup."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ cup. (الشنطة بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ cup. (الكوباية بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    }
   ]
  },
