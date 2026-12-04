@@ -21,7 +21,7 @@ function ipaOf(w){return w[4]?'<div class="gipa" dir="ltr">/'+esc(w[4])+'/</div>
 // ask a question; cb(first) when finished
 function ask(box,w,cb,hint){
  box.innerHTML=qhtml(w,hint||'👆 اختار الكلمة بالإنجليزي')+'<div class="gopts">'+opts(w,3).map(function(o){return '<button class="gopt" data-e="'+esc(o[0])+'">'+esc(o[0])+'</button>'}).join('')+'</div><div class="gfb" id="gfb"></div>';
- wire(box,w,true);var first=true;
+ wire(box,w,false);var first=true;
  box.querySelectorAll('.gopt').forEach(function(b){b.onclick=function(){
   if(b.dataset.e===w[0]){b.classList.add('ok');good();box.querySelectorAll('.gopt').forEach(function(x){x.disabled=true});
    var fb=box.querySelector('#gfb');fb.innerHTML='<div class="gok">✅ '+esc(w[0])+'</div>'+ipaOf(w)+'<button class="gbtn" type="button" id="gnext">كمّل ▶</button>';
@@ -77,7 +77,7 @@ function match(){
 function balloons(){
  var ws=round(8),idx=0;
  function next(){
-  clear();var w=ws[idx],first=true;info('🎈',idx+1,ws.length);$('#bl').innerHTML=qhtml(w,'🎈 فرقع الصح')+'<div class="gfb" id="gfb"></div>';wire($('#bl'),w,true);
+  clear();var w=ws[idx],first=true;info('🎈',idx+1,ws.length);$('#bl').innerHTML=qhtml(w,'🎈 فرقع الصح')+'<div class="gfb" id="gfb"></div>';wire($('#bl'),w,false);
   var sky=$('#sky'),o=opts(w,4);sky.innerHTML='';
   o.forEach(function(x,i){var b=document.createElement('button');b.className='gbal';b.textContent=x[0];b.style.background=COLS[(i*2+idx)%COLS.length];b.style.left=(4+i*24)+'%';b._sp=0.55+i*0.07;b._ph=i*0.27;
    b.onclick=function(){if(b.classList.contains('pop'))return;
