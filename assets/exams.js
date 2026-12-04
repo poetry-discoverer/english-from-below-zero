@@ -6700,7 +6700,7 @@ window.EXAMS=[
     "c": "basics",
     "l": "c2-u2-l4",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ bag. (it is mine)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ bag. (الشنطة بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">your</span>",
@@ -6715,14 +6715,14 @@ window.EXAMS=[
      "صح. الشنطة بتاعتي، يبقى my bag."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ bag. (it is mine)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ bag. (الشنطة بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
    {
     "id": "c2-u2-l4:9",
     "c": "basics",
     "l": "c2-u2-l4",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ phone. (it is hers)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ phone. (التليفون بتاعها)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
@@ -6737,14 +6737,14 @@ window.EXAMS=[
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>. الموبايل بتاع هي، يبقى her phone."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ phone. (it is hers)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ phone. (التليفون بتاعها)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
    {
     "id": "c2-u2-l4:10",
     "c": "basics",
     "l": "c2-u2-l4",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ key. (it is his)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ key. (المفتاح بتاعه)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
@@ -6759,14 +6759,14 @@ window.EXAMS=[
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>. المفتاح بتاع هو، يبقى his key."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ key. (it is his)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ key. (المفتاح بتاعه)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
    {
     "id": "c2-u2-l4:11",
     "c": "basics",
     "l": "c2-u2-l4",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Is this ___ cup? (it is yours)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Is this ___ cup? (الكوباية بتاعتك)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
@@ -6781,14 +6781,14 @@ window.EXAMS=[
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">your</span>. الكوباية بتاعتك انت، يبقى your cup."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">your</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Is this ___ cup? (it is yours)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Is this ___ cup? (الكوباية بتاعتك)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
    {
     "id": "c2-u2-l4:12",
     "c": "basics",
     "l": "c2-u2-l4",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ cup. (it is mine)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ cup. (الشنطة بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">your</span>",
@@ -6803,7 +6803,7 @@ window.EXAMS=[
      "صح. my يعني بتاعي، فنقول my cup."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ cup. (it is mine)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ cup. (الشنطة بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    }
   ]
  },
@@ -9212,7 +9212,7 @@ window.EXAMS=[
     "c": "basics",
     "l": "c2-u5-l4",
     "lt": "a و the و some · a, the, some",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I have ___ bag. ___ bag is red. (the same bag)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I have ___ bag. ___ bag is red. (نفس الشنطة)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">an / A</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / Some</span>",
@@ -9227,7 +9227,7 @@ window.EXAMS=[
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>. أول مرة a، وبعدين The."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / The</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I have ___ bag. ___ bag is red. (the same bag)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">I have ___ bag. ___ bag is red. (نفس الشنطة)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
    {
     "id": "c2-u5-l4:6",
@@ -9278,7 +9278,7 @@ window.EXAMS=[
     "c": "basics",
     "l": "c2-u5-l4",
     "lt": "a و the و some · a, the, some",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Give me ___ key. (the key we both know)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Give me ___ key. (المفتاح اللي إحنا الاتنين عارفينه)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>",
@@ -9293,7 +9293,7 @@ window.EXAMS=[
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>. مفتاح معروف للاتنين."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">the</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Give me ___ key. (the key we both know)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Give me ___ key. (المفتاح اللي إحنا الاتنين عارفينه)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
    {
     "id": "c2-u5-l4:9",
@@ -12954,16 +12954,16 @@ window.EXAMS=[
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span> <small style=\"opacity:.8\"></small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">think</span> <small style=\"opacity:.8\"></small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> <small style=\"opacity:.8\"></small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> <small style=\"opacity:.8\"></small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\"></small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها ",
-     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها ",
-     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها ",
-     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها "
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> معناها ",
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> معناها "
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> معناها "
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> معناها "
    },
    {
     "id": "c1-u3-exam:4",
@@ -15107,7 +15107,7 @@ window.EXAMS=[
     "c": "basics",
     "l": "c2-u2-exam",
     "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ key. (it is his)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ key. (المفتاح بتاعه)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
@@ -15122,7 +15122,7 @@ window.EXAMS=[
      "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>. المفتاح بتاع هو، يبقى his key."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ key. (it is his)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ key. (المفتاح بتاعه)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
    {
     "id": "c2-u2-exam:3",
@@ -15195,7 +15195,7 @@ window.EXAMS=[
     "c": "basics",
     "l": "c2-u2-exam",
     "lt": "امتحان الوحدة 2",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ bag. (it is mine)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ bag. (الشنطة بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">your</span>",
@@ -15210,7 +15210,7 @@ window.EXAMS=[
      "صح. الشنطة بتاعتي، يبقى my bag."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
-    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ bag. (it is mine)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
+    "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">This is ___ bag. (الشنطة بتاعتي)</div><div class=\"ar-sub\">اختار الإجابة الصح</div>"
    },
    {
     "id": "c2-u2-exam:7",
@@ -16081,7 +16081,7 @@ window.EXAMS=[
     "c": "basics",
     "l": "c2-u5-l4",
     "lt": "a و the و some a, the, some",
-    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">I have ___ bag. ___ bag is red. (the same bag)</div>",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">I have ___ bag. ___ bag is red. (نفس الشنطة)</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">an / A</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / Some</span>",
@@ -30652,7 +30652,7 @@ window.EXAMS=[
     "c": "start",
     "l": "c7-u1-l6",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">This is ___ key. (it is his)</div>",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">This is ___ key. (المفتاح بتاعه)</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
@@ -30673,7 +30673,7 @@ window.EXAMS=[
     "c": "start",
     "l": "c7-u1-l6",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">This is ___ phone. (it is hers)</div>",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">This is ___ phone. (التليفون بتاعها)</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
@@ -30715,7 +30715,7 @@ window.EXAMS=[
     "c": "start",
     "l": "c7-u1-l6",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">This is ___ bag. (it is mine)</div>",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">This is ___ bag. (الشنطة بتاعتي)</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">her</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">your</span>",
@@ -30799,7 +30799,7 @@ window.EXAMS=[
     "c": "start",
     "l": "c7-u1-l6",
     "lt": "بتاعي وبتاعك (my / your / his / her) · my, your, his, her",
-    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Is this ___ cup? (it is yours)</div>",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Is this ___ cup? (الكوباية بتاعتك)</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">his</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">my</span>",
@@ -31067,7 +31067,7 @@ window.EXAMS=[
     "c": "start",
     "l": "c7-u1-l9",
     "lt": "a و the و some · a, the, some",
-    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Give me ___ key. (the key we both know)</div>",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">Give me ___ key. (المفتاح اللي إحنا الاتنين عارفينه)</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">a</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">an</span>",
@@ -31088,7 +31088,7 @@ window.EXAMS=[
     "c": "start",
     "l": "c7-u1-l9",
     "lt": "a و the و some · a, the, some",
-    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">I have ___ bag. ___ bag is red. (the same bag)</div>",
+    "q": "<div class=\"pl-q-ar\" style=\"font-weight:800;font-size:1.2em;line-height:1.5\">اختار الإجابة الصح</div><div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"opacity:.7;font-size:.85em;margin-top:4px\">I have ___ bag. ___ bag is red. (نفس الشنطة)</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">an / A</span>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">a / Some</span>",
@@ -32278,19 +32278,19 @@ window.EXAMS=[
     "lt": "حرف e الصامت · Silent e",
     "q": "<div style=\"text-align:center\"><img src=\"img/kite.png\" alt=\"\" width=\"160\" height=\"160\" style=\"max-width:55%;height:auto\" onerror=\"this.parentNode.remove()\"></div><div class=\"ar-sub\" style=\"text-align:center\">إيه اسم اللي في الصورة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> <small style=\"opacity:.8\"></small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> <small style=\"opacity:.8\"></small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">see</span> <small style=\"opacity:.8\">يشوف</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">shop</span> <small style=\"opacity:.8\">محل</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">grass</span> <small style=\"opacity:.8\">نجيلة</small>"
     ],
     "a": 0,
     "ex": [
-     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> معناها ",
-     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> معناها ",
-     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> معناها ",
-     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> معناها "
+     "صح. <span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> معناها ",
+     "غلط. <span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> معناها "
     ],
-    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> معناها "
+    "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> معناها "
    },
    {
     "id": "c8-u1-l4:28",
