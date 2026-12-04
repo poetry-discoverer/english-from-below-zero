@@ -72,7 +72,7 @@ function renderStep(){
       h+=guide(st.ar,st.clip,'wave')+`<div class="card" style="text-align:center"><div class="gemoji">${st.emoji||''}</div><div class="wbig" dir="ltr" lang="en">${esc(st.en)}</div>${st.note?`<div class="gnote">${esc(st.note)}</div>`:''}${hearBtn(st.enclip,'🔊 اسمع وردّد'.replace('🔊 ',''))}</div><button class="btn green" data-a="next">${nextLabel}</button>`;break;
     case 'pick':
       h+=guide(st.ar,st.clip,'think',st.en)+`${st.show?`<div class="card" style="text-align:center"><div class="wshow">${st.show.emoji?`<div class="gemoji">${st.show.emoji}</div>`:''}${st.show.text?`<div class="wbig" dir="ltr" lang="en">${esc(st.show.text)}</div>`:''}</div></div>`:''}
-        <div class="opts wopts">${st.opts.map((o,i)=>`<button class="opt wopt" data-a="pick" data-i="${i}"><span class="w" dir="${o.rtl?'rtl':'ltr'}">${esc(o.text)}</span></button>`).join('')}</div><div class="wfb" id="wfb" aria-live="polite"></div>
+        <div class="opts wopts">${st.opts.map((o,i)=>i).sort(()=>Math.random()-.5).map(i=>{const o=st.opts[i];return `<button class="opt wopt" data-a="pick" data-i="${i}"><span class="w" dir="${o.rtl?'rtl':'ltr'}">${esc(o.text)}</span></button>`}).join('')}</div><div class="wfb" id="wfb" aria-live="polite"></div>
         <button class="btn green" id="nextb" data-a="next" disabled>${nextLabel}</button>
         <button class="btn ghost wskip" data-a="skip">تخطي ⏭</button>`;break;
     case 'tiles':
