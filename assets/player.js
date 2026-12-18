@@ -162,13 +162,14 @@ function wireAudio(card,id){
 
 }
 function esc(t){ return t; }
+function ensureVisible(el){ try{ if(!el) return; const r=el.getBoundingClientRect(); if(r.bottom>innerHeight-8||r.top<8) el.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){} }
 
 function review(){
   stopAudio(); const queue=missed.slice(); let qi=0;
   function one(){
     if(qi>=queue.length){ reviewed=true; missed=[]; sfx('done'); render(); scrollTo(0,0); return; }
     const o=queue[qi]; let opts, ans, idxs0=[0,1,2,3];
-    if(o.t==='tf'){ opts=['صح','غلط']; ans=o.ans?0:1; }
+    if(o.t==='tf'){ opts=['صح ✅','غلط ❌']; ans=o.ans?0:1; }
     else { const idxs=o.opts.map((_,i)=>i); for(let i=idxs.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [idxs[i],idxs[j]]=[idxs[j],idxs[i]]; } opts=idxs.map(i=>o.opts[i]); ans=idxs.indexOf(o.ans); idxs0=idxs; }
     let h='<div class="pl-top"><div class="pl-bar"><i style="width:'+Math.round(qi/queue.length*100)+'%"></i></div><div class="pl-count" dir="ltr">'+(qi+1)+' / '+queue.length+'</div></div>';
     h+='<div class="pl-card" id="plc"><div class="big">🔁</div><h2 style="margin:0 0 6px">مراجعة الأخطاء</h2><div class="pl-hint" style="color:#666;margin-bottom:10px">الأسئلة اللي غلطت فيها، حلّها صح قبل ما تخلّص.</div><div class="pl-q">'+o.q+'</div>';
@@ -179,6 +180,7 @@ function review(){
       const k=+b.dataset.k, fb=document.getElementById('plfb'); unlocked=true; ac();
       if(k===ans){ b.classList.add('right'); sfx('right'); burst(b); const q=st(); const key=LID+':rv:'+S.indexOf(o); if(!q.sx[key]){ q.sx[key]=1; save(q); xp(3); }
         fb.innerHTML='<div class="pl-fb ok">✅ صح! '+(o.why?'<div style="font-size:17px;font-weight:600;margin-top:4px">'+o.why+'</div>':'')+'<button class="pl-next" id="plgo">كمّل</button></div>';
+        setTimeout(()=>ensureVisible(document.getElementById('plgo')),50);
         document.getElementById('plgo').onclick=()=>{ sfx('click'); qi++; one(); scrollTo(0,0); };
       } else { sfx('wrong'); b.classList.add('wrong'); const oix=(o.t==='tf'?k:idxs0[k]); fb.innerHTML='<div class="pl-fb no">❌ لأ، '+((o.ex&&o.ex[oix])?o.ex[oix]:'جرّب تاني')+'</div>'; setTimeout(()=>{b.classList.remove('wrong');b.style.opacity=.45;b.disabled=true;},420); }
     });
@@ -210,9 +212,11 @@ function hoistNav(){ const gh=document.getElementById('plghost'); const real=doc
   if(real){ if(real.id==='plnavw'&&real.style.display==='none'){ real.style.setProperty('display','none','important'); if(gh) gh.remove(); return; } if(gh) gh.remove(); if(real.parentElement!==document.body){ document.body.appendChild(real); } return; }
   const bn=document.querySelector('body > .pl-nav:not(#plghost)'); if(bn) return;
   const cur=S[idx]; if(!cur||cur.t==='end'||!document.getElementById('plc')){ if(gh) gh.remove(); return; }
-  if(gh){ const cb=document.querySelector('#plc #plfb button'); const gn=gh.querySelector('.pl-next'); if(gn){ gn.disabled=!cb; gn.style.opacity='1'; gn.style.pointerEvents=cb?'auto':'none'; const hh=gh.querySelector('.pl-hint-dis'); if(hh) hh.style.display=cb?'none':''; } return; }
+  const ct=(S[idx]||{}).t;
+  const hintTxt=ct==='say'?'قيّم نفسك الأول':((ct==='recall'||ct==='write')?'كمّل اللي في الكارت الأول':'اختار إجابة أولًا');
+  if(gh){ const cb=document.querySelector('#plc #plfb button'); const gn=gh.querySelector('.pl-next'); if(gn){ gn.disabled=!cb; gn.style.opacity='1'; gn.style.pointerEvents=cb?'auto':'none'; const hh=gh.querySelector('.pl-hint-dis'); if(hh){ hh.style.display=cb?'none':''; if(hh.textContent!==hintTxt) hh.textContent=hintTxt; } } return; }
   const g=document.createElement('div'); g.className='pl-nav'; g.id='plghost';
-  g.innerHTML=(idx>0?'<button class="pl-back" aria-label="رجوع">→ السابق</button>':'')+'<span class="pl-nxwrap"><button class="pl-next" disabled>التالي</button><small class="pl-hint-dis">اختار إجابة أولًا</small></span>';
+  g.innerHTML=(idx>0?'<button class="pl-back" aria-label="رجوع">→ السابق</button>':'')+'<span class="pl-nxwrap"><button class="pl-next" disabled>التالي</button><small class="pl-hint-dis">'+hintTxt+'</small></span>';
   const b=g.querySelector('.pl-back'); if(b) b.onclick=()=>{ unlocked=true; sfx('click'); if(idx>0){ idx--; back=true; render(); scrollTo(0,0);} };
   const gx=g.querySelector('.pl-next'); gx.onclick=()=>{ const cb=document.querySelector('#plc #plfb button'); if(cb) cb.click(); };
   document.body.appendChild(g); }
@@ -258,7 +262,7 @@ function render0(){
     h+='<div class="big">'+(((document.querySelector('.lesson-head .emoji .em')||{}).textContent||'').trim()||'📄')+'</div><div class="pl-sec-kick">'+(_r?'تمرين قصير':(_q?'اختبار سريع':'بداية جزء جديد'))+'</div><h2>'+_t+'</h2><p class="pl-sec-sub">'+(_r?'اقفل الصفحة وفكّر: إيه أهم فكرة في الجزء اللي فات؟ اكتبها في دماغك في سطر واحد، وبعدها شوف الإجابة.':(_q?'كام سؤال سريع يتأكدوا إنك فهمت. خد وقتك.':'الجزء ده بيشرح «'+_p+'» على كروت قصيرة. امشي كارت كارت، وفي الآخر سؤال بيتأكد إنك فهمت.'))+'</p>'+nxt.replace('>التالي<','>'+(_r?'شوف الإجابة':(_q?'يلا نختبر':'يلا نبدأ'))+'<'); }
   else if(s.t==='mc'||s.t==='tf'||s.t==='pic'||s.t==='listen'){
     h+=(s.a&&s.t!=='pic'?audioBox(s.a):'')+'<div class="pl-q">'+s.q+'</div>';
-    const P0=permOf(s); const opts=s.t==='tf'?(s.tfo||['صح','غلط']):(P0?P0.map(i=>s.opts[i]):s.opts);
+    const P0=permOf(s); const opts=s.t==='tf'?(s.tfo||['صح ✅','غلط ❌']):(P0?P0.map(i=>s.opts[i]):s.opts);
     opts.forEach((o,k)=>{ h+='<button class="pl-opt" data-k="'+k+'">'+o+'</button>'; });
     h+='<div id="plfb" aria-live="polite"></div>';
   }
@@ -268,8 +272,11 @@ function render0(){
   else if(s.t==='write'){ h+='<div class="pl-q">'+s.q+'</div>'+(s.a?'<div id="plmodel"></div>':'')+'<textarea class="pl-write" id="plw" placeholder="اكتب إجابتك هنا… بتتحفظ عندك"></textarea>'+MICBAR+(s.a?'<button class="pl-next" id="plsub" style="background:#ab410a;box-shadow:0 6px 0 #833107">سلّم إجابتي وقارنها</button><button class="pl-btn2" id="plshowm" style="margin-top:8px">اعرض الإجابة النموذجية</button>':'')+'<button class="pl-btn2" id="plskipw" type="button" style="margin-top:8px">تخطّي التمرين ⏭</button>'+'<div class="pl-nav"'+(s.a?' style="display:none" id="plnavw"':'')+'>'+(idx>0?'<button class="pl-back" aria-label="رجوع">→</button>':'')+'<button class="pl-next" id="plnext">التالي</button></div>'; }
   else if(s.t==='end'){
     const pdf=M.pdf&&M.pdf[LID];
-    const _tot=S.filter(x=>x.t==='mc'||x.t==='tf'||x.t==='pic'||x.t==='listen').length, _bad=missed.filter(x=>x.t==='mc'||x.t==='tf'||x.t==='pic'||x.t==='listen').length, _ok=Math.max(0,_tot-_bad);
-    h+='<div class="big">🏆</div><h2>برافو! خلصت الدرس</h2><div class="xps">⭐ كسبت '+gained+' نقطة في الدرس ده'+(_tot?'<br>✅ إجابات صح: <bdi dir="ltr">'+_ok+' / '+_tot+'</bdi>':'')+'</div>';
+    const _qs=S.filter(x=>x.t==='mc'||x.t==='tf'||x.t==='pic'||x.t==='listen');
+    const _tot=_qs.length;
+    const _sr0=(st().sr)||{};
+    const _bad=_qs.filter(x=>!!_sr0[LID+':'+S.indexOf(x)]).length, _ok=Math.max(0,_tot-_bad);
+    h+='<div class="big">🏆</div><h2>برافو! خلصت الدرس</h2><div class="xps">⭐ مجموع نقاطك: <bdi dir="ltr">'+st().xp+'</bdi>'+(gained>0?'<br>منهم <bdi dir="ltr">'+gained+'</bdi> كسبتهم في الجلسة دي':'')+(_tot?'<br>✅ صح من أول مرة: <bdi dir="ltr">'+_ok+' / '+_tot+'</bdi>':'')+'</div>';
     if(pdf) h+='<a class="pl-btn2" href="../pdf/'+pdf+'" target="_blank" rel="noopener">📄 حمّل PDF الدرس كامل بالتمارين</a>';
     if(s.teaser) h+='<div class="pl-text" style="font-size:20px;line-height:1.9;margin:8px 0">'+s.teaser+'</div>';
     h+='<button class="pl-next" id="plfin">أنهي الدرس ✅</button><button class="pl-btn2" id="plrest"><svg viewBox="0 0 24 24" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-.18em;margin:0 .4em"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>ابدأ الدرس من الأول</button>';
