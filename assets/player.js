@@ -208,19 +208,29 @@ function restoreAns(){ try{ const r=window.__ans[idx]; if(r&&(S[idx].t==='mc'||S
 if(!window.__ansWired){ window.__ansWired=1; document.addEventListener('click',e=>{ if(e.target.closest&&e.target.closest('.pl-opt')) setTimeout(snapAns,30); },true); }
 let PERM={};
 function permOf(s){ if(s.t!=='mc'||!s.opts||s.opts.length<2) return null; const k=S.indexOf(s); if(!PERM[k]){ const a=s.opts.map((_,i)=>i); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } PERM[k]=a; } return PERM[k]; }
-function hoistNav(){ const gh=document.getElementById('plghost'); const real=document.querySelector('#plc .pl-nav, main .pl-nav');
-  if(real){ if(real.id==='plnavw'&&real.style.display==='none'){ real.style.setProperty('display','none','important'); if(gh) gh.remove(); return; } if(gh) gh.remove(); if(real.parentElement!==document.body){ document.body.appendChild(real); } return; }
-  const bn=document.querySelector('body > .pl-nav:not(#plghost)'); if(bn) return;
-  const cur=S[idx]; if(!cur||cur.t==='end'||!document.getElementById('plc')){ if(gh) gh.remove(); return; }
+function syncBottomSpace(){ try{ const bar=document.querySelector('body > .pl-nav'); const r=document.getElementById('player');
+  let h=0;
+  if(bar){ const bs=bar.getBoundingClientRect(); let top=bs.top;
+    const kids=bar.querySelectorAll('*');
+    for(let i=0;i<kids.length;i++){ const k=kids[i].getBoundingClientRect(); if(k.height>0&&k.top<top) top=k.top; }
+    h=Math.round(innerHeight-top); }
+  document.documentElement.style.setProperty('--plbar',(h>0?h:0)+'px');
+  if(!r) return; const pad=h>0?(h+14)+'px':''; if(r.style.paddingBottom!==pad) r.style.paddingBottom=pad; }catch(e){} }
+function hoistNav(){ try{ syncBottomSpace(); }catch(e){} const gh=document.getElementById('plghost'); const real=document.querySelector('#plc .pl-nav, main .pl-nav');
+  if(real){ if(real.id==='plnavw'&&real.style.display==='none'){ real.style.setProperty('display','none','important'); if(gh) gh.remove(); setTimeout(syncBottomSpace,0); return; } if(gh) gh.remove(); if(real.parentElement!==document.body){ document.body.appendChild(real); } setTimeout(syncBottomSpace,0); return; }
+  const bn=document.querySelector('body > .pl-nav:not(#plghost)'); if(bn){ setTimeout(syncBottomSpace,0); return; }
+  const cur=S[idx]; if(!cur||cur.t==='end'||!document.getElementById('plc')){ if(gh) gh.remove(); setTimeout(syncBottomSpace,0); return; }
   const ct=(S[idx]||{}).t;
   const hintTxt=ct==='say'?'قيّم نفسك الأول':((ct==='recall'||ct==='write')?'كمّل اللي في الكارت الأول':'اختار إجابة أولًا');
   if(gh){ const cb=document.querySelector('#plc #plfb button'); const gn=gh.querySelector('.pl-next'); if(gn){ gn.disabled=!cb; gn.style.opacity='1'; gn.style.pointerEvents=cb?'auto':'none'; const hh=gh.querySelector('.pl-hint-dis'); if(hh){ hh.style.display=cb?'none':''; if(hh.textContent!==hintTxt) hh.textContent=hintTxt; } } return; }
   const g=document.createElement('div'); g.className='pl-nav'; g.id='plghost';
+  setTimeout(syncBottomSpace,0);
   g.innerHTML=(idx>0?'<button class="pl-back" aria-label="رجوع">→ السابق</button>':'')+'<span class="pl-nxwrap"><button class="pl-next" disabled>التالي</button><small class="pl-hint-dis">'+hintTxt+'</small></span>';
   const b=g.querySelector('.pl-back'); if(b) b.onclick=()=>{ unlocked=true; sfx('click'); if(idx>0){ idx--; back=true; render(); scrollTo(0,0);} };
   const gx=g.querySelector('.pl-next'); gx.onclick=()=>{ const cb=document.querySelector('#plc #plfb button'); if(cb) cb.click(); };
   document.body.appendChild(g); }
-if(!window.__navObs){ window.__navObs=1; const go=()=>{ try{ if(document.getElementById('plc')) hoistNav(); }catch(e){} }; new MutationObserver(()=>{ clearTimeout(window.__navT); window.__navT=setTimeout(go,30); }).observe(document.body,{childList:true,subtree:true}); }
+if(!window.__resObs){ window.__resObs=1; addEventListener('resize',()=>{ try{ syncBottomSpace(); }catch(e){} }); addEventListener('orientationchange',()=>{ try{ syncBottomSpace(); }catch(e){} }); }
+if(!window.__navObs){ window.__navObs=1; const go=()=>{ try{ if(document.getElementById('plc')) hoistNav(); }catch(e){} setTimeout(()=>{ try{ syncBottomSpace(); }catch(e){} },60); }; new MutationObserver(()=>{ clearTimeout(window.__navT); window.__navT=setTimeout(go,30); }).observe(document.body,{childList:true,subtree:true}); }
 function bandUI(){ try{ const h=document.getElementById('lhead'); if(!h) return; let ring=h.querySelector('.lh-ring'); if(!ring){ ring=document.createElement('div'); ring.className='lh-ring'; ring.innerHTML='<i></i><b></b>'; h.appendChild(ring); }
   document.querySelectorAll('.pl-stepper').forEach(e=>e.style.setProperty('display','none','important'));
   { const m=document.getElementById('plmute'); if(m&&!h.contains(m)){ h.querySelectorAll('.pl-mute').forEach(x=>x.remove()); m.classList.add('lh-mute'); const at=h.querySelector('.lh-att'); h.insertBefore(m,at||null); } }
@@ -291,6 +301,7 @@ function render0(){
   if(s.t==='learn'&&listen&&!hasClip(s.a)){ const i0=idx; setTimeout(()=>{ if(listen&&idx===i0) listenNext(); },3500); }
   if((s.t==='learn'||s.t==='section')&&(idx===0||s.t==='section')&&S.some(x=>x.t==='learn'&&hasClip(x.a))){ const lb=document.createElement('button'); lb.className='pl-listen'; lb.textContent=listen?'⏹ إيقاف وضع الاستماع':'🎧 استمع للدرس كله من غير أسئلة'; lb.onclick=()=>{ if(listen){ listen=false; stopAudio(); lb.textContent='🎧 استمع للدرس كله من غير أسئلة'; return; } listen=true; unlocked=true; ac(); const s0=st(); if(s0.mute){ s0.mute=false; save(s0); } render(); }; card.insertBefore(lb,card.firstChild); }
   if(s.t==='learn'&&!unlocked&&hasClip(s.a)){ const bb=card.querySelector('.pl-play'); if(bb) bb.classList.add('pulse'); const hint=document.createElement('div'); hint.className='pl-tap'; hint.textContent='🎧 اضغط ▶ مرة واحدة وبعدها الصوت هيشتغل لوحده'; card.insertBefore(hint,card.firstChild); }
+  if(s.t==='say'){ setTimeout(()=>ensureVisible(document.getElementById('plsayok')),80); }
   const bk=card.querySelector('.pl-back'); if(bk) bk.onclick=()=>{ unlocked=true; sfx('click'); if(idx>0){ idx--; back=true; render(); scrollTo(0,0);} };
   const nb=document.getElementById('plnext');
   if(nb) nb.onclick=()=>{ unlocked=true; ac(); sfx('jump');
@@ -312,10 +323,12 @@ function render0(){
         if(s.t==='pic'&&s.a&&hasClip(s.a)) playClip(s.a,card);
         fb.innerHTML='<div class="pl-fb ok">✅ صح! '+(s.why?'<div style="font-size:17px;font-weight:600;margin-top:4px">'+s.why+'</div>':'')+'<button class="pl-next" id="plgo">كمّل</button></div>';
         document.getElementById('plgo').onclick=()=>{ sfx('jump'); go(1); };
+        setTimeout(()=>ensureVisible(document.getElementById('plgo')),50);
       } else { sfx('wrong'); tries++; if(tries>=2){ card.querySelectorAll('.pl-opt').forEach(o=>{ if(+o.dataset.k===dA){ o.classList.add('hint'); try{ o.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){} } }); } if(missed.indexOf(s)<0){ missed.push(s); try{ const _q=st(); _q.sr=_q.sr||{}; const _id=LID+':'+S.indexOf(s); if(!_q.sr[_id]){ _q.sr[_id]={st:0,due:Date.now()}; save(_q); } }catch(e){} } b.classList.add('wrong'); const q=st(); q.combo=0; save(q);
         if(s.ex){ done=true; card.querySelectorAll('.pl-opt').forEach(o=>{ o.disabled=true; if(+o.dataset.k===(s.t==='tf'?(s.ans?0:1):dA)) o.classList.add('right'); });
           const ra=(s.t==='tf'?(s.ans?0:1):s.ans); fb.innerHTML='<div class="pl-fb no fb1"><div class="fb-row bad"><b>❌ إجابتك مش صح</b><div class="fb-t">'+(s.ex[oi(k)]||'')+'</div></div><div class="fb-row good"><b>✅ الإجابة الصح</b><div class="fb-t">'+(s.ex[ra]||s.why||'')+'</div></div>'+((s.ex[ra]||s.why)?'<div class="fb-note">📘 الشرح من إعداد الموقع</div>':'')+'<button class="pl-next" id="plgo">فهمت، كمّل</button></div>';
           document.getElementById('plgo').onclick=()=>{ sfx('jump'); go(1); };
+          setTimeout(()=>ensureVisible(document.getElementById('plgo')),50);
         } else { fb.innerHTML='<div class="pl-fb no">❌ لأ، جرّب تاني</div>'; setTimeout(()=>{b.classList.remove('wrong');b.style.opacity=.45;b.disabled=true;},420); } }
     });
   }
