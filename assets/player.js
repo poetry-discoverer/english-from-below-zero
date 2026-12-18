@@ -187,7 +187,9 @@ function review(){
   }
   one(); scrollTo(0,0);
 }
-function wireBar(){ const bar=document.querySelector('.pl-top .pl-bar'), cnt=document.querySelector('.pl-top .pl-count'); if(!bar||!cnt||S.length<2) return; const N=S.length, _R=PARTS[partOf(idx)], NL=_R[1]-_R[0], IL=idx-_R[0];
+function wireBar(){ const bar=document.querySelector('.pl-top .pl-bar'), cnt=document.querySelector('.pl-top .pl-count'); if(!bar||!cnt||S.length<2) return; const N=S.length, _R=PARTS[partOf(idx)];
+  const _segI=[]; for(let i=_R[0];i<_R[1];i++){ if(S[i].t!=='end') _segI.push(i); }
+  const NL=_segI.length; let IL=_segI.indexOf(idx); if(IL<0) IL=Math.max(0,NL-1);
   bar.className='pl-bar pl-stepper'; bar.removeAttribute('role'); bar.removeAttribute('tabindex'); bar.innerHTML='<button type="button" class="pl-st pl-stp">\u2192 \u0633\u0627\u0628\u0642</button><span class="pl-stl"></span><button type="button" class="pl-st pl-stn">\u062a\u0627\u0644\u064a \u2190</button>';
   const p=bar.querySelector('.pl-stp'), n=bar.querySelector('.pl-stn'), l=bar.querySelector('.pl-stl');
   const q0=S[idx]&&(S[idx].t==='mc'||S[idx].t==='tf'||S[idx].t==='recall'||S[idx].t==='write'||S[idx].t==='pic'||S[idx].t==='listen'||S[idx].t==='spell');
