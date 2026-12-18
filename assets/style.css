@@ -186,6 +186,8 @@ button.sfxp:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid
 .pl-next,.btn,.c-green{background:#833107!important;box-shadow:0 5px 0 #5a2104!important}
 .pl-next[disabled]{background:#eaded8!important;color:#767676!important;box-shadow:0 6px 0 #cfcfcf!important}
 .pl-fb.no .pl-next{background:#c92a2a!important;box-shadow:0 5px 0 #8f1d1d!important}
+/* correct-answer box: the depth shadow must match the button, not the old green accent */
+#qz .pl-fb.ok .pl-next{background:#ab410a!important;box-shadow:0 5px 0 #833107!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
 
 details.mm{margin:10px 0;background:#fff;border:2px solid #eaded8;border-radius:16px;padding:10px 14px}

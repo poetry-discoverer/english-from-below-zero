@@ -19,9 +19,13 @@ function exT(b,i){ let e=(b.ex||[])[i]; if(e&&typeof e==='object') return (e.en?
 function qLayers(b){ if(!b.qh&&!b.qs) return b.q; return (b.qh?'<div dir="ltr" style="text-align:left;font-weight:900">'+b.qh+'</div>':'')+(b.qs?'<div dir="ltr" style="text-align:left;font-size:.88em;color:#4a4a4a;margin-top:8px">'+b.qs+'</div>':'')+'<div style="font-size:.82em;color:#666;margin-top:8px;border-top:1px dashed #ddd;padding-top:8px">'+b.q+'</div>'; }
 function optT(b,i){ const o=b.o[i]; return /^[\x00-\x7F]/.test(String(o).replace(/<[^>]*>/g,''))?'<span dir="ltr" style="display:block;text-align:left">'+o+'</span>':o; }
 function qHtml(p,n,total,extra){ return '<div class="pl-top qtop" style="display:flex;justify-content:space-between;font-weight:900;color:#666;margin:6px 0 14px"><span dir="ltr">'+n+' / '+total+'</span><span>'+(extra||'')+'</span></div><div class="pl-card'+(p.ms?' ms':'')+'"><div class="pl-q">'+qLayers(p.b)+'</div>'+p.ix.map((i,k)=>'<button class="pl-opt" data-k="'+k+'">'+optT(p.b,i)+'</button>').join('')+'<div id="qfb"></div></div>'; }
-function fbHtml(p,k,ok){ const b=p.b, ch=p.ix[k];
-  if(ok) return '<div class="pl-fb ok"><div style="font-weight:800">✅ صح!</div><div style="font-size:17px;margin:6px 0">'+exT(b,b.a)+'</div><button class="pl-next" id="qgo">كمّل</button></div>';
-  return '<div class="pl-fb no"><div style="font-weight:800">❌ إجابتك مش صح</div><div style="font-size:17px;margin:6px 0">'+exT(b,ch)+'</div></div><div class="pl-fb ok"><div style="font-weight:800">✅ الإجابة الصح</div><div style="font-size:17px;margin:6px 0">'+exT(b,b.a)+'</div><div style="font-size:13px;color:#666">📘 الشرح من إعداد الموقع</div><button class="pl-next" id="qgo">فهمت، كمّل</button></div>'; }
+function fbPlain(t){ return String(t==null?'':t).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim(); }
+function fbDedupe(ansT,whyT){ const a=fbPlain(ansT), w=fbPlain(whyT); if(!w||!a) return whyT; if(w===a) return ''; if(w.indexOf(a)===0){ const r=w.slice(a.length).replace(/^[\s،.,:؛\-]+/,''); return r.length>2?r:''; } return whyT; }
+function fbLead(t){ let s=String(t==null?'':t).trim(); s=s.replace(/^\s*(?:غلط|صح)\s*[.،,]?\s*/,''); if(/^الصح هو\s/.test(s)) s=s.replace(/^الصح هو\s[\s\S]*?\.(\s|$)/,'').trim(); return s; }
+function fbHtml(p,k,ok){ const b=p.b, ch=p.ix[k]; const whyT=fbLead(exT(b,b.a));
+  if(ok) return '<div class="pl-fb ok"><div style="font-weight:800">✅ صح!</div>'+(whyT?'<div style="font-size:17px;margin:6px 0">'+whyT+'</div>':'')+'<button class="pl-next" id="qgo">كمّل</button></div>';
+  const ansT=b.why||optT(b,b.a)||''; const whyD=fbDedupe(ansT,whyT);
+  return '<div class="pl-fb no"><div style="font-weight:800">❌ إجابتك مش صح</div><div style="font-size:17px;margin:6px 0">'+(ansT?'<div>الصح هو '+ansT+'</div>':'')+(whyD?'<div>'+whyD+'</div>':'')+'</div>'+(whyD?'<div style="font-size:13px;color:#666">📘 الشرح من إعداد الموقع</div>':'')+'<button class="pl-next" id="qgo">فهمت، كمّل</button></div>'; }
 
 function msChip(p){ if(!p.ms||document.querySelector('.ms-chip')) return; const c=document.createElement('div'); c.className='ms-chip'; c.textContent='☑ اختيار متعدد: اختار كل الإجابات الصح، وبعدها كمّل'; const q0=root.querySelector('.pl-q'); if(q0) q0.insertAdjacentElement('afterend',c); }
 function sameSet(a,b){ return a.length===b.length&&a.every((x,i)=>x===b[i]); }

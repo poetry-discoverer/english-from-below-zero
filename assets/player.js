@@ -1,6 +1,10 @@
 window.lsk=window.lsk||function(k){return 'efbz_'+k};
 (function(){
 
+function fbPlain(t){ return String(t==null?'':t).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim(); }
+function fbDedupe(ansT,whyT){ const a=fbPlain(ansT), w=fbPlain(whyT); if(!w||!a) return whyT; if(w===a) return ''; if(w.indexOf(a)===0){ const r=w.slice(a.length).replace(/^[\s،.,:؛\-]+/,''); return r.length>2?r:''; } return whyT; }
+function fbLead(t){ let s=String(t==null?'':t).trim(); s=s.replace(/^\s*(?:غلط|صح)\s*[.،,]?\s*/,''); if(/^الصح هو\s/.test(s)) s=s.replace(/^الصح هو\s[\s\S]*?\.(\s|$)/,'').trim(); return s; }
+
 const MICBAR='<div class="pl-mic" id="plmicbar"><button type="button" class="pl-micb" id="plrec">⏺ سجّل صوتك</button><span class="pl-micst" id="plmst"></span><div id="plaudio"></div></div>';
 let _sr=null,_mr=null,_stream=null,_lang='ar-EG',_act=false;
 function _st(t){ const e=document.getElementById('plmst'); if(e) e.textContent=t||''; }
@@ -328,7 +332,10 @@ function render0(){
         setTimeout(()=>ensureVisible(document.getElementById('plgo')),50);
       } else { sfx('wrong'); tries++; if(tries>=2){ card.querySelectorAll('.pl-opt').forEach(o=>{ if(+o.dataset.k===dA){ o.classList.add('hint'); try{ o.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){} } }); } if(missed.indexOf(s)<0){ missed.push(s); try{ const _q=st(); _q.sr=_q.sr||{}; const _id=LID+':'+S.indexOf(s); if(!_q.sr[_id]){ _q.sr[_id]={st:0,due:Date.now()}; save(_q); } }catch(e){} } b.classList.add('wrong'); const q=st(); q.combo=0; save(q);
         if(s.ex){ done=true; card.querySelectorAll('.pl-opt').forEach(o=>{ o.disabled=true; if(+o.dataset.k===(s.t==='tf'?(s.ans?0:1):dA)) o.classList.add('right'); });
-          const ra=(s.t==='tf'?(s.ans?0:1):s.ans); fb.innerHTML='<div class="pl-fb no fb1"><div class="fb-row bad"><b>❌ إجابتك مش صح</b><div class="fb-t">'+(s.ex[oi(k)]||'')+'</div></div><div class="fb-row good"><b>✅ الإجابة الصح</b><div class="fb-t">'+(s.ex[ra]||s.why||'')+'</div></div>'+((s.ex[ra]||s.why)?'<div class="fb-note">📘 الشرح من إعداد الموقع</div>':'')+'<button class="pl-next" id="plgo">فهمت، كمّل</button></div>';
+          const ra=(s.t==='tf'?(s.ans?0:1):s.ans);
+          const ansT=s.t==='tf'?((s.tfo&&s.tfo[s.ans?0:1])||(s.ans?'صح ✅':'غلط ❌')):((s.opts&&s.opts[ra])||'');
+          const whyT=fbDedupe(ansT,fbLead(s.ex[ra]||s.why||''));
+          fb.innerHTML='<div class="pl-fb no fb1"><div class="fb-row bad"><b>❌ إجابتك مش صح</b>'+(ansT?'<div class="fb-t">الصح هو '+ansT+'</div>':'')+(whyT?'<div class="fb-t">'+whyT+'</div>':'')+'</div>'+(whyT?'<div class="fb-note">📘 الشرح من إعداد الموقع</div>':'')+'<button class="pl-next" id="plgo">فهمت، كمّل</button></div>';
           document.getElementById('plgo').onclick=()=>{ sfx('jump'); go(1); };
           setTimeout(()=>ensureVisible(document.getElementById('plgo')),50);
         } else { fb.innerHTML='<div class="pl-fb no">❌ لأ، جرّب تاني</div>'; setTimeout(()=>{b.classList.remove('wrong');b.style.opacity=.45;b.disabled=true;},420); } }
