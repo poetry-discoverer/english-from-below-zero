@@ -9,7 +9,7 @@ function addXp(n){ const s=S(); s.xp+=n; sv(s); }
 function examBonus(s,r){ const dk=(typeof dayKey==='function')?dayKey():new Date().toISOString().slice(0,10); if(r.bonus!==dk){ r.bonus=dk; s.xp+=20; return 20; } return 0; }
 function bonusLine(b){ return b? '<span><b dir="ltr">+'+b+'</b> نقطة — مكافأة إتمام الامتحان</span>' : '<span>مكافأة الإتمام اتحسبت النهاردة</span>'; }
 function srMiss(id){ const s=S(); s.sr[id]={st:0,due:Date.now()}; sv(s); }
-function srRight(id){ const s=S(), r=s.sr[id]; if(!r) return; if(r.st===0){ s.sr[id]={st:1,due:Date.now()+7*DAY}; } else { delete s.sr[id]; s.srm=(s.srm||0)+1; } sv(s); }
+function srRight(id){ const s=S(), r=s.sr[id]; if(!r) return; if(r.st===0){ s.sr[id]={st:1,due:Date.now()+7*DAY}; } else { delete s.sr[id]; if(s.srq) delete s.srq[id]; s.srm=(s.srm||0)+1; } sv(s); }
 function shuf(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 function prep(b){ const ms=Array.isArray(b.a); const ix=shuf(b.o.map((_,i)=>i)); if(b.o.length===2||b.type==='tf') ix.sort((x,y)=>x-y); return {b, ix, ms, a:ms?b.a.map(x=>ix.indexOf(x)).sort((x,y)=>x-y):ix.indexOf(b.a)}; }
 function el(h){ if(!root) return; root.innerHTML=h; window.scrollTo(0,0); }
@@ -152,9 +152,11 @@ function studiedHome(){ const P=studiedPool(); const m=studiedMap();
   }
   function chipSt(on){ return 'font:inherit;font-weight:800;padding:10px 16px;border-radius:14px;border:2px solid '+(on?'#35a672':'#f2e6e0')+';background:'+(on?'#e8f8d8':'#fff')+';color:#333;cursor:pointer'; }
   draw(); }
-function due(){ const s=S(), t=Date.now(); return Object.keys(s.sr).filter(id=>byId[id]&&s.sr[id].due<=t).map(id=>byId[id]); }
-function reviewHome(){ const s=S(), d=due(), all=Object.keys(s.sr).filter(id=>byId[id]); const later=all.length-d.length; const nxt=all.filter(id=>s.sr[id].due>Date.now()).map(id=>s.sr[id].due).sort()[0];
+function srQ(id){ const s=S(); return (s.srq&&s.srq[id])||byId[id]||null; }
+function due(){ const s=S(), t=Date.now(); return Object.keys(s.sr).filter(id=>srQ(id)&&s.sr[id].due<=t).map(srQ); }
+function reviewHome(){ const s=S(), d=due(), all=Object.keys(s.sr).filter(id=>srQ(id)); const later=all.length-d.length; const nxt=all.filter(id=>s.sr[id].due>Date.now()).map(id=>s.sr[id].due).sort()[0];
   let h='<div class="lesson-head"><div class="emoji"><span class="em">📚</span></div><h1>المراجعة<span class="h1-en" dir="ltr">Review</span></h1><p style="color:var(--ink-soft)">أي سؤال تغلط فيه بيتحط هنا فوراً، وبيتكرر لحد ما تجاوبه صح. بعد كده بيرجعلك بعد أسبوع، لحد ما تثبت معلومتها.</p></div>';
+  if(s.srDropped){ h+='<div class="plan-card" style="text-align:center"><p style="margin:0;color:#8a6a52;font-weight:700">اتشال '+s.srDropped+' سؤال قديم من المراجعة، لأننا مش متأكدين إنه هو اللي غلطت فيه. لو غلطت فيه تاني هيرجع.</p></div>'; s.srDropped=0; sv(s); }
   h+='<div class="plan-card" style="text-align:center"><div style="font-size:64px;font-weight:900;color:'+(d.length?'#ff9600':'#35a672')+'">'+d.length+'</div><h2>'+(d.length?'سؤال جاهز للمراجعة دلوقتي':'مفيش مراجعة مستحقة دلوقتي ✅')+'</h2><p style="color:#666">'+(later?later+' سؤال تاني مستني موعده'+(nxt?' (أقرب واحد: '+new Date(nxt).toLocaleString('ar-EG',{weekday:'long',hour:'numeric',minute:'2-digit'})+')':''):'')+'</p><p style="color:#666">ثبّتّ حتى الآن: '+(s.srm||0)+' سؤال</p>'+(d.length?'<button class="pl-next" id="qgo0">ابدأ المراجعة</button>':'<a class="pl-next" href="exam.html" style="display:block;text-decoration:none">تدريب على الأسئلة</a>')+'</div>';
   el(h); const g=document.getElementById('qgo0'); if(g) g.onclick=()=>session(shuf(d),'review',r=>{ el('<div class="plan-card" style="text-align:center"><div style="font-size:56px">🌟</div><h2>خلصت المراجعة: '+r.right+' من '+r.total+'</h2><p style="color:#666">اللي غلطت فيه هتلاقيه في المراجعة فوراً، واللي صح هيرجعلك بعد أسبوع.</p></div><a class="pl-next" href="review.html" style="text-align:center;text-decoration:none">تمام</a>'); }); }
 
@@ -181,5 +183,7 @@ function modTest(sets,key,back){ const E=sets[Math.floor(Math.random()*sets.leng
       (bad.length?'<h3 style="margin:18px 0 8px">الأسئلة اللي غلطت فيها (وبتتحط في «المراجعة»):</h3>'+bad.map(([p,sl])=>'<div class="plan-card" style="margin-bottom:12px"><div style="font-size:20px;font-weight:800;margin-bottom:8px">'+qLayers(p.b)+'</div>'+(sl.length?'':'<div style="color:#b30000;font-weight:800">من غير إجابة</div>')+optReview(p,sl)+(p.b.l?'<a href="lessons/'+p.b.l+'.html" style="font-weight:900;color:#9f5934">راجع الدرس</a>':'')+'</div>').join(''):'<p style="text-align:center;font-weight:800">كل إجاباتك صح! 🌟</p>')+
       '<button class="pl-next" id="qagain">نموذج تاني</button>'+back); document.getElementById('qagain').onclick=()=>modTest(sets,key,back); }
   show(); }
+/* one-time: review entries written before question snapshots existed are untrustworthy (id may not resolve, or may now point at a different question) */
+(function srMigrate(){ try{ const s=S(); if(s.srMig) return; let n=0; Object.keys(s.sr).forEach(id=>{ if(!(s.srq&&s.srq[id])&&!byId[id]){ delete s.sr[id]; n++; } }); s.srMig=1; if(n) s.srDropped=(s.srDropped||0)+n; sv(s); }catch(e){} })();
 window.addEventListener('DOMContentLoaded',()=>{ if(PAGE==='exam') { if(location.search.indexOf('m=')>-1) moduleMode(); else examHome(); } else if(PAGE==='exams') examsHome(); else if(PAGE==='studied') studiedHome(); else reviewHome(); });
 })();
