@@ -92,7 +92,7 @@ function end(r,k){ el('<div class="plan-card" style="text-align:center"><div sty
 const SCOPES={lesson:'امتحان درس',unit:'امتحان وحدة',course:'امتحان كورس',final:'امتحان نهائي'};
 function esc2(t){ return String(t).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c])); }
 function examsHome(){ const s=S(); const tracks={}; EXAMS.forEach(e=>{ (tracks[e.track]=tracks[e.track]||[]).push(e); });
-  let h='<div class="lesson-head"><div class="emoji"><span class="em">🧪</span></div><h1>امتحانات محددة<span class="h1-en" dir="ltr">Targeted Exams</span></h1><p style="color:var(--ink-soft)">امتحانات بوقت وبأسئلة ثابتة، على مستوى الدرس أو الوحدة أو الكورس، وفي كل مستوى أكتر من نموذج. أسئلتك الغلط بتروح «المراجعة» فوراً.</p></div>';
+  let h='<div class="lesson-head"><div class="emoji"><span class="em">🧪</span></div><h1>امتحانات محددة<span class="h1-en" dir="ltr">Targeted Exams</span></h1><p style="color:var(--ink-soft)">امتحانات بوقت وبأسئلة ثابتة، على مستوى الدرس أو الوحدة أو الكورس، وفي كل مستوى أكتر من نموذج. وغلطة الامتحان بتتحط في «المراجعة» لما تسلّم.</p></div>';
   if(!EXAMS.length) h+='<div class="plan-card" style="text-align:center;color:#666">الامتحانات بتتضاف قريباً.</div>';
   Object.keys(tracks).forEach(t=>{ h+='<h2 style="margin:22px 0 10px">'+(NAMES[t]||t)+'</h2>';
     ['lesson','unit','course','final'].forEach(sc=>{ const L=tracks[t].filter(e=>e.scope===sc); if(!L.length) return;
