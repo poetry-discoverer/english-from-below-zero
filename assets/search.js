@@ -2,7 +2,7 @@
 var sc=document.currentScript||document.querySelector('script[src*="search.js"]');var base=sc.src.replace(/search\.js.*$/,'');
 var root=base.replace(/assets\/$/,'');
 function norm(s){s=String(s||'').toLowerCase().replace(/[\u064b-\u0652\u0670\u0640]/g,'');return s.replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')}
-var NAMES={sounds:'رحلة الأصوات',basics:'الأساسيات'};
+var NAMES={sounds:'رحلة الأصوات',basics:'الأساسيات',start:'ابدأ من هنا',a1:'A1 بريطاني'};
 var DATA=null,loading=false;
 function prep(d){d.L.forEach(function(l){if(l.c&&!l.b)l.b=l.c.join(' ');l.nc=(l.c||[]).map(norm);l.nt=norm(l.t);l.nh=norm(l.h.join(' '));l.nb=norm(l.b)});d.G.forEach(function(g){g.n=norm(g.t+' '+g.a+' '+g.d)});return d}
 function fail(){loading=false;box.innerHTML='<p class="sr-empty">البحث محتاج إنترنت أول مرة.</p>'}
