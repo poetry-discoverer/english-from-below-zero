@@ -21,8 +21,9 @@ const S={
  streak:SHOT?4:((MST.streak&&MST.streak.n)||0),
  rate:+(localStorage.getItem('zy-rate')||0.8),
  done:new Set(SHOT?['c1-u1-l1','c1-u1-l2','c1-u1-l3']:Object.keys(MST.done||{})),
+ paid:SHOT?{}:Object.assign({},MST.paid||{}),
 };
-function save(){if(SHOT)return;try{const st=JSON.parse(localStorage.getItem(LSKEY))||{};st.xp=S.xp;st.done=st.done||{};S.done.forEach(i=>st.done[i]=st.done[i]||1);
+function save(){if(SHOT)return;try{const st=JSON.parse(localStorage.getItem(LSKEY))||{};st.xp=S.xp;st.done=st.done||{};S.done.forEach(i=>st.done[i]=st.done[i]||1);st.paid=S.paid||{};
  const k=st.streak||(st.streak={n:0,last:'',best:0}),t=dayKey(),y=dayKey(new Date(Date.now()-864e5));
  if(k.last!==t){k.n=(k.last===y)?(k.n||0)+1:1;k.last=t}k.best=Math.max(k.best||0,k.n);st.streak=k;S.streak=k.n;
  localStorage.setItem(LSKEY,JSON.stringify(st))}catch(e){}}
@@ -304,7 +305,7 @@ function renderStep0(){
    <h2>خلصت الدرس!</h2>
    <div class="stars">${[1,2,3].map(i=>`<span class="${i<=stars?'on':'off'}">★</span>`).join('')}</div>
    <p style="color:#9A7B5F">جاوبت ${sc} من ${total} صح</p>
-   <div class="xp-box"><div class="xp-pill">+${S.xp-G.xp0} XP ★</div></div>
+   <div class="xp-box"><div class="xp-pill">+${S.xp-G.xp0} XP ★</div>${S.xp-G.xp0?'':'<div style="font-size:13px;color:#8a6a52;margin-top:6px">الأسئلة دي اتحسبت قبل كده، مفيش نقاط جديدة</div>'}</div>
    <button class="btn green" data-a="finish">كمل للخريطة ⬅</button>
    ${window.Games&&G.kind==='lesson'?window.Games.reward(G.id):''}
    <button class="btn ghost" data-a="replay">راجع الدرس تاني</button></div>`;
@@ -344,7 +345,7 @@ function answered(ok,explain,forceNext){
  clearBanner();
  if(ok){G.score++;}
  G.answered++;G.marks=G.marks||[];G.marks.push(ok);
- addXP(ok?(G.tries?5:10):0);
+ if(ok){ const hk=G.id+':'+G.idx; if(!S.paid[hk]){ S.paid[hk]=1; addXP(G.tries?5:10); } }
  banner(ok,explain||'',G.idx===G.steps.length-2?'شوف نتيجتك ★':undefined);
  if(!SHOT){const fc=ok?'fx-ok'+(1+(G.answered%3)):'fx-no'+(1+(G.answered%2));aTimer(()=>playClip(fc,true),250);}
  if(!ok&&forceNext){/* exams always advance after showing correct */}
