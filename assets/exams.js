@@ -32194,19 +32194,19 @@ window.EXAMS=[
     "lt": "حرف e الصامت · Silent e",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"طيارة ورق\" in English?</div><div class=\"ar-sub\">إزاي تقول «طيارة ورق» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> <small style=\"opacity:.8\">طيارة ورق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> <small style=\"opacity:.8\">طيارة ورق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">climb</span> <small style=\"opacity:.8\">يتسلّق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">star</span> <small style=\"opacity:.8\">نجمة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>"
     ],
     "a": 0,
     "ex": [
-     "صح. «طيارة ورق» بالإنجليزي kit.",
-     "غلط. الصح هو kit. «طيارة ورق» بالإنجليزي kit.",
-     "غلط. الصح هو kit. «طيارة ورق» بالإنجليزي kit.",
-     "غلط. الصح هو kit. «طيارة ورق» بالإنجليزي kit."
+     "صح. kite طيارة ورق.",
+     "غلط. الصح هو kite. kite طيارة ورق.",
+     "غلط. الصح هو kite. kite طيارة ورق.",
+     "غلط. الصح هو kite. kite طيارة ورق."
     ],
-    "why": "«طيارة ورق» بالإنجليزي kit"
+    "why": "kite طيارة ورق"
    },
    {
     "id": "c8-u1-l4:d7b",
@@ -32215,19 +32215,19 @@ window.EXAMS=[
     "lt": "حرف e الصامت · Silent e",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"شريط لاصق\" in English?</div><div class=\"ar-sub\">إزاي تقول «شريط لاصق» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يعض</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">قطعة صغيرة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">stop</span> <small style=\"opacity:.8\">قف</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">شيبسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tap</span> <small style=\"opacity:.8\">شريط لاصق</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span> <small style=\"opacity:.8\">شريط لاصق</small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو tap. «شريط لاصق» بالإنجليزي tap.",
-     "غلط. الصح هو tap. «شريط لاصق» بالإنجليزي tap.",
-     "غلط. الصح هو tap. «شريط لاصق» بالإنجليزي tap.",
-     "صح. «شريط لاصق» بالإنجليزي tap."
+     "غلط. الصح هو tape. tape شريط لاصق.",
+     "غلط. الصح هو tape. tape شريط لاصق.",
+     "غلط. الصح هو tape. tape شريط لاصق.",
+     "صح. tape شريط لاصق."
     ],
-    "why": "«شريط لاصق» بالإنجليزي tap"
+    "why": "tape شريط لاصق"
    },
    {
     "id": "c8-u1-l4:d5b",
@@ -32238,17 +32238,17 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cape</span> <small style=\"opacity:.8\">عباءة البطل</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cub</span> <small style=\"opacity:.8\">مكعب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">يكره</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cube</span> <small style=\"opacity:.8\">مكعب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">قبعة</small>"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو cub. «مكعب» بالإنجليزي cub.",
-     "غلط. الصح هو cub. «مكعب» بالإنجليزي cub.",
-     "صح. «مكعب» بالإنجليزي cub.",
-     "غلط. الصح هو cub. «مكعب» بالإنجليزي cub."
+     "غلط. الصح هو cube. cube مكعب.",
+     "غلط. الصح هو cube. cube مكعب.",
+     "صح. cube مكعب.",
+     "غلط. الصح هو cube. cube مكعب."
     ],
-    "why": "«مكعب» بالإنجليزي cub"
+    "why": "cube مكعب"
    },
    {
     "id": "c8-u1-l4:d1b",
@@ -32257,19 +32257,19 @@ window.EXAMS=[
     "lt": "حرف e الصامت · Silent e",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يكره\" in English?</div><div class=\"ar-sub\">إزاي تقول «يكره» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يعض</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hop</span> <small style=\"opacity:.8\">يتمنى</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">قطعة صغيرة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hop</span> <small style=\"opacity:.8\">ينط / يقفز</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span> <small style=\"opacity:.8\">علب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">يكره</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hate</span> <small style=\"opacity:.8\">يكره</small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو hat. «يكره» بالإنجليزي hat.",
-     "غلط. الصح هو hat. «يكره» بالإنجليزي hat.",
-     "غلط. الصح هو hat. «يكره» بالإنجليزي hat.",
-     "صح. «يكره» بالإنجليزي hat."
+     "غلط. الصح هو hate. hate يكره.",
+     "غلط. الصح هو hate. hate يكره.",
+     "غلط. الصح هو hate. hate يكره.",
+     "صح. hate يكره."
     ],
-    "why": "«يكره» بالإنجليزي hat"
+    "why": "hate يكره"
    },
    {
     "id": "c8-u1-l4:29",
