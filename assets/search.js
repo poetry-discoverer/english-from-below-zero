@@ -3,14 +3,15 @@ var sc=document.currentScript||document.querySelector('script[src*="search.js"]'
 var root=base.replace(/assets\/$/,'');
 function norm(s){s=String(s||'').toLowerCase().replace(/[\u064b-\u0652\u0670\u0640]/g,'');return s.replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')}
 var NAMES={sounds:'رحلة الأصوات',basics:'الأساسيات',start:'ابدأ من هنا',a1:'A1 بريطاني'};
-var DATA=null,loading=false;
+var DATA=null,loading=false,PEND=null,LTMR=null;
 function prep(d){d.L.forEach(function(l){if(l.c&&!l.b)l.b=l.c.join(' ');l.nc=(l.c||[]).map(norm);l.nt=norm(l.t);l.nh=norm(l.h.join(' '));l.nb=norm(l.b)});d.G.forEach(function(g){g.n=norm(g.t+' '+g.a+' '+g.d)});return d}
-function fail(){loading=false;box.innerHTML='<p class="sr-empty">البحث محتاج إنترنت أول مرة.</p>'}
+function fail(){loading=false;PEND=null;if(LTMR){clearTimeout(LTMR);LTMR=null}box.innerHTML='<p class="sr-empty">البحث محتاج إنترنت أول مرة.</p>'}
+function done(){loading=false;if(LTMR){clearTimeout(LTMR);LTMR=null}var p=PEND;PEND=null;if(p)p()}
 function add(src,ok,no){var s=document.createElement('script');s.src=base+src;s.onload=ok;s.onerror=no;document.head.appendChild(s)}
-function load(cb){if(DATA)return cb();if(loading)return;loading=true;
+function load(cb){if(DATA)return cb&&cb();if(cb)PEND=cb;if(loading)return;loading=true;if(LTMR){clearTimeout(LTMR)}LTMR=setTimeout(function(){if(!DATA)fail()},10000);
 add('search-meta.js',function(){var K=window.SEARCH_KEYS||[],SK=scopeK(),need=(SK&&K.indexOf(SK)>-1)?[SK]:K,left=need.length,bad=false;window.SEARCH_SHARDS=window.SEARCH_SHARDS||{};
-need.forEach(function(k){add('search-index-'+k+'.js',function(){if(--left===0&&!bad){var d={L:[],G:[]};need.forEach(function(x){var sh=window.SEARCH_SHARDS[x];if(sh){d.L=d.L.concat(sh.L);d.G=d.G.concat(sh.G)}});DATA=prep(d);cb()}},function(){bad=true;fail()})})},
-function(){add('search-index.js',function(){DATA=prep(window.SEARCH_INDEX);cb()},fail)})}
+need.forEach(function(k){add('search-index-'+k+'.js',function(){if(--left===0&&!bad){var d={L:[],G:[]};need.forEach(function(x){var sh=window.SEARCH_SHARDS[x];if(sh){d.L=d.L.concat(sh.L);d.G=d.G.concat(sh.G)}});DATA=prep(d);done()}},function(){bad=true;fail()})})},
+function(){add('search-index.js',function(){DATA=prep(window.SEARCH_INDEX);done()},fail)})}
 function toks(q){return norm(q).split(/[^a-z0-9\u0600-\u06ff]+/).filter(function(w){return w.length>1}).map(function(w){return w.length>3&&w.indexOf('ال')===0?w.slice(2):w})}
 function esc(s){return String(s).replace(/<[^>]*>/g,'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function bdi(t){return String(t).split(/([A-Za-z0-9][A-Za-z0-9'’\-\.,\s]*[A-Za-z0-9]|[A-Za-z0-9])/).map(function(x,i){return i%2?'<bdi dir="ltr">'+esc(x)+'</bdi>':esc(x)}).join('')}
