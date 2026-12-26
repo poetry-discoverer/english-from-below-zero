@@ -3724,7 +3724,7 @@ window.EXAMS=[
     "lt": "أصوات متجمعة (st, bl, tr...) · Blends",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">grass</span> <small style=\"opacity:.8\">نجيلة</small>"
@@ -3768,7 +3768,7 @@ window.EXAMS=[
     "lt": "أصوات متجمعة (st, bl, tr...) · Blends",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">star</span> <small style=\"opacity:.8\">نجمة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">green</span> <small style=\"opacity:.8\">أخضر</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>"
@@ -3792,15 +3792,15 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">grass</span> <small style=\"opacity:.8\">نجيلة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">train</span>. الكلمة train يعني قطر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">train</span>. الكلمة train يعني قطر.",
-     "صح. الكلمة train يعني قطر.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">train</span>. الكلمة train يعني قطر."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">train</span>. الكلمة train يعني قطار.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">train</span>. الكلمة train يعني قطار.",
+     "صح. الكلمة train يعني قطار.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">train</span>. الكلمة train يعني قطار."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>"
@@ -4100,7 +4100,7 @@ window.EXAMS=[
     "lt": "حرفين صوتيين مع بعض · Vowel teams",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which word do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي كلمة؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> <small style=\"opacity:.8\">أكل</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span> <small style=\"opacity:.8\">ياكل</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">rain</span> <small style=\"opacity:.8\">مطر</small>"
@@ -4146,7 +4146,7 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> <small style=\"opacity:.8\">كويس</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span> <small style=\"opacity:.8\">قمر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">book</span> <small style=\"opacity:.8\">كتاب</small>"
     ],
     "a": 1,
@@ -4213,7 +4213,7 @@ window.EXAMS=[
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">food</span> <small style=\"opacity:.8\">أكل</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> <small style=\"opacity:.8\">كويس</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>"
     ],
     "a": 1,
     "ex": [
@@ -5341,7 +5341,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span> <small style=\"opacity:.8\">متشكر جدا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطر سريع أوي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطار سريع أوي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">The ship is in the sun.</span> <small style=\"opacity:.8\">السفينة في الشمس</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">The big dog is on the bed.</span> <small style=\"opacity:.8\">الكلب الكبير على السرير</small>"
     ],
@@ -5363,7 +5363,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span> <small style=\"opacity:.8\">هو مدرس كويس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطر سريع أوي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطار سريع أوي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">I think it is a fish.</span> <small style=\"opacity:.8\">أنا شايف إنها سمكة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">She has a red cup.</span> <small style=\"opacity:.8\">هي عندها كوباية حمرا</small>"
     ],
@@ -5408,7 +5408,7 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">The big dog is on the bed.</span> <small style=\"opacity:.8\">الكلب الكبير على السرير</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">We eat bread and cheese.</span> <small style=\"opacity:.8\">احنا بناكل عيش وجبنة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطر سريع أوي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطار سريع أوي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">I think it is a fish.</span> <small style=\"opacity:.8\">أنا شايف إنها سمكة</small>"
     ],
     "a": 3,
@@ -5452,15 +5452,15 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span> <small style=\"opacity:.8\">متشكر جدا</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">She has a red cup.</span> <small style=\"opacity:.8\">هي عندها كوباية حمرا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطر سريع أوي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطار سريع أوي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span> <small style=\"opacity:.8\">هو مدرس كويس</small>"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span>. The train is very fast. يعني القطر سريع أوي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span>. The train is very fast. يعني القطر سريع أوي.",
-     "صح. The train is very fast. يعني القطر سريع أوي.",
-     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span>. The train is very fast. يعني القطر سريع أوي."
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span>. The train is very fast. يعني القطار سريع أوي.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span>. The train is very fast. يعني القطار سريع أوي.",
+     "صح. The train is very fast. يعني القطار سريع أوي.",
+     "غلط. الصح هو <span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span>. The train is very fast. يعني القطار سريع أوي."
     ],
     "why": "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span>",
     "q0": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">Listen. Which sentence do you hear?</div><div class=\"ar-sub\">اسمع. إنت سمعت أنهي جملة؟</div>"
@@ -5496,7 +5496,7 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">I think it is a fish.</span> <small style=\"opacity:.8\">أنا شايف إنها سمكة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">He is a good teacher.</span> <small style=\"opacity:.8\">هو مدرس كويس</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطر سريع أوي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">The train is very fast.</span> <small style=\"opacity:.8\">القطار سريع أوي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">Thank you very much.</span> <small style=\"opacity:.8\">متشكر جدا</small>"
     ],
     "a": 1,
@@ -12909,10 +12909,10 @@ window.EXAMS=[
     "lt": "أصوات صعبة: r و l و w و h Hard sounds: r, l, w, h",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ياكل\" in English?</div><div class=\"ar-sub\">إزاي تقول «ياكل» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ferry</span> <small style=\"opacity:.8\">جدا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">علبة صفيح</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heat</span> <small style=\"opacity:.8\">ياكل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يضرب</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">very</span> <small style=\"opacity:.8\">جدا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tin</span> <small style=\"opacity:.8\">علبة صفيح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eat</span> <small style=\"opacity:.8\">ياكل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">beat</span> <small style=\"opacity:.8\">يضرب</small>"
     ],
     "a": 2,
     "ex": [
@@ -12973,7 +12973,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"thin\" mean?</div><div class=\"ar-sub\">«thin» يعني إيه؟</div>",
     "o": [
      "ضهر",
-     "علبة صفيح",
+     "رفيع",
      "حمولة",
      "ذنب"
     ],
@@ -12993,10 +12993,10 @@ window.EXAMS=[
     "lt": "أصوات صعبة: i و ee Hard sounds: short i vs long ee",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"خروف\" in English?</div><div class=\"ar-sub\">إزاي تقول «خروف» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يضرب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">خروف</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">think</span> <small style=\"opacity:.8\">حوض</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">west</span> <small style=\"opacity:.8\">صديري</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">beat</span> <small style=\"opacity:.8\">يضرب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">خروف</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sink</span> <small style=\"opacity:.8\">حوض</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">vest</span> <small style=\"opacity:.8\">صديري</small>"
     ],
     "a": 1,
     "ex": [
@@ -13014,10 +13014,10 @@ window.EXAMS=[
     "lt": "أصوات صعبة: f و v Hard sounds: f vs v",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ميني باص\" in English?</div><div class=\"ar-sub\">إزاي تقول «ميني باص» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sit</span> <small style=\"opacity:.8\">مقعد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">road</span> <small style=\"opacity:.8\">حمولة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">ميني باص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">نور</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">seat</span> <small style=\"opacity:.8\">مقعد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">load</span> <small style=\"opacity:.8\">حمولة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">light</span> <small style=\"opacity:.8\">نور</small>"
     ],
     "a": 2,
     "ex": [
@@ -13036,7 +13036,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"right\" mean?</div><div class=\"ar-sub\">«right» يعني إيه؟</div>",
     "o": [
      "دب",
-     "نور",
+     "يمين",
      "منظر",
      "يوم"
     ],
@@ -13056,10 +13056,10 @@ window.EXAMS=[
     "lt": "أصوات صعبة: th Hard sounds: th sounds",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"علبة صفيح\" in English?</div><div class=\"ar-sub\">إزاي تقول «علبة صفيح» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sing</span> <small style=\"opacity:.8\">ذنب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">road</span> <small style=\"opacity:.8\">حمولة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span> <small style=\"opacity:.8\">ضهر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">علبة صفيح</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sin</span> <small style=\"opacity:.8\">ذنب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">load</span> <small style=\"opacity:.8\">حمولة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">back</span> <small style=\"opacity:.8\">ضهر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tin</span> <small style=\"opacity:.8\">علبة صفيح</small>"
     ],
     "a": 3,
     "ex": [
@@ -13078,9 +13078,9 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يمنع\" in English?</div><div class=\"ar-sub\">إزاي تقول «يمنع» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">they</span> <small style=\"opacity:.8\">يوم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">then</span> <small style=\"opacity:.8\">عرين</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">نور</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bang</span> <small style=\"opacity:.8\">يمنع</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">den</span> <small style=\"opacity:.8\">عرين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">light</span> <small style=\"opacity:.8\">نور</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ban</span> <small style=\"opacity:.8\">يمنع</small>"
     ],
     "a": 3,
     "ex": [
@@ -13098,10 +13098,10 @@ window.EXAMS=[
     "lt": "أصوات صعبة: i و ee Hard sounds: short i vs long ee",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يشفي\" in English?</div><div class=\"ar-sub\">إزاي تقول «يشفي» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thing</span> <small style=\"opacity:.8\">رفيع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">ميني باص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hair</span> <small style=\"opacity:.8\">هوا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span> <small style=\"opacity:.8\">يشفي</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">رفيع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">air</span> <small style=\"opacity:.8\">هوا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heal</span> <small style=\"opacity:.8\">يشفي</small>"
     ],
     "a": 3,
     "ex": [
@@ -13122,7 +13122,7 @@ window.EXAMS=[
      "خروف",
      "خزان",
      "هوا",
-     "يكسب"
+     "جناح"
     ],
     "a": 3,
     "ex": [
@@ -13140,10 +13140,10 @@ window.EXAMS=[
     "lt": "أصوات صعبة: p و b Hard sounds: p vs b",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ضهر\" in English?</div><div class=\"ar-sub\">إزاي تقول «ضهر» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">then</span> <small style=\"opacity:.8\">عرين</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">خروف</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span> <small style=\"opacity:.8\">ضهر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hill</span> <small style=\"opacity:.8\">يشفي</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">den</span> <small style=\"opacity:.8\">عرين</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">خروف</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">back</span> <small style=\"opacity:.8\">ضهر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heal</span> <small style=\"opacity:.8\">يشفي</small>"
     ],
     "a": 2,
     "ex": [
@@ -13174,10 +13174,10 @@ window.EXAMS=[
     "lt": "حرف e الصامت Silent e",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ملحوظة\" in English?</div><div class=\"ar-sub\">إزاي تقول «ملحوظة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tap</span> <small style=\"opacity:.8\">شريط لاصق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span> <small style=\"opacity:.8\">شريط لاصق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">سفينة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">chicken</span> <small style=\"opacity:.8\">فرخة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">not</span> <small style=\"opacity:.8\">ملحوظة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">note</span> <small style=\"opacity:.8\">ملحوظة</small>"
     ],
     "a": 3,
     "ex": [
@@ -13216,7 +13216,7 @@ window.EXAMS=[
     "lt": "أصوات متجمعة (st, bl, tr...) Blends",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"شجرة\" in English?</div><div class=\"ar-sub\">إزاي تقول «شجرة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">clock</span> <small style=\"opacity:.8\">ساعة حيطة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">black</span> <small style=\"opacity:.8\">أسود</small>"
@@ -13239,8 +13239,8 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">star</span> <small style=\"opacity:.8\">نجمة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hop</span> <small style=\"opacity:.8\">يتمنى</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hope</span> <small style=\"opacity:.8\">يتمنى</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>"
     ],
     "a": 1,
     "ex": [
@@ -13279,8 +13279,8 @@ window.EXAMS=[
     "lt": "sh و ch sh and ch",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"فرخة\" in English?</div><div class=\"ar-sub\">إزاي تقول «فرخة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يعض</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> <small style=\"opacity:.8\">طيارة ورق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span> <small style=\"opacity:.8\">يعض</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> <small style=\"opacity:.8\">طيارة ورق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">chicken</span> <small style=\"opacity:.8\">فرخة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>"
     ],
@@ -13303,7 +13303,7 @@ window.EXAMS=[
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheese</span> <small style=\"opacity:.8\">جبنة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">stop</span> <small style=\"opacity:.8\">قف</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يعض</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span> <small style=\"opacity:.8\">يعض</small>"
     ],
     "a": 1,
     "ex": [
@@ -13344,7 +13344,7 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tap</span> <small style=\"opacity:.8\">شريط لاصق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span> <small style=\"opacity:.8\">شريط لاصق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span> <small style=\"opacity:.8\">جزمة</small>"
     ],
     "a": 1,
@@ -13969,10 +13969,10 @@ window.EXAMS=[
     "lt": "أصوات صعبة: th Hard sounds: th sounds",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"علبة صفيح\" in English?</div><div class=\"ar-sub\">إزاي تقول «علبة صفيح» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sing</span> <small style=\"opacity:.8\">ذنب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">road</span> <small style=\"opacity:.8\">حمولة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pack</span> <small style=\"opacity:.8\">ضهر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">علبة صفيح</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sin</span> <small style=\"opacity:.8\">ذنب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">load</span> <small style=\"opacity:.8\">حمولة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">back</span> <small style=\"opacity:.8\">ضهر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tin</span> <small style=\"opacity:.8\">علبة صفيح</small>"
     ],
     "a": 3,
     "ex": [
@@ -14074,10 +14074,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: t و d t vs d",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"صعب\" in English?</div><div class=\"ar-sub\">إزاي تقول «صعب» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">كان عنده</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heart</span> <small style=\"opacity:.8\">صعب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">طنينة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">had</span> <small style=\"opacity:.8\">كان عنده</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hard</span> <small style=\"opacity:.8\">صعب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buzz</span> <small style=\"opacity:.8\">طنينة</small>"
     ],
     "a": 2,
     "ex": [
@@ -14095,8 +14095,8 @@ window.EXAMS=[
     "lt": "حرف e الصامت Silent e",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"طيارة ورق\" in English?</div><div class=\"ar-sub\">إزاي تقول «طيارة ورق» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> <small style=\"opacity:.8\">طيارة ورق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">not</span> <small style=\"opacity:.8\">ملحوظة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> <small style=\"opacity:.8\">طيارة ورق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">note</span> <small style=\"opacity:.8\">ملحوظة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span> <small style=\"opacity:.8\">جزمة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">grass</span> <small style=\"opacity:.8\">نجيلة</small>"
     ],
@@ -14182,7 +14182,7 @@ window.EXAMS=[
      "حوض",
      "يكسب",
      "منظر",
-     "ذنب"
+     "يغني"
     ],
     "a": 3,
     "ex": [
@@ -14221,10 +14221,10 @@ window.EXAMS=[
     "lt": "أصوات صعبة: th Hard sounds: th sounds",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"مضرب (بيسبول)\" in English?</div><div class=\"ar-sub\">إزاي تقول «مضرب (بيسبول)» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leaf</span> <small style=\"opacity:.8\">يمشي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">they</span> <small style=\"opacity:.8\">يوم</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bath</span> <small style=\"opacity:.8\">مضرب (بيسبول)</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">thin</span> <small style=\"opacity:.8\">علبة صفيح</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">leave</span> <small style=\"opacity:.8\">يمشي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">day</span> <small style=\"opacity:.8\">يوم</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\">مضرب (بيسبول)</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tin</span> <small style=\"opacity:.8\">علبة صفيح</small>"
     ],
     "a": 2,
     "ex": [
@@ -14284,7 +14284,7 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: k و g k vs g",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"lock\" mean?</div><div class=\"ar-sub\">«lock» يعني إيه؟</div>",
     "o": [
-     "جذع شجرة",
+     "قفل",
      "طنينة",
      "يركب",
      "دكتور بيطري"
@@ -14328,7 +14328,7 @@ window.EXAMS=[
     "o": [
      "علبة صفيح",
      "يمشي",
-     "مضرب (بيسبول)",
+     "بانيو",
      "يوم"
     ],
     "a": 2,
@@ -14368,10 +14368,10 @@ window.EXAMS=[
     "lt": "أصوات صعبة: i و ee Hard sounds: short i vs long ee",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يضرب\" in English?</div><div class=\"ar-sub\">إزاي تقول «يضرب» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">west</span> <small style=\"opacity:.8\">صديري</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">خروف</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">يضرب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">نور</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">vest</span> <small style=\"opacity:.8\">صديري</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">خروف</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">beat</span> <small style=\"opacity:.8\">يضرب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">light</span> <small style=\"opacity:.8\">نور</small>"
     ],
     "a": 2,
     "ex": [
@@ -14664,7 +14664,7 @@ window.EXAMS=[
     "o": [
      "يخسر",
      "جدا",
-     "يصوّت",
+     "مركب",
      "كان عنده"
     ],
     "a": 2,
@@ -14686,7 +14686,7 @@ window.EXAMS=[
      "عرين",
      "يوفر",
      "يمشي",
-     "مجاني"
+     "تلاتة"
     ],
     "a": 3,
     "ex": [
@@ -14748,7 +14748,7 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">blue</span> <small style=\"opacity:.8\">أزرق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tap</span> <small style=\"opacity:.8\">شريط لاصق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span> <small style=\"opacity:.8\">شريط لاصق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">shoe</span> <small style=\"opacity:.8\">جزمة</small>"
     ],
     "a": 1,
@@ -16160,7 +16160,7 @@ window.EXAMS=[
      "أصفر",
      "وسخ",
      "أسود",
-     "صغير"
+     "كبير"
     ],
     "a": 3,
     "ex": [
@@ -16367,10 +16367,10 @@ window.EXAMS=[
     "lt": "عكس الكلمة Opposites",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ساقع / بارد\" in English?</div><div class=\"ar-sub\">إزاي تقول «ساقع / بارد» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hot</span> <small style=\"opacity:.8\">ساقع / بارد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">good</span> <small style=\"opacity:.8\">وحش</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cold</span> <small style=\"opacity:.8\">ساقع / بارد</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bad</span> <small style=\"opacity:.8\">وحش</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">a big house</span> <small style=\"opacity:.8\">بيت كبير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">new</span> <small style=\"opacity:.8\">قديم</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">old</span> <small style=\"opacity:.8\">قديم</small>"
     ],
     "a": 0,
     "ex": [
@@ -17727,7 +17727,7 @@ window.EXAMS=[
     "lt": "عكس الكلمة Opposites",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"clean\" mean?</div><div class=\"ar-sub\">«clean» يعني إيه؟</div>",
     "o": [
-     "وسخ",
+     "نضيف",
      "زعلان",
      "راجل كبير في السن",
      "بطيء"
@@ -17804,7 +17804,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"cake\" mean?</div><div class=\"ar-sub\">«cake» يعني إيه؟</div>",
     "o": [
      "ماعز",
-     "قفص",
+     "تورتة",
      "جدا",
      "عيون"
     ],
@@ -17824,10 +17824,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: p و b p vs b",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ينبح\" in English?</div><div class=\"ar-sub\">إزاي تقول «ينبح» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">ميني باص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">park</span> <small style=\"opacity:.8\">ينبح</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">race</span> <small style=\"opacity:.8\">يرفع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">west</span> <small style=\"opacity:.8\">فيست</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bark</span> <small style=\"opacity:.8\">ينبح</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">raise</span> <small style=\"opacity:.8\">يرفع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">vest</span> <small style=\"opacity:.8\">فيست</small>"
     ],
     "a": 1,
     "ex": [
@@ -17845,10 +17845,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: f و v f vs v",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ميني باص\" in English?</div><div class=\"ar-sub\">إزاي تقول «ميني باص» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">race</span> <small style=\"opacity:.8\">يرفع</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">ميني باص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cup</span> <small style=\"opacity:.8\">شبل</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heart</span> <small style=\"opacity:.8\">صعب</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">raise</span> <small style=\"opacity:.8\">يرفع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cub</span> <small style=\"opacity:.8\">شبل</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hard</span> <small style=\"opacity:.8\">صعب</small>"
     ],
     "a": 1,
     "ex": [
@@ -17866,10 +17866,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: f و v f vs v",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"دكتور بيطري\" in English?</div><div class=\"ar-sub\">إزاي تقول «دكتور بيطري» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wet</span> <small style=\"opacity:.8\">دكتور بيطري</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">طنينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">berry</span> <small style=\"opacity:.8\">جدا</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">vet</span> <small style=\"opacity:.8\">دكتور بيطري</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buzz</span> <small style=\"opacity:.8\">طنينة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">very</span> <small style=\"opacity:.8\">جدا</small>"
     ],
     "a": 0,
     "ex": [
@@ -17887,7 +17887,7 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: f و v f vs v",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"west\" mean?</div><div class=\"ar-sub\">«west» يعني إيه؟</div>",
     "o": [
-     "فيست",
+     "الغرب",
      "ميني باص",
      "صعب",
      "كان عنده"
@@ -17910,7 +17910,7 @@ window.EXAMS=[
     "o": [
      "جدا",
      "فيست",
-     "يخسر",
+     "واسع",
      "صعب"
     ],
     "a": 2,
@@ -17929,10 +17929,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: t و d t vs d",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"صعب\" in English?</div><div class=\"ar-sub\">إزاي تقول «صعب» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">كان عنده</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heart</span> <small style=\"opacity:.8\">صعب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">طنينة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">had</span> <small style=\"opacity:.8\">كان عنده</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hard</span> <small style=\"opacity:.8\">صعب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buzz</span> <small style=\"opacity:.8\">طنينة</small>"
     ],
     "a": 2,
     "ex": [
@@ -17952,7 +17952,7 @@ window.EXAMS=[
     "o": [
      "سلة مهملات",
      "يخسر",
-     "طنينة",
+     "أتوبيس",
      "سحّاب"
     ],
     "a": 2,
@@ -17971,10 +17971,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: k و g k vs g",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"لعبة\" in English?</div><div class=\"ar-sub\">إزاي تقول «لعبة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cake</span> <small style=\"opacity:.8\">قفص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">berry</span> <small style=\"opacity:.8\">جدا</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">طنينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">came</span> <small style=\"opacity:.8\">لعبة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cage</span> <small style=\"opacity:.8\">قفص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">very</span> <small style=\"opacity:.8\">جدا</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buzz</span> <small style=\"opacity:.8\">طنينة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">game</span> <small style=\"opacity:.8\">لعبة</small>"
     ],
     "a": 3,
     "ex": [
@@ -17994,7 +17994,7 @@ window.EXAMS=[
     "o": [
      "زعلان",
      "صعب",
-     "يركب",
+     "صح",
      "طنينة"
     ],
     "a": 2,
@@ -18016,7 +18016,7 @@ window.EXAMS=[
      "عيون",
      "زعلان",
      "ميني باص",
-     "مضرب"
+     "يربّت"
     ],
     "a": 3,
     "ex": [
@@ -18035,7 +18035,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"park\" mean?</div><div class=\"ar-sub\">«park» يعني إيه؟</div>",
     "o": [
      "فيست",
-     "ينبح",
+     "جنينة",
      "ميني باص",
      "يرفع"
     ],
@@ -18864,7 +18864,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"pin\" mean?</div><div class=\"ar-sub\">«pin» يعني إيه؟</div>",
     "o": [
      "يخسر",
-     "سلة مهملات",
+     "دبوس",
      "يركب",
      "ميني باص"
     ],
@@ -18887,7 +18887,7 @@ window.EXAMS=[
      "مضرب",
      "كان عنده",
      "ماعز",
-     "تاكسي"
+     "كاب"
     ],
     "a": 3,
     "ex": [
@@ -18905,10 +18905,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: p و b p vs b",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"سلة مهملات\" in English?</div><div class=\"ar-sub\">إزاي تقول «سلة مهملات» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">ميني باص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">يركب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">loose</span> <small style=\"opacity:.8\">يخسر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lose</span> <small style=\"opacity:.8\">يخسر</small>"
     ],
     "a": 2,
     "ex": [
@@ -18926,10 +18926,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: p و b p vs b",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"تاكسي\" in English?</div><div class=\"ar-sub\">إزاي تقول «تاكسي» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">ماعز</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> <small style=\"opacity:.8\">تاكسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> <small style=\"opacity:.8\">مضرب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">كان عنده</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">goat</span> <small style=\"opacity:.8\">ماعز</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cab</span> <small style=\"opacity:.8\">تاكسي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\">مضرب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">had</span> <small style=\"opacity:.8\">كان عنده</small>"
     ],
     "a": 1,
     "ex": [
@@ -18960,7 +18960,7 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: f و v f vs v",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"fan\" mean?</div><div class=\"ar-sub\">«fan» يعني إيه؟</div>",
     "o": [
-     "ميني باص",
+     "مروحة",
      "صعب",
      "شبل",
      "يرفع"
@@ -18984,7 +18984,7 @@ window.EXAMS=[
      "جذع شجرة",
      "تاكسي",
      "عيون",
-     "جدا"
+     "توت"
     ],
     "a": 3,
     "ex": [
@@ -19002,10 +19002,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: f و v f vs v",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"فيست\" in English?</div><div class=\"ar-sub\">إزاي تقول «فيست» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">west</span> <small style=\"opacity:.8\">فيست</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">ميني باص</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heart</span> <small style=\"opacity:.8\">صعب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">كان عنده</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">vest</span> <small style=\"opacity:.8\">فيست</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hard</span> <small style=\"opacity:.8\">صعب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">had</span> <small style=\"opacity:.8\">كان عنده</small>"
     ],
     "a": 0,
     "ex": [
@@ -19023,10 +19023,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: f و v f vs v",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"دكتور بيطري\" in English?</div><div class=\"ar-sub\">إزاي تقول «دكتور بيطري» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">wet</span> <small style=\"opacity:.8\">دكتور بيطري</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">طنينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">berry</span> <small style=\"opacity:.8\">جدا</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">vet</span> <small style=\"opacity:.8\">دكتور بيطري</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buzz</span> <small style=\"opacity:.8\">طنينة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">very</span> <small style=\"opacity:.8\">جدا</small>"
     ],
     "a": 0,
     "ex": [
@@ -19059,7 +19059,7 @@ window.EXAMS=[
     "o": [
      "جدا",
      "فيست",
-     "يخسر",
+     "واسع",
      "صعب"
     ],
     "a": 2,
@@ -19078,10 +19078,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: s و z s vs z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"طنينة\" in English?</div><div class=\"ar-sub\">إزاي تقول «طنينة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">loose</span> <small style=\"opacity:.8\">يخسر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sip</span> <small style=\"opacity:.8\">سحّاب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">طنينة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">lose</span> <small style=\"opacity:.8\">يخسر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">zip</span> <small style=\"opacity:.8\">سحّاب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buzz</span> <small style=\"opacity:.8\">طنينة</small>"
     ],
     "a": 3,
     "ex": [
@@ -19099,7 +19099,7 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: s و z s vs z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"race\" mean?</div><div class=\"ar-sub\">«race» يعني إيه؟</div>",
     "o": [
-     "يرفع",
+     "سباق",
      "ماعز",
      "عيون",
      "تاكسي"
@@ -19120,10 +19120,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: s و z s vs z",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"سحّاب\" in English?</div><div class=\"ar-sub\">إزاي تقول «سحّاب» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> <small style=\"opacity:.8\">مضرب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ice</span> <small style=\"opacity:.8\">عيون</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sip</span> <small style=\"opacity:.8\">سحّاب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">سلة مهملات</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\">مضرب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">eyes</span> <small style=\"opacity:.8\">عيون</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">zip</span> <small style=\"opacity:.8\">سحّاب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bin</span> <small style=\"opacity:.8\">سلة مهملات</small>"
     ],
     "a": 2,
     "ex": [
@@ -19154,10 +19154,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: t و d t vs d",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"صعب\" in English?</div><div class=\"ar-sub\">إزاي تقول «صعب» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">كان عنده</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heart</span> <small style=\"opacity:.8\">صعب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">طنينة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">had</span> <small style=\"opacity:.8\">كان عنده</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bin</span> <small style=\"opacity:.8\">سلة مهملات</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hard</span> <small style=\"opacity:.8\">صعب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buzz</span> <small style=\"opacity:.8\">طنينة</small>"
     ],
     "a": 2,
     "ex": [
@@ -19175,10 +19175,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: t و d t vs d",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"زعلان\" in English?</div><div class=\"ar-sub\">إزاي تقول «زعلان» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sat</span> <small style=\"opacity:.8\">زعلان</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">كان عنده</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">pat</span> <small style=\"opacity:.8\">مضرب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">fan</span> <small style=\"opacity:.8\">ميني باص</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sad</span> <small style=\"opacity:.8\">زعلان</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">had</span> <small style=\"opacity:.8\">كان عنده</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bat</span> <small style=\"opacity:.8\">مضرب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">van</span> <small style=\"opacity:.8\">ميني باص</small>"
     ],
     "a": 0,
     "ex": [
@@ -19196,10 +19196,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: t و d t vs d",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يركب\" in English?</div><div class=\"ar-sub\">إزاي تقول «يركب» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">heart</span> <small style=\"opacity:.8\">صعب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">right</span> <small style=\"opacity:.8\">يركب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bus</span> <small style=\"opacity:.8\">طنينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sat</span> <small style=\"opacity:.8\">زعلان</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hard</span> <small style=\"opacity:.8\">صعب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ride</span> <small style=\"opacity:.8\">يركب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">buzz</span> <small style=\"opacity:.8\">طنينة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sad</span> <small style=\"opacity:.8\">زعلان</small>"
     ],
     "a": 1,
     "ex": [
@@ -19217,7 +19217,7 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: t و d t vs d",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"heart\" mean?</div><div class=\"ar-sub\">«heart» يعني إيه؟</div>",
     "o": [
-     "صعب",
+     "قلب",
      "سلة مهملات",
      "طنينة",
      "كان عنده"
@@ -19254,7 +19254,7 @@ window.EXAMS=[
      "زعلان",
      "لعبة",
      "كان عنده",
-     "ماعز"
+     "بالطو"
     ],
     "a": 3,
     "ex": [
@@ -19272,7 +19272,7 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: k و g k vs g",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"back\" mean?</div><div class=\"ar-sub\">«back» يعني إيه؟</div>",
     "o": [
-     "شنطة",
+     "ضهر",
      "جذع شجرة",
      "يرفع",
      "يخسر"
@@ -19295,7 +19295,7 @@ window.EXAMS=[
     "o": [
      "قفص",
      "جدا",
-     "لعبة",
+     "جيه",
      "طنينة"
     ],
     "a": 2,
@@ -19314,10 +19314,10 @@ window.EXAMS=[
     "lt": "أزواج الأصوات: k و g k vs g",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ماعز\" in English?</div><div class=\"ar-sub\">إزاي تقول «ماعز» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">ماعز</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">came</span> <small style=\"opacity:.8\">لعبة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sat</span> <small style=\"opacity:.8\">زعلان</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">كان عنده</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">goat</span> <small style=\"opacity:.8\">ماعز</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">game</span> <small style=\"opacity:.8\">لعبة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sad</span> <small style=\"opacity:.8\">زعلان</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">had</span> <small style=\"opacity:.8\">كان عنده</small>"
     ],
     "a": 0,
     "ex": [
@@ -31209,7 +31209,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"سمكة\" in English?</div><div class=\"ar-sub\">إزاي تقول «سمكة» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">fish</span> <small style=\"opacity:.8\">سمكة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">chicken</span> <small style=\"opacity:.8\">فرخة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">white</span> <small style=\"opacity:.8\">أبيض</small>"
     ],
@@ -31272,7 +31272,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"كرسي\" in English?</div><div class=\"ar-sub\">إزاي تقول «كرسي» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span> <small style=\"opacity:.8\">قمر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span> <small style=\"opacity:.8\">علب</small>"
     ],
@@ -31445,7 +31445,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"ساعات\" in English?</div><div class=\"ar-sub\">إزاي تقول «ساعات» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">watches</span> <small style=\"opacity:.8\">ساعات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">shop</span> <small style=\"opacity:.8\">يقطع</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chop</span> <small style=\"opacity:.8\">يقطع</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">knee</span> <small style=\"opacity:.8\">ركبة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">wanted</span> <small style=\"opacity:.8\">كان عايز</small>"
     ],
@@ -31486,7 +31486,7 @@ window.EXAMS=[
     "lt": "الجمع: s و es في الآخر · Plural -s/-es",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"boxes\" mean?</div><div class=\"ar-sub\">«boxes» يعني إيه؟</div>",
     "o": [
-     "قطر",
+     "قطار",
      "بطة",
      "علب",
      "مناخير"
@@ -31510,7 +31510,7 @@ window.EXAMS=[
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">duck</span> <small style=\"opacity:.8\">بطة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span> <small style=\"opacity:.8\">علب</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">nose</span> <small style=\"opacity:.8\">مناخير</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>"
     ],
     "a": 1,
     "ex": [
@@ -31638,9 +31638,9 @@ window.EXAMS=[
     "lt": "صوتين ورا بعض في الآخر · Final blends",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"إيد\" in English?</div><div class=\"ar-sub\">إزاي تقول «إيد» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">شيبسي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">hand</span> <small style=\"opacity:.8\">إيد</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">يكره</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hate</span> <small style=\"opacity:.8\">يكره</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span> <small style=\"opacity:.8\">شريط لاصق</small>"
     ],
     "a": 1,
@@ -31743,7 +31743,7 @@ window.EXAMS=[
     "lt": "صوتين ورا بعض في الآخر · Final blends",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"لبن\" in English?</div><div class=\"ar-sub\">إزاي تقول «لبن» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">رخيص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheap</span> <small style=\"opacity:.8\">رخيص</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">milk</span> <small style=\"opacity:.8\">لبن</small>"
@@ -31918,7 +31918,7 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">phone</span> <small style=\"opacity:.8\">تليفون / موبايل</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\"></small>"
     ],
     "a": 0,
@@ -32137,21 +32137,21 @@ window.EXAMS=[
     "c": "start",
     "l": "c8-u1-l3",
     "lt": "أصوات متجمعة (st, bl, tr...) · Blends",
-    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قطر\" in English?</div><div class=\"ar-sub\">إزاي تقول «قطر» بالإنجليزي؟</div>",
+    "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"قطار\" in English?</div><div class=\"ar-sub\">إزاي تقول «قطار» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">what</span> <small style=\"opacity:.8\">إيه</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">خروف</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cleaned</span> <small style=\"opacity:.8\">نضّف</small>"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو train. «قطر» بالإنجليزي train.",
-     "غلط. الصح هو train. «قطر» بالإنجليزي train.",
-     "صح. «قطر» بالإنجليزي train.",
-     "غلط. الصح هو train. «قطر» بالإنجليزي train."
+     "غلط. الصح هو train. «قطار» بالإنجليزي train.",
+     "غلط. الصح هو train. «قطار» بالإنجليزي train.",
+     "صح. «قطار» بالإنجليزي train.",
+     "غلط. الصح هو train. «قطار» بالإنجليزي train."
     ],
-    "why": "«قطر» بالإنجليزي train"
+    "why": "«قطار» بالإنجليزي train"
    },
    {
     "id": "c8-u1-l3:d3a",
@@ -32197,16 +32197,16 @@ window.EXAMS=[
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> <small style=\"opacity:.8\">طيارة ورق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">climb</span> <small style=\"opacity:.8\">يتسلّق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">star</span> <small style=\"opacity:.8\">نجمة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>"
     ],
     "a": 0,
     "ex": [
-     "صح. kite طيارة ورق.",
-     "غلط. الصح هو kite. kite طيارة ورق.",
-     "غلط. الصح هو kite. kite طيارة ورق.",
-     "غلط. الصح هو kite. kite طيارة ورق."
+     "صح. «طيارة ورق» بالإنجليزي kit.",
+     "غلط. الصح هو kit. «طيارة ورق» بالإنجليزي kit.",
+     "غلط. الصح هو kit. «طيارة ورق» بالإنجليزي kit.",
+     "غلط. الصح هو kit. «طيارة ورق» بالإنجليزي kit."
     ],
-    "why": "kite طيارة ورق"
+    "why": "«طيارة ورق» بالإنجليزي kit"
    },
    {
     "id": "c8-u1-l4:d7b",
@@ -32215,19 +32215,19 @@ window.EXAMS=[
     "lt": "حرف e الصامت · Silent e",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"شريط لاصق\" in English?</div><div class=\"ar-sub\">إزاي تقول «شريط لاصق» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">قطعة صغيرة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span> <small style=\"opacity:.8\">يعض</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">stop</span> <small style=\"opacity:.8\">قف</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">شيبسي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span> <small style=\"opacity:.8\">شريط لاصق</small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو tape. tape شريط لاصق.",
-     "غلط. الصح هو tape. tape شريط لاصق.",
-     "غلط. الصح هو tape. tape شريط لاصق.",
-     "صح. tape شريط لاصق."
+     "غلط. الصح هو tap. «شريط لاصق» بالإنجليزي tap.",
+     "غلط. الصح هو tap. «شريط لاصق» بالإنجليزي tap.",
+     "غلط. الصح هو tap. «شريط لاصق» بالإنجليزي tap.",
+     "صح. «شريط لاصق» بالإنجليزي tap."
     ],
-    "why": "tape شريط لاصق"
+    "why": "«شريط لاصق» بالإنجليزي tap"
    },
    {
     "id": "c8-u1-l4:d5b",
@@ -32239,16 +32239,16 @@ window.EXAMS=[
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cape</span> <small style=\"opacity:.8\">عباءة البطل</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">coat</span> <small style=\"opacity:.8\">بالطو / جاكيت</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cube</span> <small style=\"opacity:.8\">مكعب</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">قبعة</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hate</span> <small style=\"opacity:.8\">يكره</small>"
     ],
     "a": 2,
     "ex": [
-     "غلط. الصح هو cube. cube مكعب.",
-     "غلط. الصح هو cube. cube مكعب.",
-     "صح. cube مكعب.",
-     "غلط. الصح هو cube. cube مكعب."
+     "غلط. الصح هو cub. «مكعب» بالإنجليزي cub.",
+     "غلط. الصح هو cub. «مكعب» بالإنجليزي cub.",
+     "صح. «مكعب» بالإنجليزي cub.",
+     "غلط. الصح هو cub. «مكعب» بالإنجليزي cub."
     ],
-    "why": "cube مكعب"
+    "why": "«مكعب» بالإنجليزي cub"
    },
    {
     "id": "c8-u1-l4:d1b",
@@ -32257,19 +32257,19 @@ window.EXAMS=[
     "lt": "حرف e الصامت · Silent e",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"يكره\" in English?</div><div class=\"ar-sub\">إزاي تقول «يكره» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bit</span> <small style=\"opacity:.8\">قطعة صغيرة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hop</span> <small style=\"opacity:.8\">ينط / يقفز</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">bite</span> <small style=\"opacity:.8\">يعض</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hope</span> <small style=\"opacity:.8\">يتمنى</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span> <small style=\"opacity:.8\">علب</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">hate</span> <small style=\"opacity:.8\">يكره</small>"
     ],
     "a": 3,
     "ex": [
-     "غلط. الصح هو hate. hate يكره.",
-     "غلط. الصح هو hate. hate يكره.",
-     "غلط. الصح هو hate. hate يكره.",
-     "صح. hate يكره."
+     "غلط. الصح هو hat. «يكره» بالإنجليزي hat.",
+     "غلط. الصح هو hat. «يكره» بالإنجليزي hat.",
+     "غلط. الصح هو hat. «يكره» بالإنجليزي hat.",
+     "صح. «يكره» بالإنجليزي hat."
     ],
-    "why": "hate يكره"
+    "why": "«يكره» بالإنجليزي hat"
    },
    {
     "id": "c8-u1-l4:29",
@@ -32375,7 +32375,7 @@ window.EXAMS=[
     "lt": "حرفين صوتيين مع بعض · Vowel teams",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"شجرة\" in English?</div><div class=\"ar-sub\">إزاي تقول «شجرة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tap</span> <small style=\"opacity:.8\">شريط لاصق</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">tape</span> <small style=\"opacity:.8\">شريط لاصق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cold</span> <small style=\"opacity:.8\">ساقع</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">hour</span> <small style=\"opacity:.8\">ساعة (وقت)</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">tree</span> <small style=\"opacity:.8\">شجرة</small>"
@@ -32535,7 +32535,7 @@ window.EXAMS=[
     "lt": "الصوت الطويل a · Long a",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"عباءة البطل\" in English?</div><div class=\"ar-sub\">إزاي تقول «عباءة البطل» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">يكره</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hate</span> <small style=\"opacity:.8\">يكره</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">star</span> <small style=\"opacity:.8\">نجمة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">dishes</span> <small style=\"opacity:.8\">أطباق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">cape</span> <small style=\"opacity:.8\">عباءة البطل</small>"
@@ -32580,7 +32580,7 @@ window.EXAMS=[
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">lamb</span> <small style=\"opacity:.8\">خروف صغير</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">plate</span> <small style=\"opacity:.8\">طبق</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> <small style=\"opacity:.8\">طيارة ورق</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> <small style=\"opacity:.8\">طيارة ورق</small>"
     ],
     "a": 1,
     "ex": [
@@ -32772,7 +32772,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"طيارة ورق\" in English?</div><div class=\"ar-sub\">إزاي تقول «طيارة ورق» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> <small style=\"opacity:.8\">طيارة ورق</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">sheep</span> <small style=\"opacity:.8\">رخيص</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cheap</span> <small style=\"opacity:.8\">رخيص</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">boxes</span> <small style=\"opacity:.8\">علب</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">duck</span> <small style=\"opacity:.8\">بطة</small>"
     ],
@@ -32857,7 +32857,7 @@ window.EXAMS=[
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">knife</span> <small style=\"opacity:.8\">سكينة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cap</span> <small style=\"opacity:.8\">عباءة</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cape</span> <small style=\"opacity:.8\">عباءة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">shop</span> <small style=\"opacity:.8\">محل</small>"
     ],
     "a": 0,
@@ -36058,9 +36058,9 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"أتوبيسات\" in English?</div><div class=\"ar-sub\">إزاي تقول «أتوبيسات» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">buses</span> <small style=\"opacity:.8\">أتوبيسات</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطر</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">train</span> <small style=\"opacity:.8\">قطار</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">moon</span> <small style=\"opacity:.8\">قمر</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kit</span> <small style=\"opacity:.8\">طيارة ورق</small>"
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">kite</span> <small style=\"opacity:.8\">طيارة ورق</small>"
     ],
     "a": 0,
     "ex": [
@@ -36078,8 +36078,8 @@ window.EXAMS=[
     "lt": "sh و ch · sh and ch",
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"فرخة\" in English?</div><div class=\"ar-sub\">إزاي تقول «فرخة» بالإنجليزي؟</div>",
     "o": [
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hat</span> <small style=\"opacity:.8\">يكره</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">ship</span> <small style=\"opacity:.8\">شيبسي</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">hate</span> <small style=\"opacity:.8\">يكره</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">chip</span> <small style=\"opacity:.8\">شيبسي</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">chicken</span> <small style=\"opacity:.8\">فرخة</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">chair</span> <small style=\"opacity:.8\">كرسي</small>"
     ],
@@ -36100,7 +36100,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">What does \"tap\" mean?</div><div class=\"ar-sub\">«tap» يعني إيه؟</div>",
     "o": [
      "يعض",
-     "شريط لاصق",
+     "حنفية",
      "شيبسي",
      "قف"
     ],
@@ -36121,7 +36121,7 @@ window.EXAMS=[
     "q": "<div class=\"pl-q-en\" dir=\"ltr\" lang=\"en\" style=\"font-weight:800\">How do you say \"مشى\" in English?</div><div class=\"ar-sub\">إزاي تقول «مشى» بالإنجليزي؟</div>",
     "o": [
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">walked</span> <small style=\"opacity:.8\">مشى</small>",
-     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cub</span> <small style=\"opacity:.8\">مكعب</small>",
+     "<span class=\"en\" dir=\"ltr\" lang=\"en\">cube</span> <small style=\"opacity:.8\">مكعب</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">write</span> <small style=\"opacity:.8\">يكتب</small>",
      "<span class=\"en\" dir=\"ltr\" lang=\"en\">rain</span> <small style=\"opacity:.8\">مطر</small>"
     ],
