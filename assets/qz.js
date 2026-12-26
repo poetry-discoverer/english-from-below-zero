@@ -20,7 +20,7 @@ const snd={right(){ if(window.CHIP) CHIP.right(); }, wrong(){ if(window.CHIP) CH
 function exT(b,i){ let e=(b.ex||[])[i]; if(e&&typeof e==='object') return (e.en?'<div dir="ltr" style="text-align:left;margin-bottom:4px">'+e.en+'</div>':'')+(e.ar?'<div>'+e.ar+'</div>':''); const en=(b.exe||[])[i], ar=(b.exa||[])[i]; if(en||ar) return (en?'<div dir="ltr" style="text-align:left;margin-bottom:4px">'+en+'</div>':'')+(ar?'<div>'+ar+'</div>':''); return e||''; }
 function qLayers(b){ if(!b.qh&&!b.qs) return b.q; return (b.qh?'<div dir="ltr" style="text-align:left;font-weight:900">'+b.qh+'</div>':'')+(b.qs?'<div dir="ltr" style="text-align:left;font-size:.88em;color:#4a4a4a;margin-top:8px">'+b.qs+'</div>':'')+'<div style="font-size:.82em;color:#666;margin-top:8px;border-top:1px dashed #ddd;padding-top:8px">'+b.q+'</div>'; }
 function optT(b,i){ const o=b.o[i]; return /^[\x00-\x7F]/.test(String(o).replace(/<[^>]*>/g,''))?'<span dir="ltr" style="display:block;text-align:left">'+o+'</span>':o; }
-function qHtml(p,n,total,extra){ return '<div class="pl-top qtop" style="display:flex;justify-content:space-between;font-weight:900;color:#666;margin:6px 0 14px"><span dir="ltr">'+n+' / '+total+'</span><span>'+(extra||'')+'</span></div><div class="pl-card'+(p.ms?' ms':'')+'"><div class="pl-q">'+qLayers(p.b)+'</div>'+p.ix.map((i,k)=>'<button class="pl-opt" data-k="'+k+'">'+optT(p.b,i)+'</button>').join('')+'<div id="qfb"></div></div>'; }
+function qHtml(p,n,total,extra){ return '<div class="pl-top qtop" style="display:flex;justify-content:space-between;font-weight:900;color:#666;margin:6px 0 14px"><span dir="ltr">'+n+' / '+total+'</span><span>'+(extra||'')+'</span></div><div class="pl-card'+(p.ms?' ms':'')+'"><div class="pl-q">'+qLayers(p.b)+'</div>'+(p.b.aud?'<div style="text-align:center;margin:6px 0 10px"><button type="button" class="pl-btn2 qplay" data-aud="'+p.b.aud+'" style="display:inline-block;width:auto;min-height:44px;padding:8px 18px">▶ اسمع</button></div>':'')+p.ix.map((i,k)=>'<button class="pl-opt" data-k="'+k+'">'+optT(p.b,i)+'</button>').join('')+'<div id="qfb"></div></div>'; }
 function fbPlain(t){ return String(t==null?'':t).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim(); }
 function fbDedupe(ansT,whyT){ const a=fbPlain(ansT), w=fbPlain(whyT); if(!w||!a) return whyT; if(w===a) return ''; if(w.indexOf(a)===0){ const r=w.slice(a.length).replace(/^[\s،.,:؛\-]+/,''); return r.length>2?r:''; } return whyT; }
 function fbLead(t){ let s=String(t==null?'':t).trim(); s=s.replace(/^\s*(?:غلط|صح)\s*[.،,]?\s*/,''); if(/^الصح هو\s/.test(s)) s=s.replace(/^الصح هو\s[\s\S]*?\.(\s|$)/,'').trim(); return s; }
@@ -186,4 +186,24 @@ function modTest(sets,key,back){ const E=sets[Math.floor(Math.random()*sets.leng
 /* one-time: review entries written before question snapshots existed are untrustworthy (id may not resolve, or may now point at a different question) */
 (function srMigrate(){ try{ const s=S(); if(s.srMig) return; let n=0; Object.keys(s.sr).forEach(id=>{ if(!(s.srq&&s.srq[id])&&!byId[id]){ delete s.sr[id]; n++; } }); s.srMig=1; if(n) s.srDropped=(s.srDropped||0)+n; sv(s); }catch(e){} })();
 window.addEventListener('DOMContentLoaded',()=>{ if(PAGE==='exam') { if(location.search.indexOf('m=')>-1) moduleMode(); else examHome(); } else if(PAGE==='exams') examsHome(); else if(PAGE==='studied') studiedHome(); else reviewHome(); });
+})();
+
+// --- listen questions: play the clip attached to the item (aud -> AUDIO_MANIFEST) ---
+(function(){
+  var A=null;
+  function url(id){ var M=(window.AUDIO_MANIFEST&&window.AUDIO_MANIFEST.audio)||{}; var f=M[id]; if(!f)return null; return /^data:/.test(f)?f:(/^\//.test(f)?f:'audio/'+f); }
+  function play(id,btn){
+    var u=url(id); if(!u){ if(btn){btn.textContent='🔇 الصوت مش موجود';setTimeout(function(){btn.textContent='▶ اسمع'},1500)} return; }
+    try{ if(!A){A=new Audio();A.preload='auto';} A.pause(); A.src=u; A.playbackRate=1;
+      if(btn){btn.textContent='⏳';}
+      A.onplaying=function(){ if(btn)btn.textContent='⏸ اسمع تاني'; };
+      A.onended=function(){ if(btn)btn.textContent='▶ اسمع تاني'; };
+      A.onerror=function(){ if(btn){btn.textContent='🔇 الصوت ما اشتغلش';setTimeout(function(){btn.textContent='▶ اسمع'},1800)} };
+      var pr=A.play(); if(pr&&pr.catch)pr.catch(function(){ if(btn){btn.textContent='▶ اسمع';} });
+    }catch(e){}
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target&&e.target.closest?e.target.closest('.qplay'):null;
+    if(!b)return; e.preventDefault(); play(b.getAttribute('data-aud'),b);
+  });
 })();
